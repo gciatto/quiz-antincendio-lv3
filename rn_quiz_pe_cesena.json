@@ -1,0 +1,562 @@
+[
+  {
+    "question_id": "cese-1",
+    "question_text": "Dove è disponibile anche in forma cartacea il Piano di Emergenza completo del Nuovo Campus?",
+    "answers": {
+      "A": "Nel Punto Presidiato presso l'ingresso principale del primo piano",
+      "B": "Solo presso i laboratori a rischio del piano terra",
+      "C": "Esclusivamente presso l'autorimessa del piano interrato"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-2",
+    "question_text": "A chi è rivolta principalmente la versione sintetica del Piano di Emergenza?",
+    "answers": {
+      "A": "Solo ai Vigili del Fuoco intervenuti dall'esterno",
+      "B": "Al personale non addetto all'emergenza, agli ospiti, agli studenti e ai collaboratori presenti nell'edificio",
+      "C": "Esclusivamente ai responsabili scientifici dei laboratori"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-3",
+    "question_text": "Quale edificio riguarda il Piano di Emergenza del Nuovo Campus?",
+    "answers": {
+      "A": "Il solo edificio della biblioteca centrale in centro storico",
+      "B": "L'edificio ex-Zuccherificio, in Via dell'Università n. 50 a Cesena",
+      "C": "Il complesso ospedaliero di Cesena"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-4",
+    "question_text": "Come è classificato l'edificio dal punto di vista del rischio incendio?",
+    "answers": {
+      "A": "A rischio incendio basso",
+      "B": "A rischio incendio medio",
+      "C": "A rischio incendio alto"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "cese-5",
+    "question_text": "Quale descrizione dei livelli dell'edificio è corretta?",
+    "answers": {
+      "A": "Piano interrato, piano terra, primo piano, secondo piano e terzo piano",
+      "B": "Solo piano terra e primo piano",
+      "C": "Due piani fuori terra e nessun piano interrato"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-6",
+    "question_text": "Che cosa comprende il piano interrato dell'edificio?",
+    "answers": {
+      "A": "Aule didattiche e studi docenti",
+      "B": "Solamente locali tecnici e autorimessa",
+      "C": "L'atrio principale e la portineria"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-7",
+    "question_text": "In quanti blocchi è suddiviso l'edificio?",
+    "answers": {
+      "A": "Tre blocchi: A, B e C",
+      "B": "Quattro blocchi: A, B, C e D",
+      "C": "Cinque blocchi: A, B, C, D ed E"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "cese-8",
+    "question_text": "Dove si trovano l'ingresso principale e l'ingresso secondario dell'edificio?",
+    "answers": {
+      "A": "Ingresso principale lato Via dell'Università, Blocco E, al primo piano; ingresso secondario lato Via N. Machiavelli, Blocco B, al piano terra",
+      "B": "Ingresso principale lato Via N. Machiavelli, Blocco B, al secondo piano; ingresso secondario lato corte interna",
+      "C": "Entrambi gli ingressi sono al piano interrato dell'autorimessa"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-9",
+    "question_text": "Quale affermazione sui vani scala dell'edificio è corretta?",
+    "answers": {
+      "A": "Sono presenti due vani scala senza ascensore",
+      "B": "Sono presenti quattro vani scala dotati di ascensore, denominati A, B, C e D",
+      "C": "È presente un unico vano scala, denominato E"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-10",
+    "question_text": "Quali strutture hanno spazi assegnati nell'edificio?",
+    "answers": {
+      "A": "Solo il Dipartimento di Architettura",
+      "B": "Solo l'Area Campus Cesena-Forlì",
+      "C": "ACCF, DA, DISI e DEI"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "cese-11",
+    "question_text": "Quale soluzione è prevista come luogo sicuro per persone con disabilità che non possono usare le scale?",
+    "answers": {
+      "A": "I locali compartimentati e le scale di servizio dotate di filtro a prova di fumo",
+      "B": "Solo l'autorimessa del piano interrato",
+      "C": "La terrazza dell'atrio principale, senza ulteriori indicazioni"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-12",
+    "question_text": "Dove si trova il locale presidiato?",
+    "answers": {
+      "A": "Nell'autorimessa al piano interrato",
+      "B": "Nella portineria situata all'ingresso principale al primo piano, in Via dell'Università, Blocco C",
+      "C": "Nel laboratorio ICM, stanza 3014"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-13",
+    "question_text": "Che cosa è presente nel locale presidiato oltre alla funzione di allertamento?",
+    "answers": {
+      "A": "Un defibrillatore semiautomatico esterno (DAE)",
+      "B": "Il deposito carburanti dell'autorimessa",
+      "C": "Le bombole dei gas tecnici del laboratorio ICM"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-14",
+    "question_text": "Quale elenco identifica locali o aree particolarmente a rischio indicati nel Piano?",
+    "answers": {
+      "A": "Solo gli uffici amministrativi del secondo piano",
+      "B": "Laboratorio ICM, Laboratorio Modelli (LaMo) e autorimessa",
+      "C": "Solo l'atrio principale e la corte interna"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-15",
+    "question_text": "Che cosa occorre fare in caso di incendio nel Laboratorio ICM?",
+    "answers": {
+      "A": "Entrare nel laboratorio per recuperare materiali e poi chiudere le finestre",
+      "B": "Chiudere le porte del locale, allontanarsi immediatamente e chiamare subito i soccorsi",
+      "C": "Restare nel laboratorio fino all'arrivo del responsabile scientifico"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-16",
+    "question_text": "Quali rischi sono richiamati per le macchine del Laboratorio Modelli (LaMo)?",
+    "answers": {
+      "A": "Rischi meccanici come abrasioni, trascinamento, taglio e schiacciamento",
+      "B": "Solo rischio biologico da agenti infettivi",
+      "C": "Solo rischio di annegamento"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-17",
+    "question_text": "Quale affermazione sull'autorimessa è corretta?",
+    "answers": {
+      "A": "Non è dotata di alcun sensore e può ospitare solo biciclette",
+      "B": "È dotata di sensori di monossido di carbonio, rete sprinkler e può ospitare fino a 95 veicoli e 35 motocicli",
+      "C": "È priva di limiti di altezza per il passaggio degli autoveicoli"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-18",
+    "question_text": "Come può essere attivato il segnale di allarme dell'edificio?",
+    "answers": {
+      "A": "Solo tramite chiamata telefonica alla portineria",
+      "B": "Solo tramite ordine verbale del docente presente in aula",
+      "C": "Manualemente tramite pulsanti di emergenza oppure automaticamente mediante rilevazione di fumo e calore"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "cese-19",
+    "question_text": "Da quali componenti è costituito il segnale di allarme?",
+    "answers": {
+      "A": "Segnale ottico, segnale audio e sistema di diffusione sonora con messaggio anche in italiano e inglese",
+      "B": "Solo messaggi scritti affissi nei corridoi",
+      "C": "Solo sirena nell'autorimessa, senza segnali nell'edificio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-20",
+    "question_text": "Quali sono gli orari ordinari di apertura dell'edificio con presidio ai due ingressi?",
+    "answers": {
+      "A": "Dalle 08:00 alle 20:00, dal lunedì al venerdì, salvo differenti disposizioni",
+      "B": "Dalle 20:00 alle 08:00, tutti i giorni",
+      "C": "Solo il sabato e la domenica"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-21",
+    "question_text": "Dove si trova il Punto sicuro numero 1?",
+    "answers": {
+      "A": "Nella corte interna, presso le scale C e D",
+      "B": "All'esterno dell'edificio, in prossimità di Via dell'Università lato Architettura",
+      "C": "Nel piano interrato, dentro l'autorimessa"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-22",
+    "question_text": "Quale precisazione riguarda l'atrio principale 3043 in caso di evacuazione?",
+    "answers": {
+      "A": "Consente l'uscita su una terrazza che non può essere considerata luogo sicuro; occorre raggiungere l'area esterna",
+      "B": "La terrazza dell'atrio principale è sempre il punto sicuro finale",
+      "C": "L'atrio principale conduce direttamente all'autorimessa, che è il punto sicuro assegnato"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-23",
+    "question_text": "A quale area confluiscono di norma le persone del lato Ingegneria tramite l'atrio 2012?",
+    "answers": {
+      "A": "Al Punto sicuro numero 1",
+      "B": "Al Punto sicuro numero 2, presso l'ingresso secondario lato Via N. Machiavelli",
+      "C": "Al terzo piano tecnico"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-24",
+    "question_text": "Quale descrizione del Punto sicuro numero 3 è corretta?",
+    "answers": {
+      "A": "È situato nella corte interna ed è punto di ritrovo principale per i locali che si affacciano su tale corte",
+      "B": "È situato all'interno del Laboratorio ICM",
+      "C": "È situato nella control room della reception"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-25",
+    "question_text": "Quale comportamento preventivo è previsto per fumo, fiamme libere e prese elettriche?",
+    "answers": {
+      "A": "È consentito fumare se le finestre sono aperte",
+      "B": "Si deve rispettare il divieto di fumare e di usare fiamme libere dove prescritto, e non sovraccaricare le prese con spine multiple",
+      "C": "Le prese possono essere sovraccaricate se si usano adattatori multipresa"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-26",
+    "question_text": "Come devono essere gestite le attività sperimentali rischiose nei laboratori?",
+    "answers": {
+      "A": "Possono essere eseguite liberamente da chiunque, anche fuori orario",
+      "B": "Sono vietate se non autorizzate; fuori orario devono essere anche adeguatamente presidiate",
+      "C": "Devono essere lasciate senza presidio per non interferire con gli esperimenti"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-27",
+    "question_text": "Quale prescrizione riguarda gli adattatori multipresa?",
+    "answers": {
+      "A": "Devono essere sempre fissati a banchi di lavoro o scrivanie e non appoggiati al pavimento",
+      "B": "Devono essere lasciati nei corridoi per facilitarne l'uso",
+      "C": "Devono essere collegati in cascata per aumentare le prese disponibili"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-28",
+    "question_text": "Quale comportamento è richiesto per vie di esodo, uscite di emergenza e presidi antincendio?",
+    "answers": {
+      "A": "Posizionare sedute nei corridoi per facilitare l'attesa",
+      "B": "Mantenere sgombre vie di esodo, uscite di emergenza e accesso a idranti ed estintori",
+      "C": "Usare gli spazi davanti alle uscite per depositi temporanei"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-29",
+    "question_text": "Quale regola generale vale nel piano interrato - autorimessa?",
+    "answers": {
+      "A": "È consentito parcheggiare solo autovetture e motoveicoli negli spazi segnati, lasciando il veicolo a motore spento, frenato e chiuso a chiave",
+      "B": "È consentito parcheggiare qualsiasi mezzo, inclusi mezzi pesanti e rimorchi",
+      "C": "È consentito sostare a lungo con il motore acceso"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-30",
+    "question_text": "Quale attività è espressamente vietata nell'autorimessa?",
+    "answers": {
+      "A": "Parcheggiare negli spazi disegnati sul pavimento",
+      "B": "Effettuare rifornimenti, riparazioni, cambio olio, lavaggio o manutenzione del veicolo",
+      "C": "Chiudere il veicolo a chiave dopo il parcheggio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-31",
+    "question_text": "Che cosa deve fare chi rileva una situazione di emergenza sotto controllo, con possibilità di intervento?",
+    "answers": {
+      "A": "Allertare i soccorsi interni fornendo poche ma chiare informazioni su ubicazione, tipo di emergenza e persone coinvolte",
+      "B": "Abbandonare l'edificio senza avvisare nessuno",
+      "C": "Tentare sempre da solo la bonifica o il contenimento dell'evento"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-32",
+    "question_text": "In caso di incidente in un locale a rischio, chi deve essere informato tempestivamente?",
+    "answers": {
+      "A": "Solo gli studenti presenti in aula",
+      "B": "Il Responsabile Scientifico o, se irreperibile, il Responsabile Tecnico del locale",
+      "C": "Nessuno, se l'incidente sembra limitato"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-33",
+    "question_text": "In caso di fuga di gas tecnici o sversamento di liquidi potenzialmente nocivi, quale comportamento è corretto?",
+    "answers": {
+      "A": "Non tentare bonifica o contenimento in autonomia senza informare e consultare il personale tecnico-scientifico del locale",
+      "B": "Tentare sempre la bonifica da soli, prima di avvisare il personale del laboratorio",
+      "C": "Accendere apparecchi elettrici per aumentare l'aerazione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-34",
+    "question_text": "Qual è il segnale per l'evacuazione dall'edificio in caso di emergenza non controllabile?",
+    "answers": {
+      "A": "Un messaggio vocale",
+      "B": "Tre colpi di clacson dall'autorimessa",
+      "C": "Una comunicazione scritta consegnata aula per aula"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-35",
+    "question_text": "Durante un'evacuazione per emergenza non controllabile, quale comportamento è corretto?",
+    "answers": {
+      "A": "Recuperare oggetti personali e poi usare l'ascensore più vicino",
+      "B": "Allontanarsi seguendo i percorsi segnalati, senza correre o spingere, senza usare ascensori e senza recuperare oggetti personali",
+      "C": "Rientrare per verificare se le porte sono chiuse a chiave"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-36",
+    "question_text": "Quando può avvenire il rientro nell'edificio dopo un'evacuazione?",
+    "answers": {
+      "A": "Solo previa autorizzazione del Coordinatore dell'emergenza o del Dirigente",
+      "B": "Appena termina il messaggio vocale, senza ulteriori indicazioni",
+      "C": "Quando lo decide autonomamente il primo gruppo evacuato"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-37",
+    "question_text": "Chi è individuato come Coordinatore dell'emergenza nel Piano?",
+    "answers": {
+      "A": "Erik Marino Quattrini, con Mauro Zanuccoli come vice",
+      "B": "Ing. Mauro Zanuccoli; in sua assenza Erik Marino Quattrini o il primo addetto che interviene",
+      "C": "Il personale in servizio nell'autorimessa"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-38",
+    "question_text": "Che cosa fa il Coordinatore se la situazione è controllabile?",
+    "answers": {
+      "A": "Organizza le azioni per affrontare l'emergenza, effettua un sopralluogo e valuta se far riprendere l'attività interrotta",
+      "B": "Ordina sempre l'evacuazione totale senza sopralluogo",
+      "C": "Rinvia ogni decisione ai soli soccorsi esterni"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-39",
+    "question_text": "Che cosa fa il Coordinatore se la situazione non è controllabile?",
+    "answers": {
+      "A": "Ordina l'evacuazione, chiede l'intervento immediato dei soccorsi esterni e fornisce loro informazioni specifiche sui luoghi e sulle attività",
+      "B": "Fa rientrare il personale per recuperare documenti e beni personali",
+      "C": "Disattiva il sistema di allarme per evitare panico"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-40",
+    "question_text": "Quale compito hanno gli addetti della squadra di emergenza in caso di ordine di evacuazione?",
+    "answers": {
+      "A": "Coordinare il deflusso dei presenti e sincerarsi che tutti abbiano lasciato l'edificio",
+      "B": "Raccogliere gli oggetti personali degli evacuati",
+      "C": "Impedire l'uscita finché non arrivano i soccorsi esterni"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-41",
+    "question_text": "Come devono comportarsi gli addetti verso persone con disabilità o difficoltà di evacuazione?",
+    "answers": {
+      "A": "Devono ignorarle per non rallentare il deflusso generale",
+      "B": "Devono assisterle e accompagnarle fuori dall'edificio oppure, se non possibile, verso i locali sicuri interni nelle stanze filtro adiacenti alle scale",
+      "C": "Devono indirizzarle sempre verso l'autorimessa"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-42",
+    "question_text": "Quale compito è previsto per personale docente, ricercatore, tecnico e amministrativo durante l'emergenza?",
+    "answers": {
+      "A": "Collaborare con Coordinatore e addetti, mantenere il controllo di studenti e utenti e mettere in sicurezza apparecchiature, attrezzature, macchine e impianti prima di abbandonare i locali, se possibile",
+      "B": "Lasciare immediatamente gli studenti e uscire senza seguire le indicazioni degli addetti",
+      "C": "Usare gli ascensori per velocizzare l'esodo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-43",
+    "question_text": "Quale affermazione descrive correttamente il pronto soccorso interno?",
+    "answers": {
+      "A": "Gli incaricati intervengono in caso di infortuni o malori e, nei casi previsti, attivano il 118 dopo aver prestato i primi soccorsi; è presente una squadra abilitata all'uso del DAE",
+      "B": "Il Piano esclude il pronto soccorso per studenti e utenti",
+      "C": "In caso di trauma occorre sempre spostare l'infortunato senza attendere i soccorsi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-44",
+    "question_text": "Quali informazioni sono riportate nelle planimetrie antincendio affisse nei corridoi e disponibili in reception?",
+    "answers": {
+      "A": "Solo l'elenco dei docenti presenti nei dipartimenti",
+      "B": "Vie di esodo, compartimentazione, attrezzature e impianti di estinzione, pulsanti di allarme, centrale di controllo e dispositivi di sgancio o intercettazione",
+      "C": "Solo gli orari delle lezioni"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-45",
+    "question_text": "Che cosa accade in caso di preallarme incendio?",
+    "answers": {
+      "A": "Si attivano le targhe ottiche presso le due reception, la centrale in control room emette un suono permanente e il sistema di supervisione mostra il dispositivo che ha causato il preallarme",
+      "B": "L'edificio viene automaticamente disalimentato senza alcun segnale in reception",
+      "C": "Si attiva solo l'allarme CO dell'autorimessa"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-46",
+    "question_text": "Che cosa avviene in caso di allarme di zona?",
+    "answers": {
+      "A": "Non si attiva alcuna attuazione tecnica",
+      "B": "Si attivano le targhe ottiche nelle reception e nella zona interessata, le attuazioni di zona e l'impianto di diffusione sonora di evacuazione in tutto l'edificio",
+      "C": "Viene inviato solo un messaggio e-mail al Coordinatore"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "cese-47",
+    "question_text": "Che cosa fa il personale della squadra di emergenza della reception quando si verifica un preallarme o una segnalazione telefonica o verbale?",
+    "answers": {
+      "A": "Controlla sulle mappe grafiche l'esatta ubicazione dell'allarme e avvisa il Coordinatore o il Vice-coordinatore indicando tipo di emergenza e codice della stanza",
+      "B": "Attende sempre che arrivino i Vigili del Fuoco prima di informare il Coordinatore",
+      "C": "Spegne il sistema di supervisione per evitare falsi allarmi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-48",
+    "question_text": "Quale comportamento è previsto se l'allarme incendio è confermato e non controllabile?",
+    "answers": {
+      "A": "Evacuare con ordine su messaggio vocale, non usare ascensori, chiudere le porte dei locali evacuati senza chiuderle a chiave, assistere persone in difficoltà e attendere i soccorsi nei luoghi sicuri",
+      "B": "Rientrare nei locali per recuperare borse e computer prima di uscire",
+      "C": "Percorrere le vie di fuga in contro-esodo per tornare al proprio ufficio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-49",
+    "question_text": "Quale rischio principale è associato ai gas tecnici inerti previsti per il laboratorio ICM?",
+    "answers": {
+      "A": "Il rischio di asfissia in caso di perdite in locali non aerati",
+      "B": "Il rischio di esplosione da gas infiammabili normalmente utilizzati nell'edificio",
+      "C": "Il rischio biologico da microrganismi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-50",
+    "question_text": "In caso di sversamento di agenti chimici senza personale del laboratorio presente, quale comportamento è corretto?",
+    "answers": {
+      "A": "Considerare la scena non sicura, procedere almeno all'evacuazione locale, aerare il locale prima del soccorso se possibile e lasciare la bonifica a persone addestrate",
+      "B": "Prestare soccorso senza valutare la scena e bonificare autonomamente l'area",
+      "C": "Accendere e spegnere apparecchi elettrici per verificare se funzionano"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-51",
+    "question_text": "Durante un terremoto, se ci si trova in un luogo chiuso, quale comportamento è indicato dal Piano?",
+    "answers": {
+      "A": "Non precipitarsi fuori salvo piano terra con accesso diretto a spazio aperto, non usare scale o ascensori, allontanarsi da vetri e oggetti che possono cadere e cercare riparo sotto un tavolo o in punti strutturalmente più sicuri",
+      "B": "Usare immediatamente l'ascensore per raggiungere l'uscita più vicina",
+      "C": "Correre sulle scale durante la scossa per abbandonare rapidamente l'edificio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-52",
+    "question_text": "Dopo un terremoto, quale comportamento è previsto?",
+    "answers": {
+      "A": "Abbandonare i locali seguendo le vie di esodo, raggiungere uno spazio aperto lontano da edifici e strutture pericolanti, non usare il telefono se non per reali esigenze di soccorso e non usare autoveicoli",
+      "B": "Rientrare subito negli uffici per verificare danni e recuperare beni personali",
+      "C": "Spostarsi in auto per liberare rapidamente il campus"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-53",
+    "question_text": "Che cosa prevede il Piano in caso di attentati terroristici o minacce di pubblica sicurezza che interessano aree esterne all'edificio?",
+    "answers": {
+      "A": "La non evacuazione, attenendosi alle disposizioni del sistema di allarme sonoro o fonico e alle istruzioni degli addetti",
+      "B": "L'uscita immediata di tutti per osservare l'evento dall'esterno",
+      "C": "L'apertura delle finestre per capire meglio la situazione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-54",
+    "question_text": "Che cosa deve fare chi riceve la segnalazione di presenza di un ordigno esplosivo o ne rileva la possibile presenza?",
+    "answers": {
+      "A": "Dare l'allarme ai numeri di emergenza e attenersi alle disposizioni del sistema di allarme e alle indicazioni del Coordinatore o degli addetti",
+      "B": "Ispezionare autonomamente l'edificio alla ricerca dell'ordigno",
+      "C": "Ignorare la segnalazione se non vede direttamente l'oggetto sospetto"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-55",
+    "question_text": "Che cosa prevede il Piano in presenza di monossido di carbonio nell'autorimessa?",
+    "answers": {
+      "A": "Evacuare immediatamente il locale interrato a partire dall'autorimessa, impedire il rientro anche per recuperare oggetti dai veicoli e non tentare di spegnere un eventuale veicolo a motore acceso",
+      "B": "Rientrare rapidamente per recuperare gli oggetti personali dai veicoli",
+      "C": "Tentare sempre di spegnere il veicolo a motore acceso prima di evacuare"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "cese-56",
+    "question_text": "Quale informazione deve essere comunicata nella chiamata ai soccorsi esterni?",
+    "answers": {
+      "A": "Generalità, ubicazione dell'emergenza in Via dell'Università 50, tipo e severità dell'evento, eventuali vittime, stato dell'evacuazione, ingresso a cui presentarsi e recapito telefonico",
+      "B": "Solo il nome del dipartimento interessato, senza indirizzo o dettagli sull'emergenza",
+      "C": "Solo il numero degli studenti iscritti ai corsi"
+    },
+    "correct_answer": "A"
+  }
+]

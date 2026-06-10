@@ -1,6 +1,6 @@
 "use strict";
 
-const QUIZ_JSON_PATH = "rn_quiz_livello3.json";
+const QUIZ_JSON_PATHS = ["rn_quiz_livello3.json", "rn_quiz_pe_cesena.json"];
 const QUIZ_FALLBACK_BASE_URL = "https://raw.githubusercontent.com/gciatto/quiz-antincendio-lv3/refs/heads/master/";
 const STORAGE_KEY = "quiz_antincendio_l3_state_v1";
 
@@ -449,26 +449,52 @@ function onFullReset() {
   setStatus("Reset completo effettuato.");
 }
 
+async function loadQuizFile(path) {
+  try {
+    const response = await fetch(path, { cache: "no-store" });
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+    return {
+      questions: await response.json(),
+      usedFallback: false,
+      path
+    };
+  } catch (_localErr) {
+    const fallbackUrl = `${QUIZ_FALLBACK_BASE_URL}${path}`;
+    const response = await fetch(fallbackUrl, { cache: "no-store" });
+    if (!response.ok) {
+      throw new Error(`Fetch locale e fallback falliti per ${path} (fallback HTTP ${response.status})`);
+    }
+    return {
+      questions: await response.json(),
+      usedFallback: true,
+      path
+    };
+  }
+}
+
 async function init() {
   try {
-    let response;
-    let usedFallback = false;
+    const results = await Promise.all(QUIZ_JSON_PATHS.map((path) => loadQuizFile(path)));
+    const seenIds = new Set();
+    questions = [];
+    byId = new Map();
 
-    try {
-      response = await fetch(QUIZ_JSON_PATH, { cache: "no-store" });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
+    for (const result of results) {
+      if (!Array.isArray(result.questions)) {
+        throw new Error(`Il file ${result.path} non contiene un array di domande.`);
       }
-    } catch (_localErr) {
-      const fallbackUrl = `${QUIZ_FALLBACK_BASE_URL}${QUIZ_JSON_PATH}`;
-      response = await fetch(fallbackUrl, { cache: "no-store" });
-      if (!response.ok) {
-        throw new Error(`Fetch locale e fallback falliti (fallback HTTP ${response.status})`);
+      for (const q of result.questions) {
+        q.question_id = String(q.question_id);
+        if (seenIds.has(q.question_id)) {
+          throw new Error(`question_id duplicato rilevato: ${q.question_id}`);
+        }
+        seenIds.add(q.question_id);
+        questions.push(q);
       }
-      usedFallback = true;
     }
 
-    questions = await response.json();
     for (const q of questions) {
       q.question_id = String(q.question_id);
       byId.set(q.question_id, q);
@@ -482,10 +508,11 @@ async function init() {
     dom.importBtn.addEventListener("click", importState);
     dom.fullResetBtn.addEventListener("click", onFullReset);
 
-    if (usedFallback) {
-      setStatus("Quiz caricato da fallback remoto. Il progresso viene salvato automaticamente in locale.");
+    const fallbackCount = results.filter((result) => result.usedFallback).length;
+    if (fallbackCount > 0) {
+      setStatus(`Quiz caricato da ${results.length} file (${fallbackCount} via fallback remoto). Il progresso viene salvato automaticamente in locale.`);
     } else {
-      setStatus("Quiz pronto. Il progresso viene salvato automaticamente in locale.");
+      setStatus(`Quiz caricato da ${results.length} file. Il progresso viene salvato automaticamente in locale.`);
     }
   } catch (err) {
     setStatus(`Errore caricamento quiz: ${String(err)}`, true);
