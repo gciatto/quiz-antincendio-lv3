@@ -13,6 +13,10 @@ const dom = {
   stateBox: document.getElementById("stateBox"),
   statusMsg: document.getElementById("statusMsg"),
   statsBox: document.getElementById("statsBox"),
+  questionsNavTop: document.getElementById("questionsNavTop"),
+  questionsNavBottom: document.getElementById("questionsNavBottom"),
+  jumpToBottomBtn: document.getElementById("jumpToBottomBtn"),
+  jumpToTopBtn: document.getElementById("jumpToTopBtn"),
   questionsRoot: document.getElementById("questionsRoot"),
   questionTemplate: document.getElementById("questionTemplate")
 };
@@ -367,6 +371,13 @@ function renderDoneMessage() {
   return box;
 }
 
+function updateQuestionNavigation() {
+  const itemCount = dom.questionsRoot.children.length;
+  const canJump = itemCount > 1;
+  dom.questionsNavTop.hidden = !canJump;
+  dom.questionsNavBottom.hidden = !canJump;
+}
+
 function renderAll() {
   dom.seedInput.value = state.seed;
   renderStats();
@@ -392,6 +403,8 @@ function renderAll() {
   } else {
     dom.questionsRoot.appendChild(renderDoneMessage());
   }
+
+  updateQuestionNavigation();
 }
 
 function exportState() {
@@ -507,6 +520,12 @@ async function init() {
     dom.exportBtn.addEventListener("click", exportState);
     dom.importBtn.addEventListener("click", importState);
     dom.fullResetBtn.addEventListener("click", onFullReset);
+    dom.jumpToBottomBtn.addEventListener("click", () => {
+      dom.questionsNavBottom.scrollIntoView({ behavior: "smooth", block: "end" });
+    });
+    dom.jumpToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
 
     const fallbackCount = results.filter((result) => result.usedFallback).length;
     if (fallbackCount > 0) {

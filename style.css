@@ -148,6 +148,22 @@ button.danger:hover {
   gap: 0.8rem;
 }
 
+.questions-nav {
+  display: flex;
+  justify-content: center;
+  margin: 0.2rem 0 0.9rem;
+}
+
+.questions-nav[hidden] {
+  display: none;
+}
+
+.nav-jump {
+  min-width: 170px;
+  background: #eef5ff;
+  border-color: #9cb8d8;
+}
+
 .question-card {
   border: 1px solid var(--line);
   border-radius: 10px;
