@@ -1,0 +1,3452 @@
+[
+  {
+    "question_id": "01",
+    "question_text": "Si definisce combustione",
+    "answers": {
+      "A": "qualunque reazione chimica nella quale alcune sostanze (reagenti) si trasformano in altre (prodotti)",
+      "B": "la trasformazione che un materiale subisce nella sua forma, senza che venga alterata la sua natura chimica",
+      "C": "qualunque reazione chimica nella quale un combustibile reagisce con un comburente dando luogo a sviluppo di calore, fiamme, gas e fumi"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "02",
+    "question_text": "Affinché la reazione di combustione abbia luogo è necessaria la presenza di una fonte di innesco, cioè:",
+    "answers": {
+      "A": "esclusivamente di una fiamma libera che fornisca l'energia necessaria per attivare la reazione di combustione",
+      "B": "di una generica sorgente di calore che fornisca l'energia necessaria per attivare la reazione di combustione",
+      "C": "di un adeguata percentuale di ossigeno nell’aria"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "03",
+    "question_text": "Affinché la reazione di combustione abbia inizio, deve sempre verificarsi:",
+    "answers": {
+      "A": "La contemporanea presenza del combustibile e del comburente",
+      "B": "La contemporanea presenza del combustibile, del comburente e dell’innesco/sorgente di calore",
+      "C": "La contemporanea presenza del combustibile e della giusta temperatura o innesco"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "04",
+    "question_text": "In caso di mancata presenza di uno degli elementi del “triangolo del fuoco” (combustibile, comburente e innesco/sorgente di calore)",
+    "answers": {
+      "A": "La reazione di combustione (incendio) può avvenire lo stesso con percentuali elevate di ossigeno in aria",
+      "B": "La reazione di combustione (incendio) non ha luogo",
+      "C": "La reazione di combustione (incendio) può avvenire lo stesso se in presenza di un’adeguata quantità di materiale combustibile"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "05",
+    "question_text": "La propagazione della combustione richiede la presenza contemporanea di",
+    "answers": {
+      "A": "Combustibile, comburente e temperatura adeguata",
+      "B": "Combustibili e temperatura adeguata",
+      "C": "Comburente e temperatura adeguata"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "06",
+    "question_text": "Il combustibile è:",
+    "answers": {
+      "A": "Qualunque sostanza ossidante, in genere l’ossigeno presente nell’aria, che partecipa alla reazione di combustione",
+      "B": "Il calore fornito alle sostanze combustibili e comburenti per attivare la reazione di combustione",
+      "C": "Qualunque sostanza che, ossidandosi, partecipa alla reazione chimica di combustione"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "07",
+    "question_text": "Il comburente è:",
+    "answers": {
+      "A": "una sostanza che a contatto con altre sostanze combustibili provoca una reazione endotermica",
+      "B": "una sostanza che a contatto con altre sostanze combustibili provoca una reazione esotermica",
+      "C": "una sostanza che a contatto con altre sostanze comburenti provoca una reazione esotermica"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "08",
+    "question_text": "Per ottenere lo spegnimento dell’incendio si può ricorrere",
+    "answers": {
+      "A": "al solo raffreddamento",
+      "B": "all’esaurimento del combustibile e/o al soffocamento",
+      "C": "a una qualsiasi combinazione di soffocamento, raffreddamento, inibizione chimica, esaurimento del combustibile"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "09",
+    "question_text": "Per ottenere lo spegnimento dell’incendio si può ricorrere all’esaurimento del combustibile, che consiste",
+    "answers": {
+      "A": "Nell’allontanamento o separazione della sostanza combustibile dal focolaio d’incendio;",
+      "B": "Nella separazione del comburente dal combustibile o riduzione della concentrazione di comburente in aria;",
+      "C": "Nella sottrazione di calore fino ad ottenere una temperatura inferiore a quella necessaria al mantenimento della combustione;"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "10",
+    "question_text": "Per ottenere lo spegnimento dell’incendio si può ricorrere al soffocamento, che consiste",
+    "answers": {
+      "A": "Nell’allontanamento o separazione della sostanza combustibile dal focolaio d’incendio;",
+      "B": "Nella separazione del comburente dal combustibile o riduzione della concentrazione di comburente in aria;",
+      "C": "Nella sottrazione di calore fino ad ottenere una temperatura inferiore a quella necessaria al mantenimento della combustione;"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "11",
+    "question_text": "Per ottenere lo spegnimento dell’incendio si può ricorrere al raffreddamento, che consiste",
+    "answers": {
+      "A": "Nell’allontanamento o separazione della sostanza combustibile dal focolaio d’incendio;",
+      "B": "Nella separazione del comburente dal combustibile o riduzione della concentrazione di comburente in aria;",
+      "C": "Nella sottrazione di calore fino ad ottenere una temperatura inferiore a quella necessaria al mantenimento della combustione;"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "12",
+    "question_text": "Gli incendi, in relazione allo stato chimico-fisico dei materiali combustibili, si distinguono in classi:",
+    "answers": {
+      "A": "Si, in cinque classi: A, B, C, D ed F",
+      "B": "Si, in tre classi: A, B e C",
+      "C": "No, si distinguono in categorie: 1, 2, 3, 4 e 5"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "13",
+    "question_text": "Gli incendi di Classe A, in relazione allo stato fisico dei materiali combustibili, sono:",
+    "answers": {
+      "A": "incendi di materiali solidi con formazione di braci (carta, cartoni, libri, legna, segatura, ….)",
+      "B": "incendi di liquidi infiammabili e solidi che possono liquefare (petrolio, vernici, nafta, benzina ….)",
+      "C": "incendi di gas infiammabili (metano, propano, g.p.l., cloro, idrogeno ….)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "14",
+    "question_text": "Gli incendi di Classe B, in relazione allo stato fisico dei materiali combustibili, sono:",
+    "answers": {
+      "A": "incendi di materiali solidi con formazione di braci (carta, cartoni, libri, legna, segatura, ….)",
+      "B": "incendi di liquidi infiammabili e solidi che possono liquefare (petrolio, vernici, nafta, benzina ….)",
+      "C": "incendi di gas infiammabili (metano, propano, g.p.l., cloro, idrogeno ….)"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "15",
+    "question_text": "Gli incendi di Classe C, in relazione allo stato fisico dei materiali combustibili, sono:",
+    "answers": {
+      "A": "incendi di materiali solidi con formazione di braci (carta, cartoni, libri, legna, segatura, ….)",
+      "B": "incendi di liquidi infiammabili e solidi che possono liquefare (petrolio, vernici, nafta, benzina ….)",
+      "C": "incendi di gas infiammabili (metano, propano, g.p.l., cloro, idrogeno ….)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "16",
+    "question_text": "Gli incendi di Classe D, in relazione allo stato fisico dei materiali combustibili, sono:",
+    "answers": {
+      "A": "incendi di materiali solidi con formazione di braci (carta, cartoni, libri, legna, segatura, ….)",
+      "B": "incendi di metalli combustibili e sostanze chimiche contenenti ossigeno comburente (magnesio, potassio, fosforo, sodio, titanio, alluminio, carburi, nitrati, clorati, perclorati, perossidi ….).",
+      "C": "incendi che interessano sostanze usate nella cottura (oli e grassi vegetali o animali)"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "17",
+    "question_text": "Gli incendi di Classe F, in relazione allo stato fisico dei materiali combustibili, sono:",
+    "answers": {
+      "A": "incendi di materiali solidi con formazione di braci (carta, cartoni, libri, legna, segatura, ….)",
+      "B": "incendi di metalli combustibili e sostanze chimiche contenenti ossigeno comburente (magnesio, potassio, fosforo, sodio, titanio, alluminio, carburi, nitrati, clorati, perclorati, perossidi ….).",
+      "C": "incendi che interessano sostanze usate nella cottura (oli e grassi vegetali o animali)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "18",
+    "question_text": "Il combustibile, sostanza che si trasforma durante l’incendio, può trovarsi allo stato solido, liquido o gassoso:",
+    "answers": {
+      "A": "No, i combustibili sono sostanze solo allo stato solido",
+      "B": "No, i combustibili sono sostanze che possono essere solo allo stato solido o liquido",
+      "C": "Si, i combustibili possono trovarsi in uno dei tre stati (combustibile solido, liquido o gassoso)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "19",
+    "question_text": "La temperatura in corrispondenza della quale inizia la combustione è definita:",
+    "answers": {
+      "A": "Temperatura di infiammabilità",
+      "B": "Temperatura di ebollizione",
+      "C": "temperatura di accensione o temperatura di ignizione"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "20",
+    "question_text": "La più bassa temperatura alla quale un combustibile liquido sviluppa vapori in quantità sufficiente da formare con l'aria una miscela che, in presenza di innesco, si accende è definita",
+    "answers": {
+      "A": "Temperatura di infiammabilità",
+      "B": "Temperatura di combustione o accensione",
+      "C": "Temperatura di fusione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "21",
+    "question_text": "In presenza di liquidi infiammabili (combustibili), la probabilità che si formino vapori in quantità tali da essere incendiati",
+    "answers": {
+      "A": "aumenta con il diminuire della temperatura di infiammabilità",
+      "B": "aumenta con l’aumentare della temperatura di infiammabilità",
+      "C": "Non varia al variare della temperature di infiammabilità"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "22",
+    "question_text": "Un liquido “infiammabile” (combustibile), ai fini del rischio incendio/esplosione:",
+    "answers": {
+      "A": "È più pericoloso se ha basse temperature di infiammabilità",
+      "B": "È più pericoloso se ha alte temperature di infiammabilità",
+      "C": "La pericolosità dei liquidi infiammabili non dipendente dalla temperatura di infiammabilità"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "23",
+    "question_text": "Con limiti di infiammabilità di una sostanza (gassosa o allo stato aeriforme) si intende:",
+    "answers": {
+      "A": "le percentuali in volume di combustibile nella miscela aria – combustibile entro le quali può avvenire la combustione",
+      "B": "le percentuali in volume di comburente nella miscela aria – combustibile entro le quali può avvenire la combustione",
+      "C": "la temperatura in corrispondenza della quale un liquido combustibile è in grado di emettere vapori in quantità sufficiente da formare con l'aria una miscela che, in presenza di innesco, si accende"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "24",
+    "question_text": "Il “limite inferiore di infiammabilità” di una sostanza (gassosa o allo stato aeriforme):",
+    "answers": {
+      "A": "rappresenta la minima concentrazione di comburente, in fase gas, presente nella miscela aria-combustibile che consente a quest'ultima, se innescata, di reagire dando luogo ad una combustione in grado di propagarsi a tutta la miscela.",
+      "B": "rappresenta la minima concentrazione di combustibile, in fase gas, presente nella miscela aria-combustibile che consente a quest'ultima, se innescata, di reagire dando luogo ad una combustione in grado di propagarsi a tutta la miscela.",
+      "C": "rappresenta la massima concentrazione di combustibile, in fase gas, presente nella miscela aria-combustibile che consente a quest’ultima, se innescata, di reagire dando luogo ad una combustione in grado di propagarsi a tutta la miscela."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "25",
+    "question_text": "Il “limite superiore di infiammabilità” di una sostanza (gassosa o allo stato aeriforme):",
+    "answers": {
+      "A": "rappresenta la minima concentrazione di comburente, in fase gas, presente nella miscela aria-combustibile che consente a quest'ultima, se innescata, di reagire dando luogo ad una combustione in grado di propagarsi a tutta la miscela.",
+      "B": "rappresenta la minima concentrazione di combustibile, in fase gas, presente nella miscela aria-combustibile che consente a quest'ultima, se innescata, di reagire dando luogo ad una combustione in grado di propagarsi a tutta la miscela.",
+      "C": "rappresenta la massima concentrazione di combustibile, in fase gas, presente nella miscela aria-combustibile che consente a quest’ultima, se innescata, di reagire dando luogo ad una combustione in grado di propagarsi a tutta la miscela."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "26",
+    "question_text": "Con il termine “campo di infiammabilità” intendiamo:",
+    "answers": {
+      "A": "L’intervallo di concentrazione “miscela aria – combustibile” compreso fra il limite inferiore di infiammabilità ed il limite superiore, caratteristici per ciascuna sostanza",
+      "B": "L’intervallo di temperature in corrispondenza della quale un liquido combustibile è in grado di emettere vapori in quantità sufficiente da formare con l'aria una miscela che, in presenza di innesco, si accende",
+      "C": "L’intervallo di temperature in corrispondenza della quale un liquido combustibile o un gas si innescano"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "27",
+    "question_text": "La temperatura di accensione",
+    "answers": {
+      "A": "rappresenta la minima temperatura alla quale un combustibile liquido sviluppa vapori in quantità tale da formare con l'aria una miscela che, in presenza di innesco, brucia spontaneamente",
+      "B": "Rappresenta la temperatura in corrispondenza della quale un liquido va in ebollizione",
+      "C": "rappresenta la minima temperatura alla quale una sostanza combustibile (solida, liquida o gassosa), in presenza di aria inizia a bruciare spontaneamente in modo continuo senza necessità di innesco o di energia dall’esterno"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "28",
+    "question_text": "Il campo di esplosività rappresenta:",
+    "answers": {
+      "A": "l’intervallo nel quale la percentuale in volume di miscela aria-combustibile se innescata da origine ad una reazione di combustione",
+      "B": "l’intervallo nel quale la percentuale in volume di miscela “aria-combustibile” se innescata da origine ad una esplosione",
+      "C": "l’intervallo nel quale la percentuale in volume di miscela aria-combustibile se innescata da origine solo ad una detonazione"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "29",
+    "question_text": "Il Limite inferiore di esplosività è:",
+    "answers": {
+      "A": "la minima concentrazione di combustibile, in fase gas, presente nella miscela aria-combustibile che consente a quest'ultima, se innescata, di reagire dando luogo ad una esplosione",
+      "B": "l’intervallo nel quale la percentuale in volume di miscela aria-combustibile se innescata da origine ad una esplosione",
+      "C": "la massima concentrazione di combustibile nella miscela aria-combustibile che consente a quest’ultima, se innescata, di reagire dando luogo ad una esplosione."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "30",
+    "question_text": "Il Limite superiore di esplosività è:",
+    "answers": {
+      "A": "la minima concentrazione di combustibile, in fase gas, presente nella miscela aria-combustibile che consente a quest'ultima, se innescata, di reagire dando luogo ad una esplosione",
+      "B": "l’intervallo nel quale la percentuale in volume di miscela aria-combustibile se innescata da origine ad una esplosione",
+      "C": "la massima concentrazione di combustibile nella miscela aria-combustibile che consente a quest’ultima, se innescata, di reagire dando luogo ad una esplosione."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "31",
+    "question_text": "La combustione delle sostanze solide è caratterizzata dai seguenti parametri:",
+    "answers": {
+      "A": "tipologia, pezzatura e forma del materiale",
+      "B": "grado di porosità contenuto dell’umidità del materiale e ventilazione",
+      "C": "da tutti i parametri indicati negli altri due punti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "32",
+    "question_text": "Per i combustibili liquidi, la reazione di combustione, in presenza di innesco, si genera quando:",
+    "answers": {
+      "A": "il liquido emette una quantità di vapori sufficienti, opportunamente miscelati con l’aria",
+      "B": "Il liquido a una bassa temperatura di combustione o accensione",
+      "C": "Il liquido non è chiuso in un contenitore metallico"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "33",
+    "question_text": "In funzione della temperatura di infiammabilità i liquidi combustibili",
+    "answers": {
+      "A": "Vengono raggruppati in cinque classi: 1, 2, 3, 4 e 5",
+      "B": "Vengono raggruppati in cinque classi: A, B, C, D ed F",
+      "C": "Vengono raggruppati in tre categorie: A, B e C"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "34",
+    "question_text": "I liquidi di categoria “A” sono",
+    "answers": {
+      "A": "i liquidi aventi temperatura di infiammabilità inferiore a 21°C",
+      "B": "liquidi aventi temperatura di infiammabilità compresa tra 21°C e 65°C",
+      "C": "liquidi aventi temperatura di infiammabilità oltre 65° e fino a 125°C"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "35",
+    "question_text": "I liquidi di categoria “B” sono",
+    "answers": {
+      "A": "i liquidi aventi temperatura di infiammabilità inferiore a 21°C",
+      "B": "liquidi aventi temperatura di infiammabilità compresa tra 21°C e 65°C",
+      "C": "liquidi aventi temperatura di infiammabilità oltre 65° e fino a 125°C"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "36",
+    "question_text": "I liquidi di categoria “C” sono",
+    "answers": {
+      "A": "i liquidi aventi temperatura di infiammabilità inferiore a 21°C",
+      "B": "liquidi aventi temperatura di infiammabilità compresa tra 21°C e 65°C",
+      "C": "liquidi aventi temperatura di infiammabilità oltre 65° e fino a 125°C"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "37",
+    "question_text": "I combustibili gassosi possono essere conservati:",
+    "answers": {
+      "A": "in due modalità diverse (compressi o liquefatti) a seconda delle loro caratteristiche fisiche ed in particolare della temperatura critica",
+      "B": "in quattro modalità diverse (compressi, liquefatti, refrigerati, disciolti) a seconda delle loro caratteristiche chimico-fisiche ed in particolare della temperatura critica",
+      "C": "Solo liquefatti"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "38",
+    "question_text": "I combustibili gassosi sono:",
+    "answers": {
+      "A": "quelle sostanze che si trovano allo stato gassoso nelle condizioni alta pressione e di alta temperatura (almeno pressione di 10 bar e temperatura di circa 100°C).",
+      "B": "I combustibili che, a seguito della reazione di combustione, si trasformano in sostanze gassose",
+      "C": "quelle sostanze che si trovano allo stato gassoso nelle condizioni normali di pressione e di temperatura (pressione atmosferica e temperatura di circa 15°C)."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "39",
+    "question_text": "I combustibili gassosi, in relazione alla densità relativa all’aria, sono classificati gas pesanti:",
+    "answers": {
+      "A": "se la densità relativa all’aria è minore del valore di soglia 0.8 (es. metano,ecc.).",
+      "B": "se la densità relativa all’aria è maggiore del valore di soglia 0.8 (es. GPL, acetilene, ecc.).",
+      "C": "se la densità relativa all’aria è maggiore del valore di soglia 1.0"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "40",
+    "question_text": "I combustibili gassosi, in relazione alla densità relativa all’aria, sono classificati gas leggeri:",
+    "answers": {
+      "A": "se la densità relativa all’aria è minore del valore di soglia 0.8 (es. metano,ecc.).",
+      "B": "se la densità relativa all’aria è maggiore del valore di soglia 0.8 (es. GPL, acetilene, ecc.).",
+      "C": "se la densità relativa all’aria è maggiore del valore di soglia 1.0"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "41",
+    "question_text": "Il calore",
+    "answers": {
+      "A": "È la causa principale della propagazione degli incendi",
+      "B": "esprime la quantità massima di energia che si può ricavare dalla combustione completa di 1 kg di sostanza combustibile (o da 1 m3 di gas) a 0 °C e 1 atm",
+      "C": "Esprime la massima temperatura che potrebbe essere raggiunta teoricamente nel corso di una combustione se tutto il calore sviluppato fosse speso unicamente per riscaldare i prodotti della combustione stessa"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "42",
+    "question_text": "I meccanismi con cui una sorgente d’ignizione può scambiare calore con un combustibile sono",
+    "answers": {
+      "A": "conduzione, convezione e irraggiamento.",
+      "B": "solo irraggiamento",
+      "C": "solo convezione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "43",
+    "question_text": "Affinché la combustione abbia luogo è necessaria la presenza di una fonte di innesco, cioè:",
+    "answers": {
+      "A": "di una adeguata fiamma libera che, lambendo il materiale combustibile, dia la necessaria energia per l’avvio dell’“incendio non per forza superiore all’energia di attivazione",
+      "B": "di una adeguata sorgente di calore che dia la necessaria energia per l’avvio dell’“incendio”, che deve essere superiore all’energia di attivazione",
+      "C": "Di un adeguata percentuale di ossigeno nell’aria"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "44",
+    "question_text": "Le principali sorgenti di attivazione dell’incendio sono",
+    "answers": {
+      "A": "Tutte quelle indicate negli altri punti",
+      "B": "Attrito, radiazioni termiche, reazioni chimiche esotermiche e autocombustione",
+      "C": "Fiamme, Superfici calde e scintille e archi elettrici,"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "45",
+    "question_text": "Si ha calore per attrito:",
+    "answers": {
+      "A": "quando si ha sfregamento tra due materiali.",
+      "B": "quando il calore d’innesco avviene nelle forme della convezione, conduzione e irraggiamento termico",
+      "C": "quando una fiamma, una scintilla o altro materiale incandescente entra in contatto con un materiale combustibile in presenza di ossigeno"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "46",
+    "question_text": "Si ha autocombustione o riscaldamento spontaneo:",
+    "answers": {
+      "A": "quando il calore viene prodotto dallo stesso combustibile che si innesca senza sorgenti esterne di attivazione",
+      "B": "quando il calore d’innesco avviene nelle forme della convezione, conduzione e irraggiamento termico",
+      "C": "quando una fiamma, una scintilla o altro materiale incandescente entra in contatto con un materiale combustibile in presenza di ossigeno"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "47",
+    "question_text": "Il calore radiante emesso da caminetti e stufe può innescare un incendio?",
+    "answers": {
+      "A": "Si, se il materiale investito dalla radiazione termica raggiunge la temperatura di accensione",
+      "B": "No, i materiali combustibili non possono ma essere innescati per irraggiamento del calore",
+      "C": "No, i materiali combustibili si innescano solo se a contatto diretto con fonti di calore"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "48",
+    "question_text": "Una reazione di combustione può produrre",
+    "answers": {
+      "A": "solo fiamme",
+      "B": "calore, fiamme, gas e fumi",
+      "C": "solo calore, gas e fumi"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "49",
+    "question_text": "I gas di combustione",
+    "answers": {
+      "A": "è la quantità di aria necessaria per raggiungere la combustione completa di una determinata quantità di combustibile",
+      "B": "sono quei prodotti allo stato gassoso che si hanno prima della reazione di combustione",
+      "C": "sono quei prodotti della combustione che rimangono allo stato gassoso anche quando raggiungono, raffreddandosi, la temperatura ambiente."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "50",
+    "question_text": "Le fiamme",
+    "answers": {
+      "A": "sono formate da piccolissime particelle solide (aerosol), liquide (nebbie o vapori condensati) disperse nei gas prodotti durante la combustione",
+      "B": "sono costituite dall'emissione di luce come reazione conseguente alla combustione di gas sviluppatosi in un incendio",
+      "C": "sono quei prodotti della combustione che rimangono allo stato gassoso anche quando raggiungono, raffreddandosi, la temperatura ambiente."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "51",
+    "question_text": "I fumi",
+    "answers": {
+      "A": "sono formati da piccolissime particelle solide (aerosol), liquide (nebbie o vapori condensati) disperse nei gas prodotti durante la combustione",
+      "B": "sono costituiti dall'emissione di luce come reazione conseguente alla combustione di gas sviluppatosi in un incendio",
+      "C": "sono quei prodotti della combustione che rimangono allo stato gassoso anche quando raggiungono, raffreddandosi, la temperatura ambiente."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "52",
+    "question_text": "Le sostanze estinguenti sono",
+    "answers": {
+      "A": "sostanze che a contatto con altre sostanze, soprattutto se infiammabili, provocano una forte reazione esotermica",
+      "B": "sostanze aventi la proprietà di interrompere la combustione",
+      "C": "sostanze che, in presenza di comburenti, possono comunque sostenere un processo di combustione"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "53",
+    "question_text": "I principi di azione di spegnimento degli incendi sono:",
+    "answers": {
+      "A": "solo raffreddamento",
+      "B": "solo sottrazione del combustibile e soffocamento",
+      "C": "raffreddamento, sottrazione del combustibile, soffocamento e inibizione chmica"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "54",
+    "question_text": "I principi di azione di spegnimento degli incendi (soffocamento, raffreddamento, ecc) sono gli stessi per tutti gli agenti estinguenti",
+    "answers": {
+      "A": "No, ciascun agente estinguente, generalmente, è in grado di esercitare in modo efficace solo alcune specifiche azioni di spegnimento",
+      "B": "Si, ogni agente estinguente agisce esercitando tutte le azioni di spegnimento allo stesso modo",
+      "C": "No, ciascun agente estinguente è in grado di esercitare esclusivamente una singola azione di spegnimento"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "55",
+    "question_text": "Le sostanze estinguenti normalmente utilizzate sono",
+    "answers": {
+      "A": "Solo l’acqua, la schiuma e le polveri",
+      "B": "Solo i gas inerti (Ar, N, CO2)",
+      "C": "Tutte le sostanze elencate negli altri punti possono essere utilizzate come agenti estinguenti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "56",
+    "question_text": "Nello spegnimento di un incendio, l’acqua, agisce per:",
+    "answers": {
+      "A": "raffreddamento e soffocamento",
+      "B": "Solo soffocamento",
+      "C": "inibizione chimica"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "57",
+    "question_text": "Nello spegnimento di un incendio, le polveri, agiscono per:",
+    "answers": {
+      "A": "raffreddamento e soffocamento",
+      "B": "inibizione chimica",
+      "C": "tutti i parametri indicati negli altri due punti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "58",
+    "question_text": "Nello spegnimento di un incendio, i gas inerti, come Azoto e Argon, agiscono per:",
+    "answers": {
+      "A": "raffreddamento",
+      "B": "soffocamento",
+      "C": "inibizione chimica"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "59",
+    "question_text": "Nello spegnimento di un incendio, l’anidride carbonica (CO2), agisce per:",
+    "answers": {
+      "A": "soffocamento",
+      "B": "soffocamento e raffreddamento",
+      "C": "inibizione chimica"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "60",
+    "question_text": "La scelta dell’agente estinguente:",
+    "answers": {
+      "A": "Dipende dalle caratteristiche delle proprietà della sostanza estinguente, dalle dimensioni del fuoco prevedibile e dalla natura dei prodotti combustibili",
+      "B": "Dipende solo dalle caratteristiche delle proprietà della sostanza estinguente",
+      "C": "È effettuata dal Datore di Lavoro, sulla base del suo giudizio esperto"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "61",
+    "question_text": "L’impiego dell’acqua come agente estinguente è generalmente vietato in presenza di impianti elettrici sotto tensione",
+    "answers": {
+      "A": "No, mai",
+      "B": "No, l’uso dell’acqua è vietato solo in presenza di sostanze reagenti con essa in modo violento ed esplosivo o che possono dar luogo a prodotti tossici o corrosivi",
+      "C": "Si"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "62",
+    "question_text": "L’impiego dell’acqua come agente estinguente è vietato in presenza di sostanze reagenti con essa in modo violento ed esplosivo o che possono dar luogo a prodotti tossici o corrosivi",
+    "answers": {
+      "A": "No, l’importante è provare a spegnere il principio di incendio",
+      "B": "No, l’uso dell’acqua è vietato solo in presenza di impianti elettrici",
+      "C": "Si"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "63",
+    "question_text": "L’impiego dell’acqua come agente estinguente può essere sconsigliato in caso di ambienti con presenza di apparecchiature delicate e documenti a causa del danno che potrebbe derivarne per gli stessi",
+    "answers": {
+      "A": "No, l’importante è provare a spegnere sempre e comunque il principio di incendio",
+      "B": "Si, però solo nei luoghi di lavoro classificati a basso rischio di incendio",
+      "C": "Si"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "64",
+    "question_text": "Le polveri utilizzate come agenti estinguenti sono sempre idonee per qualunque classe di incendio",
+    "answers": {
+      "A": "No, esistono diverse tipologie di polveri che forniscono prestazioni diverse a seconda della classe di incendio",
+      "B": "No, le polveri sono efficaci solo per gli incendi di classe A",
+      "C": "Si"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "65",
+    "question_text": "Le schiume sono agenti estinguenti",
+    "answers": {
+      "A": "costituiti da una miscela di acqua, liquido schiumogeno e aria (o altro gas inerte)",
+      "B": "costituiti da sostanze liquide che vengono sversate direttamente sul materiale in combustione",
+      "C": "Costituiti da sostanze liquide che quando vengono utilizzate si trasformano in gas inerti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "66",
+    "question_text": "Le schiume hanno le stesse limitazioni di impiego dell’acqua",
+    "answers": {
+      "A": "Si, essendo l’acqua un componente essenziale della schiuma estinguente",
+      "B": "No, essendo un aggregato di bolle di gas non ha limitazioni di impiego",
+      "C": "Si, ma solo per le attività che non possono essere classificate a basso rischio di incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "67",
+    "question_text": "Le schiume sono molto efficaci",
+    "answers": {
+      "A": "Su incendio che coinvolgono combustibili solidi e liquidi infiammabili",
+      "B": "Su incendi che coinvolgono sostanze gassose",
+      "C": "Su incendi di classe D"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "68",
+    "question_text": "Le sostanze estinguenti gassose sono ugualmente efficaci per tutte le classi di incendio",
+    "answers": {
+      "A": "Si,",
+      "B": "No, sono generalmente molto efficaci su incendi di liquidi e gas infiammabili o, non essendo conduttrici, incendi che coinvolgono apparecchiature ed impianti elettrici sotto tensione",
+      "C": "No, sono generalmente molto efficaci solo su incendi di materiali organici"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "69",
+    "question_text": "La CO2 è generalmente sconsigliata su apparecchiature sensibili alle brusche variazioni di temperatura",
+    "answers": {
+      "A": "Si,",
+      "B": "No, la CO2 agisce solo per soffocamento non determinando problemi di raffreddamento",
+      "C": "Si, ma solo su apparecchiature sotto tensione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "70",
+    "question_text": "Con il termine “rischio di incendio” intendiamo",
+    "answers": {
+      "A": "la probabilità che l’evento incendio si verifichi (frequenza) e l’entità dei danni sulle persone e i beni presenti negli ambienti considerati conseguenti al verificarsi dell’evento (magnitudo)",
+      "B": "La proprietà o la qualità intrinseca di determinati materiali o attrezzature, oppure metodologie e pratiche del lavoro o di utilizzo di un ambiente”, “potenzialmente capaci di causare un incendio”",
+      "C": "Nessuna delle definizioni riportate negli altri punti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "71",
+    "question_text": "La mitigazione del “rischio di incendio” è possibile attraverso una adeguata progettazione e realizzazione",
+    "answers": {
+      "A": "di sole misure di prevenzione degli incendi (es: realizzazione impianti a regola d’arte …) e di protezione (es: installazione estintori, idranti, …)",
+      "B": "di sole misure precauzionali di esercizio (misure gestionali)",
+      "C": "di misure di prevenzione degli incendi (es: realizzazione impianti a regola d’arte …), di protezione (es: installazione estintori, idranti, …) e di misure precauzionali di esercizio (misure gestionali)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "72",
+    "question_text": "Le misure di prevenzione, propriamente dette, sono",
+    "answers": {
+      "A": "tutte le misure finalizzate alla riduzione del rischio incendio mediante la riduzione della probabilità/frequenza di accadimento dell’evento (impianti a regola d’arte, …)",
+      "B": "tutte le misure finalizzate alla riduzione del rischio incendio mediante la riduzione del danno conseguente all’evento (es: impianti antincendio, porte tagliafuoco, vie di esodo, …)",
+      "C": "Tutte le misure finalizzate al mantenimento del livello di sicurezza raggiunto nella progettazione della sicurezza antincendio del luogo di lavoro (manutenzione, controllo, sorveglianza, formazione, addestramento, pianificazione emergenza, e…."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "73",
+    "question_text": "Nei luoghi di lavoro, in conformità alle disposizioni dettate dal Dlgs 81/2008, è sempre obbligatorio per il Datore di Lavoro adottare idonee misure per prevenire gli incendi e tutelare l’incolumità delle persone",
+    "answers": {
+      "A": "No, si attuano solo se a seguito di specifica valutazione del rischio incendio il luogo di lavoro non risulta a rischio di incendio basso",
+      "B": "No, solo per i luoghi di lavoro che sono contemporaneamente attività soggette ai controlli dei vigili del fuoco",
+      "C": "Si, nei luoghi di lavoro è sempre obbligatorio adottare misure per prevenire gli incendi"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "74",
+    "question_text": "Le misure di protezione sono",
+    "answers": {
+      "A": "tutte le misure finalizzate alla riduzione del rischio incendio mediante la riduzione della probabilità/frequenza di accadimento dell’evento (impianti a regola d’arte, …)",
+      "B": "tutte le misure finalizzate alla riduzione del rischio incendio mediante la riduzione del danno conseguente all’evento (es: impianti antincendio, porte tagliafuoco, vie di esodo, …)",
+      "C": "Tutte le misure finalizzate al mantenimento del livello di sicurezza raggiunto nella progettazione della sicurezza antincendio del luogo di lavoro (manutenzione, controllo, sorveglianza, formazione, addestramento, pianificazione emergenza, e…."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "75",
+    "question_text": "Le misure di protezione attiva sono",
+    "answers": {
+      "A": "tutti quei dispositivi che, a seguito della rivelazione di un incendio, sono in grado di esplicare l’azione protettiva senza richiedere alcuna azione (impiantistica o umana)",
+      "B": "tutti quei dispositivi che, a seguito della rivelazione di un incendio, per esplicare l’azione protettiva necessitano di un intervento o un’azione (impiantistica o umana)",
+      "C": "tutti quei dispositivi che consentono di ridurre la probabilità che si inneschi un incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "76",
+    "question_text": "Le misure di protezione passiva sono",
+    "answers": {
+      "A": "tutti quei dispositivi che, a seguito della rivelazione di un incendio, sono in grado di esplicare l’azione protettiva senza richiedere alcuna azione (impiantistica o umana)",
+      "B": "tutti quei dispositivi che, a seguito della rivelazione di un incendio, per esplicare l’azione protettiva necessitano di un intervento o un’azione (impiantistica o umana)",
+      "C": "tutti quei dispositivi che consentono di ridurre la probabilità che si inneschi un incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "77",
+    "question_text": "I sistemi di controllo dell’incendio (estintori, idranti, naspi, …) sono",
+    "answers": {
+      "A": "Misure di protezione passiva in quanto, per esplicare l’azione protettiva non necessitano di alcuna azione (impiantistica o umana)",
+      "B": "Misure di protezione attiva in quanto, per esplicare l’azione protettiva necessitano di un intervento o un’azione (impiantistica o umana)",
+      "C": "Sono misure di prevenzione in quanto, la loro installazione consente di ridurre la frequenza di accadimento degli incendi"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "78",
+    "question_text": "Il sistema di esodo (vie di esodo verticali, orizzontali, …) sono",
+    "answers": {
+      "A": "Misure di protezione passiva in quanto, per esplicare l’azione protettiva non necessitano di alcuna azione (impiantistica o umana)",
+      "B": "Misure di protezione attiva in quanto, per esplicare l’azione protettiva necessitano di un intervento o un’azione (impiantistica o umana)",
+      "C": "Sono misure di prevenzione in quanto, la loro realizzazione consente di ridurre la frequenza di accadimento degli incendi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "79",
+    "question_text": "Le porte EI “tagliafuoco” sono",
+    "answers": {
+      "A": "Misure di protezione passiva in quanto, per esplicare l’azione protettiva non necessitano di alcuna azione (impiantistica o umana)",
+      "B": "Misure di protezione attiva in quanto, per esplicare l’azione protettiva necessitano di un intervento o un’azione (impiantistica o umana)",
+      "C": "Sono misure di prevenzione in quanto, la loro realizzazione consente di ridurre la frequenza di accadimento degli incendi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "80",
+    "question_text": "Le porte EI “tagliafuoco”, munite di “fermi elettromagnetici in apertura” asserviti a impianti IRAI, sono",
+    "answers": {
+      "A": "Misure di protezione passiva in quanto, per esplicare l’azione protettiva non necessitano di alcuna azione (impiantistica o umana)",
+      "B": "Misure di protezione attiva in quanto, per esplicare l’azione protettiva necessitano di un intervento o un’azione (impiantistica o umana)",
+      "C": "Sono misure di prevenzione in quanto, la loro realizzazione consente di ridurre la frequenza di accadimento degli incendi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "81",
+    "question_text": "Nell’ambito della sicurezza antincendio, il rischio per la salvaguardia dell’incolumità delle persone è caratterizzato",
+    "answers": {
+      "A": "dalla caratteristica prevalente degli occupanti (occ) e dalla velocità caratteristica prevalente di crescita dell’incendio (),",
+      "B": "Solo dalla velocità di crescita dell’incendio (),",
+      "C": "Solo dalle caratteristiche degli occupanti (occ)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "82",
+    "question_text": "Che cosa si intende per fattore occ nell’individuazione del profilo di rischio Rvita:",
+    "answers": {
+      "A": "si intendono le caratteristiche prevalenti degli occupanti che sono classificate in 5 categorie, in base allo stato di veglia e di conoscenza del luogo",
+      "B": "si intendono le caratteristiche degli occupanti che per vulnerabilità sono più rappresentativi dell’attività svolta nell’ambito considerato (persone anziane, bambini, ecc)",
+      "C": "si intendono le caratteristiche degli occupanti che per numerosità e tipologia sono mediamente rappresentativi dell’attività svolta nell’ambito considerato"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "83",
+    "question_text": "La velocità caratteristica prevalente di crescita dell’incendio (), fattore necessario per caratterizzare il rischio per la salvaguarda dell’incolumità delle persone",
+    "answers": {
+      "A": "Rappresenta la velocità caratteristica prevalente di crescita dell’incendio, riferita al tempo t in secondi impiegato dalla potenza termica per raggiungere il valore di 1000 kW",
+      "B": "È la velocità di combustione del materiale mc [kg\\s]",
+      "C": "La velocità di crescita dell’incendio non è un fattore importante per la valutazione del rischio al quale sono esposte le persone"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "84",
+    "question_text": "L’incendio è",
+    "answers": {
+      "A": "qualunque reazione chimica nella quale un combustibile, sostanza ossidabile, reagisce con un comburente, sostanza ossidante, liberando energia, in genere sotto forma di calore",
+      "B": "qualunque reazione chimica che avviene in un luogo di lavoro nella quale un combustibile, sostanza ossidabile, reagisce con un comburente, sostanza ossidante, liberando energia, in genere sotto forma di calore",
+      "C": "una combustione in atmosfera di ossigeno (quello contenuto nell’aria), che avviene in un luogo non predisposto ad accoglierla e che per tale motivo spesso sfugge al controllo dell’uomo"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "85",
+    "question_text": "La severità dell'incendio dipende",
+    "answers": {
+      "A": "Dalla quantità e dalla tipologia dei materiali combustibili e dalla loro distribuzione",
+      "B": "Dalle caratteristiche di ventilazione e dalla geometria degli ambienti interessati dall’incendio",
+      "C": "Da tutti i fattori elencati negli altri due punti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "86",
+    "question_text": "Nell’evoluzione di un incendio si possono individuare le seguenti fasi caratteristiche",
+    "answers": {
+      "A": "Fase di ignizione, fase di propagazione, punto di flash over, fase di incendio generalizzato e fase di estinzione",
+      "B": "Fase di ignizione, fase di propagazione e incendio generalizzato (flash over)",
+      "C": "Fase di ignizione, fase di propagazione (flash over) e fase di estinzione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "87",
+    "question_text": "Nell’evoluzione di un incendio la fase iniziale o di ignizione di un incendio",
+    "answers": {
+      "A": "È caratterizzata dalla combustione di oggetti limitrofi alla zona di innesco con aumento rapido della temperatura e dell’energia di irraggiamento",
+      "B": "È caratterizzata dalla transizione da uno stato di incendio localizzato alla propagazione delle fiamme a tutto il volume disponibile, con brusco incremento della temperatura, raggiungimento del flash over (oltre 500°) e crescita esponenziale della velocità di combustione",
+      "C": "è caratterizzata da un focolaio d’incendio che interessa una zona limitata dell’ambiente"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "88",
+    "question_text": "Nell’evoluzione di un incendio la fase propagazione",
+    "answers": {
+      "A": "È caratterizzata dalla combustione di oggetti limitrofi alla zona di innesco con aumento rapido della temperatura e dell’energia di irraggiamento",
+      "B": "È caratterizzata dalla transizione da uno stato di incendio localizzato alla propagazione delle fiamme a tutto il volume disponibile, con brusco incremento della temperatura, raggiungimento del flash over (oltre 500°) e crescita esponenziale della velocità di combustione",
+      "C": "è caratterizzata da un regime instabile, con un focolaio d’incendio che interessa zone limitate e temperature molto differenti da punto a punto e che possono subire rapide ed ingenti oscillazioni"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "89",
+    "question_text": "Nell’evoluzione di un incendio la fase di incendio generalizzato",
+    "answers": {
+      "A": "È caratterizzata dalla combustione di oggetti limitrofi alla zona di innesco con aumento rapido della temperatura e dell’energia di irraggiamento",
+      "B": "È caratterizzata dalla transizione da uno stato di incendio localizzato alla propagazione delle fiamme a tutto il volume disponibile, con brusco incremento della temperatura, raggiungimento del flash over (oltre 500°) e crescita esponenziale della velocità di combustione",
+      "C": "è caratterizzata da un regime instabile, con un focolaio d’incendio che interessa zone limitate e temperature molto differenti da punto a punto e che possono subire rapide ed ingenti oscillazioni"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "90",
+    "question_text": "Nell’evoluzione di un incendio la fase di raffreddamento",
+    "answers": {
+      "A": "Ha inizio quando la maggior parte del materiale combustibile presente è bruciato, ed è caratterizzata dal decremento delle temperature all’interno del locale a causa del progressivo diminuire dell’apporto termico del materiale residuo",
+      "B": "È caratterizzata dall’abbattimento delle temperature a seguito dell’azione estinguente dell’acqua",
+      "C": "è caratterizzata da un regime instabile, con un focolaio d’incendio che interessa zone limitate e temperature molto differenti da punto a punto e che possono subire rapide ed ingenti oscillazioni"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "91",
+    "question_text": "I principali effetti sull’uomo sono determinati dai prodotti della combustione, ovvero",
+    "answers": {
+      "A": "Anossia (riduzione dell’ossigeno nell’aria), azione tossica dei gas, riduzione della visibilità per il fumo e azione termica del calore prodotto",
+      "B": "Anossia (riduzione dell’ossigeno nell’aria) e azione tossica dei gas",
+      "C": "riduzione della visibilità per il fumo e azione termica del calore prodotto"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "92",
+    "question_text": "Il monossido di carbonio (CO), che generalmente si sviluppa durante gli incendi in ambienti chiusi a causa della carenza di ossigeno:",
+    "answers": {
+      "A": "È una sostanza tossica che, combinandosi con l’emoglobina dei globuli rossi del sangue, impedisce all’ossigeno di raggiungere le cellule dell’organismo",
+      "B": "E’ un gas asfissiante",
+      "C": "E’ un gas che non comporta rischi per le persone"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "93",
+    "question_text": "Il monossido di carbonio (CO), gas tossico per il sangue, che generalmente si sviluppa durante gli incendi in ambienti chiusi a causa della carenza di ossigeno:",
+    "answers": {
+      "A": "È un gas la cui presenza non viene rilevata dall’uomo poiché è inodore, incolore e non irritante",
+      "B": "E’ un gas dal colore caratteristico ed è facilmente individuabile dall’uomo",
+      "C": "E’ un gas dall’odore caratteristico di mandorle ed è facilmente percepibile dall’uomo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "94",
+    "question_text": "L’anidride carbonica, che si può sviluppare durante gli incendi in ambienti chiusi:",
+    "answers": {
+      "A": "È una sostanza tossica per il sangue che impedisce all’ossigeno di raggiungere le cellule dell’organismo",
+      "B": "E’ un gas asfissiante che, pur non producendo effetti tossici sull’organismo, può essere pericolosa perché si sostituisce all’ossigeno nell’aria",
+      "C": "E’ un gas che non comporta mai rischi per le persone"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "95",
+    "question_text": "La pulizia dei luoghi ed il mantenimento dell’ordine sono",
+    "answers": {
+      "A": "Misure preventive, in quanto concorrono alla riduzione della probabilità di innesco di incendi e alla velocità di crescita dei focolari",
+      "B": "Misure protettive, in quanto concorrono alla riduzione dei possibili danni conseguenti l’incendio",
+      "C": "Misure gestionali che non concorrono alla riduzione dei rischi di incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "96",
+    "question_text": "La prevenzione di un incendio in un luogo di lavoro può essere ottenuta",
+    "answers": {
+      "A": "solo riducendo gli inneschi efficaci",
+      "B": "solo riducendo il quantitativo di materiale combustibile presente negli ambienti",
+      "C": "anche riducendo gli inneschi efficaci e il quantitativo di materiale combustibile presente negli ambienti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "97",
+    "question_text": "Il controllo e la manutenzione regolare dei sistemi, dispositivi, attrezzature e degli impianti rilevanti ai fini della sicurezza antincendio (es: impianti elettrici, adduzione gas, impianti termici, ecc)",
+    "answers": {
+      "A": "rientrano fra le azioni necessarie per prevenire l’insorgere di incendi",
+      "B": "sono misure gestionali che non incidono sulla probabilità di accadimento di un incendio",
+      "C": "Il controllo e la manutenzione non rientrano fra le attività finalizzate alla sicurezza antincendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "98",
+    "question_text": "La gestione dei lavori di manutenzione o di modifica dell’attività (cantieri)",
+    "answers": {
+      "A": "rientra fra le azioni necessarie per prevenire l’insorgere di incendi",
+      "B": "è una misura gestionale che non incide sulla probabilità di accadimento di un incendio",
+      "C": "La pianificazione e gestione dei lavori all’interno dei luoghi di lavoro non rientra fra le attività finalizzate alla sicurezza antincendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "99",
+    "question_text": "Secondo il D.M. 3 agosto 2015 (Codice di Prevenzione Incendi), nelle attività lavorative la \"formazione ed informazione\" del personale ai rischi specifici dell’attività:",
+    "answers": {
+      "A": "E' una misura che contribuisce alla mitigazione del rischio incendio",
+      "B": "Il D.M. 3 agosto 2015 (Codice di Prevenzione Incendi) non contempla i concetti di \"formazione e informazione\"",
+      "C": "Non è una misura che contribuisce alla mitigazione del rischio incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "100",
+    "question_text": "L’adozione di istruzioni e segnaletiche contenenti i divieti e le precauzioni da osservare",
+    "answers": {
+      "A": "è una misura di prevenzione incendi",
+      "B": "è una misura di protezione incendi",
+      "C": "Non è una misura che contribuisce alla mitigazione del rischio incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "101",
+    "question_text": "La progettazione e realizzazione a regola d’arte degli impianti tecnologici e di servizio (impianti elettrici, gas, riscaldamento, eccc) può essere considerata una misura di prevenzione degli incendi",
+    "answers": {
+      "A": "Si, perché la progettazione e realizzazione deve essere effettuata in modo da limitare la probabilità di costituire causa di incendio ed esplosione",
+      "B": "No, poiché la progettazione e realizzazione ha come obiettivo quello di limitare solo la propagazione di un incendio",
+      "C": "La progettazione e realizzazione di impianti tecnologici e di servizio non influisce sul rischio incendio dell’attività lavorativa"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "102",
+    "question_text": "In un luogo di lavoro, per mantenere nel tempo il livello di sicurezza antincendio realizzato, è necessario organizzare un adeguato controllo degli ambienti (verificare che i percorsi di esodo siano sempre fruibili e liberi da ostacoli, verificare il funzionamento dei dispositivi di apertura delle porte, ecc)",
+    "answers": {
+      "A": "Si, la verifica delle condizioni di esercizio stabilite nella progettazione della sicurezza è fondamentale ai fini della mitigazione del rischio incendio",
+      "B": "No, il controllo degli ambienti di lavoro non influisce sulla sicurezza antincendio dell’attività",
+      "C": "No, il datore di lavoro ha solo l’obbligo di fare manutenzione agli impianti e alle attrezzature antincendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "103",
+    "question_text": "La segnaletica di sicurezza contribuisce alla prevenzione e protezione dai rischi di incendio",
+    "answers": {
+      "A": "Si, l’adozione della segnaletica di sicurezza favorisce la corretta gestione dell’attività anche ai fini della sicurezza antincendio",
+      "B": "No, la segnaletica è facoltativa e non contribuisce a mitigare il rischio incendio",
+      "C": "No, la segnaletica ha la finalità di prevenire solo i rischi per la salute delle persone"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "104",
+    "question_text": "La segnaletica di sicurezza contribuisce alla prevenzione e protezione dai rischi di incendio",
+    "answers": {
+      "A": "una segnaletica che, riferita ad un oggetto, ad un’attività o ad una situazione determinata, fornisce un’indicazione o una prescrizione concernente la sicurezza, e che utilizza, a seconda dei casi, un cartello, un colore, un segnale luminoso o acustico, una comunicazione verbale o un segnale gestuale",
+      "B": "una segnaletica che prescrive un determinato comportamento",
+      "C": "un segnale che vieta un comportamento che potrebbe far correre o causare un pericolo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "105",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, con segnale di divieto intendiamo",
+    "answers": {
+      "A": "un segnale che avverte di un rischio o pericolo",
+      "B": "una segnaletica che prescrive un determinato comportamento",
+      "C": "un segnale che vieta un comportamento che potrebbe far correre o causare un pericolo"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "106",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, con segnale di avvertimento intendiamo",
+    "answers": {
+      "A": "un segnale che avverte di un rischio o pericolo",
+      "B": "una segnaletica che prescrive un determinato comportamento",
+      "C": "un segnale che vieta un comportamento che potrebbe far correre o causare un pericolo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "107",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, con segnale di prescrizione intendiamo",
+    "answers": {
+      "A": "un segnale che avverte di un rischio o pericolo",
+      "B": "una segnaletica che prescrive un determinato comportamento",
+      "C": "un segnale che vieta un comportamento che potrebbe far correre o causare un pericolo"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "108",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, con segnale di con segnale di salvataggio e soccorso intendiamo",
+    "answers": {
+      "A": "un segnale che avverte di un rischio o pericolo",
+      "B": "un segnale che fornisce indicazioni relative alle uscite di sicurezza o ai mezzi di soccorso o di salvataggio",
+      "C": "un segnale che vieta un comportamento che potrebbe far correre o causare un pericolo"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "109",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, le forme e i colori utilizzati per i cartelli di sicurezza da impiegare nei luoghi di lavoro",
+    "answers": {
+      "A": "Sono puntualmente definiti nel DLgs 81/2008 in funzione del loro oggetto specifico e delle indicazioni fornite (cartelli di divieto, di avvertimento, di prescrizione, di salvataggio e per le attrezzature antincendio)",
+      "B": "Sono scelti dal Datore di Lavoro",
+      "C": "Sono scelti dal professionista incaricato della valutazione del rischio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "110",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, i cartelli di sicurezza di forma “rotonda”, con pittogramma nero su fondo bianco e boro e banda (verso il basso da sinistra a destra, inclinata di 45°) rossi sono",
+    "answers": {
+      "A": "Segnali di avvertimento",
+      "B": "Segnali di prescrizione",
+      "C": "segnali di divieto"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "111",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di divieto, che segnala il divieto di usare fiamme libere",
+      "B": "E’ un cartello di prescrizione, che prescrive di non usare fiamme libere",
+      "C": "E’ un cartello di avvertimento, che avverte che è pericoloso utilizzare fiamme libere"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "112",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di divieto, che segnala il divieto di utilizzare acqua per spegnere le fiamme",
+      "B": "E’ un cartello di prescrizione, che prescrive di non usare acqua per spegnere un fuoco",
+      "C": "E’ un cartello di avvertimento, che avverte che è pericoloso utilizzare acqua per spegnere un fuoco"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "113",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, i cartelli di sicurezza di forma “triangolare”, con pittogramma nero su fondo giallo e bordo nero sono",
+    "answers": {
+      "A": "Segnali di avvertimento",
+      "B": "Segnali di prescrizione",
+      "C": "segnali di divieto"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "114",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala un pericolo generico",
+      "B": "E’ un cartello di prescrizione, che prescrive un pericolo generico",
+      "C": "E’ un cartello di divieto, che segnala un divieto generico"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "115",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala la presenza di sostanze infiammabili",
+      "B": "E’ un cartello di prescrizione, che prescrive l’uso di sostanze infiammabili",
+      "C": "E’ un cartello di divieto, che vieta l’uso di sostanze infiammabili"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "116",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala l’esposizione ad un rischio elettrico",
+      "B": "E’ un cartello di prescrizione, che prescrive l’uso di apparecchiature alimentate elettricamente",
+      "C": "E’ un cartello di divieto, che vieta l’uso di apparecchiature alimentate elettricamente"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "117",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, i cartelli di sicurezza di forma “rotonda”, con pittogramma bianco su fondo azzurro sono",
+    "answers": {
+      "A": "Segnali di avvertimento",
+      "B": "Segnali di prescrizione",
+      "C": "segnali di divieto"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "118",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala il pericolo per le vie respiratorie",
+      "B": "E’ un cartello di prescrizione, che prescrive l’obbligo di protezione delle vie respiratorie",
+      "C": "E’ un cartello di divieto, che vieta l’utilizzo di dispositivi di protezione delle vie respiratorie"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "119",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala il pericolo per gli le mani",
+      "B": "E’ un cartello di prescrizione, che prescrive l’obbligo di usare i guanti protettivi",
+      "C": "E’ un cartello di divieto, che vieta l’utilizzo di guanti protettivi"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "120",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, i cartelli di sicurezza di forma “quadrata o rettangolare”, con pittogramma bianco su fondo verde sono",
+    "answers": {
+      "A": "Segnali di salvataggio",
+      "B": "Segnali di prescrizione",
+      "C": "segnali di divieto"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "121",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che avvisa che la via di esodo è a destra",
+      "B": "E’ un cartello di salvataggio, che indica che la via di esodo è a destra",
+      "C": "E’ un cartello di salvataggio, che indica che a destra c’è una porta"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "122",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che avvisa dove è il punto di raccolta",
+      "B": "E’ un cartello di salvataggio, che indica il punto di raccolta",
+      "C": "E’ un cartello di salvataggio, che indica che al centro dell’ambiente in cui è collocato siamo al sicuro"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "123",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, i cartelli di sicurezza di forma “quadrata o rettangolare”, con pittogramma bianco su fondo rosso sono",
+    "answers": {
+      "A": "Segnali per le attrezzature antincendio",
+      "B": "Segnali di divieto",
+      "C": "segnali di salvataggio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "124",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala il pericolo di incendio",
+      "B": "E’ un cartello per le attrezzature antincendio, che segnala l’ubicazione di una lancia antincendio “naspo”",
+      "C": "E’ un cartello di divieto, che vieta l’utilizzo di acqua sull’incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "125",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala il pericolo di incendio",
+      "B": "E’ un cartello per le attrezzature antincendio, che segnala l’ubicazione di una lancia antincendio “idrante”",
+      "C": "E’ un cartello di divieto, che vieta l’utilizzo di acqua sull’incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "126",
+    "question_text": "Con riferimento al Dlgs 81/2008, cosiddetto “Testo Unico Sicurezza Lavoratori”, il seguente cartello",
+    "answers": {
+      "A": "È un cartello di avvertimento, che segnala il pericolo di incendio",
+      "B": "E’ un cartello per le attrezzature antincendio, che segnala l’ubicazione di un “estintore”",
+      "C": "E’ un cartello di divieto, che vieta l’utilizzo di estintori sull’incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "127",
+    "question_text": "Il datore di lavoro è responsabile dell’effettuazione di controlli e manutenzione sui presidi antincendio al fine di garantirne la costante efficienza e il regolare funzionamento",
+    "answers": {
+      "A": "No, la responsabilità è della ditta incaricata dell’effettuazione della manutenzione",
+      "B": "Si, l’attività di controllo e manutenzione sui presidi antincendio è obbligatoria al fine di garantire la costante efficienza ed il regolare funzionamento",
+      "C": "No, l’attività di controllo e manutenzione dei presidi antincendio non è obbligatoria"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "128",
+    "question_text": "La manutenzione sui presidi antincendio, al fine di garantirne la costante efficienza e il regolare funzionamento, deve essere effettuata da personale qualificato",
+    "answers": {
+      "A": "No, la manutenzione dei presidi antincendio può essere effettuata da qualunque operatore che si dichiara idoneo ed esperto",
+      "B": "Si, il DM 1/09/2021 introduce la figura del manutentore dei presidi antincendio al fine di garantirne la piena efficienza",
+      "C": "No, l’attività di manutenzione dei presidi antincendio non è necessaria per mantenere in efficienza i presidi antincendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "129",
+    "question_text": "Con il termine “manutenzione” dei presidi antincendio intendiamo",
+    "answers": {
+      "A": "un’operazione o un intervento finalizzato a mantenere in efficienza ed in buono stato, impianti, attrezzature e altri sistemi di sicurezza antincendio",
+      "B": "un’operazione o un intervento finalizzato a garantire la corretta progettazione e installazione dei presidi antincendio",
+      "C": "Lo svolgimento dei controlli visivi dei presidi antincendio atti a verificare, che gli impianti, le attrezzature e gli altri sistemi di sicurezza antincendio siano nelle normali condizioni operative, siano correttamente fruibili e non presentino danni materiali evidenti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "130",
+    "question_text": "Con “sorveglianza” dei presidi antincendio intendiamo",
+    "answers": {
+      "A": "un’operazione o un intervento finalizzato a mantenere in efficienza ed in buono stato, impianti, attrezzature e altri sistemi di sicurezza antincendio",
+      "B": "un’operazione o un intervento finalizzato a garantire la corretta progettazione e installazione dei presidi antincendio",
+      "C": "Lo svolgimento dei controlli visivi dei presidi antincendio atti a verificare, che gli impianti, le attrezzature e gli altri sistemi di sicurezza antincendio siano nelle normali condizioni operative, correttamente fruibili e non presentino danni materiali evidenti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "131",
+    "question_text": "Il tecnico manutentore qualificato è",
+    "answers": {
+      "A": "Una qualunque persona che ha esperienza nel campo della manutenzione",
+      "B": "È un tecnico abilitato (ingegnere, architetto, ecc)",
+      "C": "Una persona fisica in possesso dei requisiti tecnico professionali previsti dal D.M 1 settembre 2021 (conoscenza, competenza, abilità)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "132",
+    "question_text": "Il controllo periodico è",
+    "answers": {
+      "A": "L’insieme delle operazioni che devono essere effettuate quando si verifica un guasto ad un dispositivo di sicurezza antincendio",
+      "B": "Lo svolgimento dei controlli visivi dei presidi antincendio atti a verificare, che gli impianti, le attrezzature e gli altri sistemi di sicurezza antincendio siano nelle normali condizioni operative, siano correttamente fruibili e non presentino danni materiali evidenti",
+      "C": "L’insieme di operazioni che devono essere effettuate con frequenza non superiore a quella indicata da disposizioni, norme, specifiche tecniche o manuali d'uso e manutenzione per verificare la completa e corretta funzionalità di impianti, attrezzature e altri sistemi di sicurezza antincendio"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "133",
+    "question_text": "Il controllo periodico dei presidi antincendio",
+    "answers": {
+      "A": "Può essere effettuata anche dai lavoratori normalmente presenti, dopo aver ricevuto adeguate istruzioni",
+      "B": "Può essere effettuata anche dai lavoratori normalmente presenti, anche senza specifiche istruzioni",
+      "C": "Può essere effettuata solo da un tecnico manutentore qualificato, in quanto presuppone un livello adeguato di competenze, conoscenze ed abilità"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "134",
+    "question_text": "La sorveglianza dei presidi antincendio",
+    "answers": {
+      "A": "Può essere effettuata anche dai lavoratori normalmente presenti, dopo aver ricevuto adeguate istruzioni",
+      "B": "Può essere effettuata anche dai lavoratori normalmente presenti, anche senza specifiche istruzioni",
+      "C": "Può essere effettuata solo da un tecnico manutentore qualificato, in quanto presuppone un livello adeguato di competenze, conoscenze ed abilità"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "135",
+    "question_text": "Per “aree a rischio specifico” si intende:",
+    "answers": {
+      "A": "ambiti dell’attività caratterizzati da rischio di incendio sostanzialmente differente rispetto a quello tipico dell’attività",
+      "B": "I locali dove sono installati gli impianti tecnologici e di servizio",
+      "C": "Unicamente i luoghi dove possono formarsi atmosfere esplosive"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "136",
+    "question_text": "L’eventuale presenza di “aree a rischio specifico”",
+    "answers": {
+      "A": "deve essere individuata dal progettista della sicurezza antincendio sulla base delle regole tecniche di prevenzione incendi, della valutazione del rischio incendio e di alcuni criteri definiti dalle regole di progettazione generale della sicurezza antincendio",
+      "B": "È individuata dal datore di lavoro, sulla base della sua esperienza",
+      "C": "E’ individuata dal progettista della sicurezza antincendio solo sulla base della propria esperienza"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "137",
+    "question_text": "L’esplosione è:",
+    "answers": {
+      "A": "una lacerazione improvvisa e fragorosa di un corpo solido e cavo per l'azione di un'eccessiva pressione dall'interno che ne vince la forza di coesione",
+      "B": "un rumore secco e improvviso",
+      "C": "il risultato di una rapida espansione di gas determinata da una reazione di combustione molto veloce."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "138",
+    "question_text": "Le atmosfere esplosive sono",
+    "answers": {
+      "A": "miscele di sostanze infiammabili allo stato di gas con l’aria, a condizioni atmosferiche, in cui, dopo l’accensione, la combustione si propaga nell’insieme della miscela incombusta",
+      "B": "miscele di sostanze infiammabili allo stato di di polveri con l’aria, a condizioni atmosferiche, in cui, dopo l’accensione, la combustione si propaga nell’insieme della miscela incombusta",
+      "C": "miscele di sostanze infiammabili allo stato di gas, vapori, nebbie o di polveri con l’aria, a condizioni atmosferiche, in cui, dopo l’accensione, la combustione si propaga nell’insieme della miscela incombusta"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "139",
+    "question_text": "Le sostanze in grado di produrre esplosioni sono",
+    "answers": {
+      "A": "Solo le miscele infiammabili di gas o vapori",
+      "B": "Tutte le sostanze indicate negli altri due punti",
+      "C": "Solo le polveri combustibili sospese in aria"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "140",
+    "question_text": "Un’esplosione è chiamata deflagrazione quando:",
+    "answers": {
+      "A": "L’esplosione è prodotta da sostanze esplosive",
+      "B": "la reazione di combustione si propaga alla miscela infiammabile non ancora bruciata con una velocità minore di quella del suono",
+      "C": "la reazione procede nella miscela non ancora bruciata con una velocità superiore a quella del suono (velocità di propagazione supersoniche dell’ordine del chilometro al secondo)"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "141",
+    "question_text": "Un’esplosione è chiamata detonazione quando:",
+    "answers": {
+      "A": "L’esplosione è prodotta da sostanze esplosive",
+      "B": "la reazione di combustione si propaga alla miscela infiammabile non ancora bruciata con una velocità minore di quella del suono",
+      "C": "la reazione procede nella miscela non ancora bruciata con una velocità superiore a quella del suono (velocità di propagazione supersoniche dell’ordine del chilometro al secondo)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "142",
+    "question_text": "Ai seni del DLgs 81/2008, il seguente segnale",
+    "answers": {
+      "A": "È un segnale di avvertimento per indicare le aree in cui possono formarsi atmosfere esplosive",
+      "B": "È un segnale di pericolo per indicare aree dove possono formarsi atmosfere esplosive",
+      "C": "Non esiste"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "143",
+    "question_text": "La reazione al fuoco rappresenta",
+    "answers": {
+      "A": "il comportamento di un materiale che, con la sua decomposizione, partecipa al fuoco al quale è stato sottoposto in specifiche condizioni",
+      "B": "grado di partecipazione di un materiale (o di un prodotto) al fuoco al quale è stato sottoposto",
+      "C": "la capacità portante in caso di incendio, per una struttura, per una parte della struttura o per un elemento strutturale nonché la capacità di compartimentazione in caso di incendio per gli elementi di separazione strutturali (es. muri, solai, …) e non strutturali (es. porte, divisori, …)."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "144",
+    "question_text": "La misura antincendio “reazione al fuoco”",
+    "answers": {
+      "A": "È una misura di protezione passiva che esplica i suoi principali effetti nella fase iniziale dell’incendio, con l’obiettivo di limitare l’innesco dei materiali e la propagazione dell’incendio.",
+      "B": "È una misura di protezione passiva che esplica i suoi principali effetti nella fase generalizzata dell’incendio, con l’obiettivo di limitare la propagazione dell’incendio",
+      "C": "È una misura di protezione attiva che esplica i suoi principali effetti nella fase iniziale dell’incendio, con l’obiettivo di limitare l’innesco dei materiali e la propagazione dell’incendio."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "145",
+    "question_text": "Le classi di reazione al fuoco 1 IM, 2 IM e 3 IM",
+    "answers": {
+      "A": "Esprimono la classificazione alla reazione al fuoco dei mobili imbottiti",
+      "B": "Esprimono la classificazione alla reazione al fuoco dei prodotti da costruzione",
+      "C": "Non esprimono una classificazione al fuoco per nessun materiale"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "146",
+    "question_text": "Le classi di reazione al fuoco 0, 1, 2, 3, 4 e 5",
+    "answers": {
+      "A": "Esprimono le classi italiane di reazione al fuoco dei materiali",
+      "B": "Esprimono le classi europee di reazione al fuoco dei materiali",
+      "C": "Non esprimono una classificazione al fuoco per nessun materiale"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "147",
+    "question_text": "Le classi di reazione al fuoco A1, A2, B, C, D, E ed F",
+    "answers": {
+      "A": "Esprimono le classi italiane di reazione al fuoco dei materiali",
+      "B": "Esprimono le classi europee di reazione al fuoco dei prodotti da costruzione",
+      "C": "Non esprimono una classificazione al fuoco per nessun materiale"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "148",
+    "question_text": "Le classi di reazione al fuoco",
+    "answers": {
+      "A": "Sono determinate sperimentalmente, con prove di laboratorio",
+      "B": "Sono determinate dal progettista antincendio",
+      "C": "Sono stabilite dal produttore del materiale sulla base di norme di buona progettazione"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "149",
+    "question_text": "La Resistenza al fuoco rappresenta",
+    "answers": {
+      "A": "la capacità portante in caso di incendio, per una struttura, per una parte della struttura o per un elemento strutturale",
+      "B": "la capacità portante in caso di incendio, per una struttura, per una parte della struttura o per un elemento strutturale nonché la capacità di compartimentazione in caso di incendio per gli elementi di separazione strutturali (es. muri, solai, …) e non strutturali (es. porte, divisori, …).",
+      "C": "la capacità di compartimentazione in caso di incendio per gli elementi di separazione strutturali (es. muri, solai, …) e non strutturali (es. porte, divisori, …)."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "150",
+    "question_text": "La finalità della Resistenza al fuoco è",
+    "answers": {
+      "A": "quella di garantire la capacità portante delle strutture in condizioni di incendio nonché la capacità di compartimentazione, per un tempo minimo necessario al raggiungimento degli obiettivi di sicurezza di prevenzione incendi",
+      "B": "quella di garantire la capacità portante delle strutture in condizioni di incendio nonché la capacità di compartimentazione, per tutta la durata dell’incendio",
+      "C": "quella di garantire la capacità portante delle strutture in condizioni di incendio nonché la capacità di compartimentazione, il tempo sufficiente a garantire l’esodo delle persone"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "151",
+    "question_text": "La Classe di Resistenza al fuoco (es: R 60, R 90, … ) è",
+    "answers": {
+      "A": "intervallo di tempo espresso in minuti, definito in base al carico di incendio specifico di progetto, durante il quale il compartimento antincendio garantisce la resistenza al fuoco",
+      "B": "intervallo di tempo espresso in secondi, definito in base al carico di incendio specifico di progetto, durante il quale il compartimento antincendio garantisce la resistenza al fuoco",
+      "C": "intervallo di tempo espresso in ore, definito in base al carico di incendio specifico di progetto, durante il quale il compartimento antincendio garantisce la resistenza al fuoco"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "152",
+    "question_text": "Con il simbolo R, utilizzato nella sigla REI (es: REI 60, REI 90), indichiamo la seguente prestazione di resistenza al fuoco",
+    "answers": {
+      "A": "La capacità portante, cioè la capacità di un elemento strutturale di portare i carichi presenti in condizioni di incendio normalizzato, per un certo periodo di tempo",
+      "B": "La tenuta, cioè la capacità di un elemento costruttivo o strutturale di impedire il passaggio di fumi e gas caldi per un certo periodo di tempo, in condizioni di incendio normalizzate",
+      "C": "L’isolamento, cioè la capacità di un elemento costruttivo o strutturale di impedire il passaggio calore di un incendio normalizzato per un certo periodo di tempo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "153",
+    "question_text": "Con il simbolo E, utilizzato nella sigla REI (es: REI 60, REI 90), indichiamo la seguente prestazione di resistenza al fuoco",
+    "answers": {
+      "A": "La capacità portante, cioè la capacità di un elemento strutturale di portare i carichi presenti in condizioni di incendio normalizzato, per un certo periodo di tempo",
+      "B": "La tenuta, cioè la capacità di un elemento costruttivo o strutturale di impedire il passaggio di fumi e gas caldi per un certo periodo di tempo, in condizioni di incendio normalizzate",
+      "C": "L’isolamento, cioè la capacità di un elemento costruttivo o strutturale di impedire il passaggio calore di un incendio normalizzato per un certo periodo di tempo"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "154",
+    "question_text": "Con il simbolo I, utilizzato nella sigla REI (es: REI 60, REI 90), indichiamo la seguente prestazione di resistenza al fuoco",
+    "answers": {
+      "A": "La capacità portante, cioè la capacità di un elemento strutturale di portare i carichi presenti in condizioni di incendio normalizzato, per un certo periodo di tempo",
+      "B": "La tenuta, cioè la capacità di un elemento costruttivo o strutturale di impedire il passaggio di fumi e gas caldi per un certo periodo di tempo, in condizioni di incendio normalizzate",
+      "C": "L’isolamento, cioè la capacità di un elemento costruttivo o strutturale di impedire il passaggio calore di un incendio normalizzato per un certo periodo di tempo"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "155",
+    "question_text": "Con il simbolo REI 60 si identifica un elemento costruttivo che",
+    "answers": {
+      "A": "deve conservare, per 60 minuti, la capacità portante, la tenuta e l’isolamento termico",
+      "B": "deve conservare, per 60 minuti, la capacità portante e la tenuta",
+      "C": "deve conservare, per 60 minuti, solo la capacità portante."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "156",
+    "question_text": "Con il simbolo RE 60 si identifica un elemento costruttivo che",
+    "answers": {
+      "A": "deve conservare, per 60 minuti, la capacità portante, la tenuta e l’isolamento termico",
+      "B": "deve conservare, per 60 minuti, la capacità portante e la tenuta",
+      "C": "deve conservare, per 60 minuti, solo la capacità portante."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "157",
+    "question_text": "Con il simbolo R 60 si identifica un elemento costruttivo che",
+    "answers": {
+      "A": "deve conservare, per 60 minuti, la capacità portante, la tenuta e l’isolamento termico",
+      "B": "deve conservare, per 60 minuti, la capacità portante e la tenuta",
+      "C": "deve conservare, per 60 minuti, solo la capacità portante."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "158",
+    "question_text": "La Capacità di Compartimentazione rappresenta",
+    "answers": {
+      "A": "attitudine di un elemento costruttivo a conservare, sotto l’azione del fuoco, un sufficiente isolamento termico (I) ed una sufficiente tenuta ai fumi e ai gas caldi della combustione (E), nonché tutte le altre eventuali prestazioni se richieste",
+      "B": "la sola attitudine di un elemento costruttivo a conservare, sotto l’azione del fuoco, un sufficiente isolamento termico (I)",
+      "C": "la sola attitudine di un elemento costruttivo a conservare, sotto l’azione del fuoco, una sufficiente tenuta ai fumi e ai gas caldi della combustione (E)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "159",
+    "question_text": "Con il termine “compartimento” intendiamo",
+    "answers": {
+      "A": "parte dell’opera da costruzione delimitata da prodotti o elementi costruttivi idonei a garantire, sotto l’azione del fuoco e per un dato intervallo di tempo, la resistenza al fuoco (EI, …)",
+      "B": "parte dell’opera da costruzione nella quale la probabilità di avvio e sviluppo dell’incendio sia resa trascurabile",
+      "C": "spazio “cielo libero” avente caratteristiche tali da contrastare temporaneamente la propagazione dell’incendio tra le eventuali opere da costruzione o strutture che lo delimitano"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "160",
+    "question_text": "Con il termine “filtro” intendiamo",
+    "answers": {
+      "A": "parte dell’opera da costruzione delimitata da prodotti o elementi costruttivi idonei a garantire, sotto l’azione del fuoco e per un dato intervallo di tempo, la resistenza al fuoco (EI, …)",
+      "B": "Un compartimento antincendio nel quale, per basso carico di incendio e limitata presenza di sorgenti di innesco, la probabilità di avvio e sviluppo dell’incendio è resa trascurabile",
+      "C": "spazio “cielo libero” avente caratteristiche tali da contrastare temporaneamente la propagazione dell’incendio tra le eventuali opere da costruzione o strutture che lo delimitano"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "161",
+    "question_text": "Con il termine “compartimento a prova di fumo” intendiamo",
+    "answers": {
+      "A": "un compartimento separato dagli altri compartimenti adiacenti mediante strutture EI adeguate senza alcuna comunicazione",
+      "B": "un compartimento realizzato in modo da limitare l’ingresso di fumo generato da un incendio che si sviluppa in compartimenti comunicanti",
+      "C": "Un compartimento dove è vietato fumare"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "162",
+    "question_text": "Con il termine “filtro a prova di fumo” intendiamo",
+    "answers": {
+      "A": "Un compartimento antincendio realizzato con i requisiti di “filtro”, cioè dove è improbabile l’innesco di un incendio, e anche con i requisiti di un compartimento a “prova di fumo”, cioè nel quale è impedito anche l’ingresso di effluenti dell’incendio",
+      "B": "Un disimpegno realizzato con strutture e porte REI\\EI mantenuto in sovrappressione, ovvero dotato di camino di smaltimento dei fumi o aerato direttamente verso l’esterno",
+      "C": "Un compartimento antincendio avente anche i requisiti di compartimento a “prova di fumo”, cioè nel quale è impedito l’ingresso di effluenti dell’incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "163",
+    "question_text": "La finalità della Compartimentazione è quella di",
+    "answers": {
+      "A": "limitare la propagazione dell’incendio e dei suoi effetti verso altre attività, afferenti ad altro responsabile dell’attività o di diversa tipologia, e all’interno della stessa attività",
+      "B": "limitare la propagazione dell’incendio e dei suoi effetti solo all’interno della stessa attività",
+      "C": "limitare la propagazione dell’incendio e dei suoi effetti solo verso altre attività, afferenti ad altro responsabile dell’attività o di diversa tipologia"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "164",
+    "question_text": "La compartimentazione è realizzata mediante",
+    "answers": {
+      "A": "Elementi strutturali e non aventi la capacità di conservare, sotto l’azione del fuoco, i requisiti di resistenza, tenuta ai fumi e isolamento termico per un determinato intervallo di tempo",
+      "B": "interposizione di distanze di separazione, tra opere da costruzione o altri bersagli combustibili, anche ubicati in spazio a cielo libero",
+      "C": "Entrambe le modalità indicate negli altri due punti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "165",
+    "question_text": "Al fine di realizzare una compartimentazione efficace è fondamentale che le chiusure d’ambito orizzontali e verticali costituiscano una barriera continua ed uniforme contro la propagazione degli effetti dell’incendio",
+    "answers": {
+      "A": "No, eventuali discontinuità, grandi o piccole, (attraversamenti di impianti tecnologici o di processo, canalizzazioni, ecc) non invalidano le proprietà di compartimentazione delle chiusure di ambito",
+      "B": "La continuità delle chiusure di ambito orizzontali e verticali sono fondamentali per garantire una effettiva ed efficace compartimentazione; pertanto, la loro realizzazione deve essere particolarmente accurata (giunzioni, serrande tagliafuoco, ecc)",
+      "C": "Si, ma solo in caso di attività utilizzate prevalentemente da persone classificabili di tipo C, D ed E ai fini del Rvita"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "166",
+    "question_text": "Fra diverse attività o ambiti della stessa attività, separate da spazio a cielo libero, è possibile la propagazione di un incendio",
+    "answers": {
+      "A": "No, mai; l’interposizione di uno spazio superiormente libero (cortile, strada, ecc) fra due edifici non consente la propagazione di un incendio in nessun caso",
+      "B": "Si, pertanto, al fine di impedire la propagazione di un incendio all’esterno di un’attività è sempre necessario verificare che sia esistente una adeguata distanza di separazione fra ambiti della stessa attività o verso altre attività",
+      "C": "Si, ma solo in caso di attività non classificabili a basso rischio di incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "167",
+    "question_text": "La porta “taglia fuoco” (porta EI) è",
+    "answers": {
+      "A": "L’elemento di chiusura di un varco di comunicazione tra compartimenti adiacenti, in grado di limitare per un determinato intervallo di tempo la propagazione degli effetti di un incendio",
+      "B": "L’elemento di chiusura di un varco di comunicazione tra scala protetta e piani serviti, in grado di limitare per un determinato intervallo di tempo la propagazione degli effetti di un incendio",
+      "C": "L’elemento di chiusura di un varco di comunicazione tra la scala a prova di fumo e i piani serviti, in grado di limitare per un determinato intervallo di tempo la propagazione degli effetti di un incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "168",
+    "question_text": "La porta “taglia fuoco” (porta EI), elemento di chiusura di un varco di comunicazione tra compartimenti adiacenti, in grado di limitare per un determinato intervallo di tempo la propagazione degli effetti di un incendio",
+    "answers": {
+      "A": "deve essere adeguatamente segnalata su entrambi i lati e oggetto di specifica attività di sorveglianza, controllo e manutenzione",
+      "B": "non deve essere segnalata né oggetto di specifica attività di sorveglianza, controllo e manutenzione",
+      "C": "deve essere sempre colorata di “rosso”"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "169",
+    "question_text": "Qualunque spazio a cielo libero (es: cortile, cavedio, …) è qualificabile come “spazio scoperto” ai fini del contrasto temporaneo alla propagazione dell’incendio tre le opere da costruzione o strutture che lo delimitano",
+    "answers": {
+      "A": "Si, è sufficiente che un’area sia a “cielo libero”, a prescindere dalla superficie e dalle distanze fra le strutture che la delimitano, per contrastare la propagazione dell’incendio tra le opere",
+      "B": "No, un’area a “cielo libero” per potere essere qualificata come “spazio scoperto” deve avere una superficie determinata e deve essere garantita una adeguata distanza fra gli eventuali edifici che la delimitano",
+      "C": "No, nessun spazio a “cielo libero” può essere qualificato come “spazio scoperto” ai fini del contrasto alla propagazione di un incendio fra edifici che lo delimitano"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "170",
+    "question_text": "L’interposizione di un’adeguata distanza di separazione “d” in spazio a cielo libero fra edifici adiacenti ovvero fra edifici e depositi esterni di materiale combustibile, opportunamente valutata sulla base delle indicazioni fornite dalle regole di prevenzioni incendi, consente di limitare la propagazione dell’incendio.",
+    "answers": {
+      "A": "Si, un’adeguata distanza di separazione consente di limitare l’irraggiamento, al di sotto di valori critici, fra il compartimento interessato dall’incendio e altri compartimenti o materiali combustibili in deposito",
+      "B": "No, non è necessario valutare tali distanze, qualunque spazio a cielo libero consente di garantire la limitazione della propagazione dell’incendio",
+      "C": "No, solo strutture o elementi tagliafuoco (REI, EI …) consente di limitare la propagazione dell’incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "171",
+    "question_text": "Nella progettazione della sicurezza antincendio è consentito che si realizzino opere prive di resistenza al fuoco (Livello di prestazione I ai sensi del DM 03/08/2015)",
+    "answers": {
+      "A": "No, mai",
+      "B": "Si, a condizione che l’attività non preveda la presenza di occupanti, ad esclusione di quella occasionale e di breve durata di personale addetto",
+      "C": "Si, sempre"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "172",
+    "question_text": "Le “Classi”, cioè l’intervallo di tempo nel quale è garantito il requisito di resistenza al fuoco del prodotto\\elemento costruttivo",
+    "answers": {
+      "A": "Sono codificati dalle disposizioni legislative in materia (ES: elementi portanti privi di funzione di compartimento R 15,20,30, 45, 60 ….)",
+      "B": "Sono codificati da progettista della prevenzione incendi",
+      "C": "Sono codificati dal Comando VVF competente territorialmente"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "173",
+    "question_text": "Con “carico di incendio” intendiamo:",
+    "answers": {
+      "A": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali, espresso in MJ",
+      "B": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio riferito all’unità di superficie lorda di piano, espresso in MJ/m2",
+      "C": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio riferito all’unità di superficie lorda di piano (MJ/m2), corretto in base ai parametri indicatori del rischio di incendio del compartimento antincendio e dei fattori relativi alle misure antincendio presenti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "174",
+    "question_text": "Con “carico di incendio specifico” intendiamo:",
+    "answers": {
+      "A": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali, espresso in MJ",
+      "B": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio riferito all’unità di superficie lorda di piano, espresso in MJ/m2",
+      "C": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio riferito all’unità di superficie lorda di piano (MJ/m2), corretto in base ai parametri indicatori del rischio di incendio del compartimento antincendio e dei fattori relativi alle misure antincendio presenti"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "175",
+    "question_text": "Con “carico di incendio specifico di progetto” intendiamo:",
+    "answers": {
+      "A": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali, espresso in MJ",
+      "B": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio riferito all’unità di superficie lorda di piano, espresso in MJ/m2",
+      "C": "potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio riferito all’unità di superficie lorda di piano (MJ/m2), corretto in base ai parametri indicatori del rischio di incendio del compartimento antincendio e dei fattori relativi alle misure antincendio presenti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "176",
+    "question_text": "Il “carico di incendio” è un parametro fondamentale per la progettazione della sicurezza antincendio",
+    "answers": {
+      "A": "Si, in particolare il “carico di incendio specifico di progetto” è fondamentale per la progettazione della resistenza al fuoco delle strutture",
+      "B": "Si, è il parametro indicativo del rischio di incendio presente in un luogo di lavoro",
+      "C": "Si, solo nel caso di approccio ingegneristico alla progettazione della sicurezza antincendi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "177",
+    "question_text": "I valori del carico di incendio specifico di progetto adottati nel progetto della prevenzione incendi costituiscono un vincolo d’esercizio per le attività da svolgere all’interno della costruzione",
+    "answers": {
+      "A": "No, la progettazione della resistenza al fuoco non è influenzata dai valori assunti dal carico di incendio specifico di progetto",
+      "B": "No, in generale, la gestione delle condizioni previste in fase di progetto non influisce sulla sicurezza antincendio",
+      "C": "Si, il mantenimento delle condizioni che hanno determinato il valore del carico di incendio specifico di progetto è un obbligo di esercizio per le attività che vengono svolte nella costruzione"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "178",
+    "question_text": "La finalità della misura Esodo (S.4) è quella di",
+    "answers": {
+      "A": "assicurare che gli occupanti dell’attività possano raggiungere un luogo sicuro o permanere al sicuro, autonomamente o con assistenza, prima che l’incendio determini condizioni incapacitanti negli ambiti dell’attività ove si trovano",
+      "B": "assicurare che gli occupanti dell’attività possano raggiungere un luogo sicuro autonomamente prima che l’incendio determini condizioni incapacitanti negli ambiti dell’attività ove si trovano",
+      "C": "assicurare che gli occupanti dell’attività possano permanere al sicuro prima che l’incendio determini condizioni incapacitanti negli ambiti dell’attività ove si trovano"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "179",
+    "question_text": "Il Sistema di Esodo è",
+    "answers": {
+      "A": "L’insieme delle misure di salvaguardia della vita che consentono agli occupanti di raggiungere un luogo sicuro o permanere al sicuro, autonomamente o con assistenza, prima che l’incendio determini condizioni incapacitanti negli ambiti dell’attività ove si trovano",
+      "B": "L’insieme delle misure di salvaguardia della vita che consentono agli occupanti di raggiungere un luogo sicuro, autonomamente o con assistenza, prima che l’incendio determini il crollo delle strutture",
+      "C": "Il percorso senza ostacoli al deflusso che consente agli occupanti di raggiungere un luogo sicuro dal luogo in cui si trovano"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "180",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, per “Luogo sicuro” intendiamo",
+    "answers": {
+      "A": "Un luogo in cui è temporaneamente trascurabile il rischio d’incendio per gli occupanti che vi stazionano o vi transitano durante l’esodo",
+      "B": "Un luogo in cui è permanentemente trascurabile il rischio d’incendio per gli occupanti che vi stazionano o vi transitano;",
+      "C": "Uno spazio a “cielo libero” (cortile, ….)"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "181",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, per “Luogo sicuro temporaneo” intendiamo",
+    "answers": {
+      "A": "Un luogo in cui è temporaneamente trascurabile il rischio d’incendio per gli occupanti che vi stazionano o vi transitano durante l’esodo",
+      "B": "Un luogo in cui è permanentemente trascurabile il rischio d’incendio per gli occupanti che vi stazionano o vi transitano;",
+      "C": "Uno spazio a “cielo libero” (cortile, ….)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "182",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, per “spazio calmo” intendiamo",
+    "answers": {
+      "A": "Uno spazio a “cielo libero”",
+      "B": "Un luogo in cui è permanentemente trascurabile il rischio d’incendio per gli occupanti che vi stazionano o vi transitano;",
+      "C": "luogo sicuro temporaneo ove gli occupanti possono attendere e ricevere assistenza per completare l’esodo verso luogo sicuro"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "183",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, per “via di esodo” intendiamo",
+    "answers": {
+      "A": "Un qualunque percorso, a prescindere dalla geometria, che adduce dall’interno dell’edificio all’esterno",
+      "B": "Un percorso a prova di fumo rispetto al compartimento servito, che adduce dall’interno all’esterno",
+      "C": "Un percorso senza ostacoli al deflusso, appartenente al sistema d’esodo, che consente agli occupanti di raggiungere un luogo sicuro dal luogo in cui si trovano"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "184",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, per “corridoio cieco” intendiamo",
+    "answers": {
+      "A": "Una porzione di via d’esodo da cui è possibile l’esodo in un’unica direzione",
+      "B": "Una porzione di via d’esodo nella quale non sono realizzate aperture di aerazione e illuminazione naturale",
+      "C": "Un percorso senza ostacoli al deflusso, appartenente al sistema d’esodo, che consente agli occupanti di raggiungere un luogo sicuro dal luogo in cui si trovano"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "185",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, le modalità di esodo da un’opera di costruzione possono essere diverse",
+    "answers": {
+      "A": "Si, esodo simultaneo, esodo per fasi, esodo orizzontale progressivo ovvero protezione sul posto",
+      "B": "No, in caso di incendio gli occupanti devono spostarti obbligatoriamente tutti verso un luogo sicuro",
+      "C": "No, in caso di incendio gli occupanti devono spostarti obbligatoriamente tutti dal compartimento di primo innesco in un compartimento adiacente"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "186",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, l’ “esodo simultaneo” da un’opera di costruzione è",
+    "answers": {
+      "A": "modalità di esodo che prevede lo spostamento contemporaneo degli occupanti fino a luogo sicuro.",
+      "B": "modalità di esodo di una struttura organizzata con più compartimenti, in cui l’evacuazione degli occupanti fino a luogo sicuro avviene in successione dopo l’evacuazione del compartimento di primo innesco",
+      "C": "modalità di esodo che prevede lo spostamento degli occupanti dal compartimento di primo innesco in un compartimento adiacente capace di contenerli e proteggerli fino a quando l’incendio non sia estinto o fino a che non si proceda ad una successiva evacuazione fino a luogo sicuro"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "187",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, l’“esodo per fasi” da un’opera di costruzione è",
+    "answers": {
+      "A": "modalità di esodo che prevede lo spostamento contemporaneo degli occupanti fino a luogo sicuro.",
+      "B": "modalità di esodo di una struttura organizzata con più compartimenti, in cui l’evacuazione degli occupanti fino a luogo sicuro avviene in successione dopo l’evacuazione del compartimento di primo innesco",
+      "C": "modalità di esodo che prevede lo spostamento degli occupanti dal compartimento di primo innesco in un compartimento adiacente capace di contenerli e proteggerli fino a quando l’incendio non sia estinto o fino a che non si proceda ad una successiva evacuazione fino a luogo sicuro"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "188",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, l’“esodo orizzontale progressivo” da un’opera di costruzione è",
+    "answers": {
+      "A": "modalità di esodo che prevede lo spostamento contemporaneo degli occupanti fino a luogo sicuro.",
+      "B": "modalità di esodo di una struttura organizzata con più compartimenti, in cui l’evacuazione degli occupanti fino a luogo sicuro avviene in successione dopo l’evacuazione del compartimento di primo innesco",
+      "C": "modalità di esodo che prevede lo spostamento degli occupanti dal compartimento di primo innesco in un compartimento adiacente capace di contenerli e proteggerli fino a quando l’incendio non sia estinto o fino a che non si proceda ad una successiva evacuazione fino a luogo sicuro"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "189",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, la “protezione sul posto” è",
+    "answers": {
+      "A": "modalità di esodo che prevede lo spostamento contemporaneo degli occupanti fino a luogo sicuro.",
+      "B": "modalità di esodo di una struttura organizzata con più compartimenti, in cui l’evacuazione degli occupanti fino a luogo sicuro avviene in successione dopo l’evacuazione del compartimento di primo innesco",
+      "C": "modalità di esodo che prevede la protezione degli occupanti nell’ambito in cui si trovano"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "190",
+    "question_text": "Secondo il D.M. 3 agosto 2015 (Codice di Prevenzione Incendi), la pubblica via può essere qualificata come “luogo sicuro” ai fini dell’esodo?",
+    "answers": {
+      "A": "Non sempre, dipende dalla larghezza della via",
+      "B": "No, mai",
+      "C": "Si, sempre"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "191",
+    "question_text": "Uno “spazio a cielo libero” può essere qualificato come “luogo sicuro” ai fini dell’esodo",
+    "answers": {
+      "A": "Si, se è collegato ad una pubblica via in ogni condizione di incendio e nel quale siano garantita la protezione delle persone dai prodotti della combustione, dal pericolo di crolli e sia di ampiezza sufficiente e contenere gli occupanti che lo impiegano nell’esodo",
+      "B": "No, mai",
+      "C": "Si, è sufficiente che sia collegato ad una pubblica via"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "192",
+    "question_text": "Nell’ambito dell’organizzazione del sistema di esodo, possono essere considerate ed utilizzate le scale portatili, gli ascensori e le rampe con grande pendenza (superior a 20 %)",
+    "answers": {
+      "A": "Si, sempre a condizione che il loro utilizzo sia indicato nel piano di emergenza",
+      "B": "No,",
+      "C": "Si, se la gestione dell’emergenza prevede una specifica struttura di supporto"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "193",
+    "question_text": "Le superfici dei percorsi individuati come vie di esodo (corridoi, scale, androni, …) devono garantire specifici requisiti",
+    "answers": {
+      "A": "Si, non devono essere sdrucciolevoli, né presentare avvallamenti o sporgenze pericolose e devono essere in condizioni tali da rendere sicuro il movimento ed il transito degli occupanti",
+      "B": "No, è sufficiente che i percorsi di esodo adducono all’esterno, a prescindere dalle caratteristiche delle superfici",
+      "C": "No, è sufficiente che siano in condizioni tali da rendere sicuro il movimento ed il transito degli occupanti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "194",
+    "question_text": "Le porte installate lungo le vie di esodo devono garantire specifici requisiti",
+    "answers": {
+      "A": "Si, devono essere facilmente identificabili ed apribili da parte di tutti gli occupanti e l’apertura delle porte non deve ostacolare il deflusso degli occupanti lungo le vie d’esodo",
+      "B": "No, è sufficiente che siano solo identificabili",
+      "C": "No, è sufficiente che siano apribili da parte di tutti gli occupanti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "195",
+    "question_text": "Le porte ad apertura manuale installate lungo le vie di esodo, in condizioni di elevata densità di affollamento, devono garantire specifici requisiti",
+    "answers": {
+      "A": "Si, devono essere dotate di dispositivi di apertura a semplice spinta secondo specifiche normative, al fine di consentire l’affidabile, immediata e semplice apertura delle porte",
+      "B": "No, è sufficiente che siano solo identificabili con specifica segnaletica",
+      "C": "No, è sufficiente che siano dotate di una maniglia funzionante"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "196",
+    "question_text": "Il sistema di esodo deve essere facilmente riconosciuto e identificabile dagli occupanti",
+    "answers": {
+      "A": "Si, sempre mediante apposita segnaletica di sicurezza",
+      "B": "No, è sufficiente che le vie di esodo siano indicate nelle planimetrie semplificate affisse ai piani",
+      "C": "No, solo nei luoghi con elevata densità di affollamento"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "197",
+    "question_text": "Ai fini dell’identificazione degli elementi del sistema di esodo con il seguente cartello intendiamo",
+    "answers": {
+      "A": "Luogo sicuro, punto di ritrovo",
+      "B": "Spazio calmo, per attendere i soccorritori",
+      "C": "Via di esodo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "198",
+    "question_text": "Ai fini dell’identificazione degli elementi del sistema di esodo con il seguente cartello intendiamo",
+    "answers": {
+      "A": "Luogo sicuro, punto di ritrovo",
+      "B": "Spazio calmo, attesa dei soccorritori",
+      "C": "Via di esodo"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "199",
+    "question_text": "Ai fini dell’identificazione degli elementi del sistema di esodo con il seguente cartello intendiamo",
+    "answers": {
+      "A": "Luogo sicuro, punto di ritrovo",
+      "B": "Spazio calmo, attesa dei soccorritori",
+      "C": "Via di esodo"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "200",
+    "question_text": "Ai fini dell’identificazione degli elementi del sistema di esodo con il seguente cartello intendiamo",
+    "answers": {
+      "A": "Luogo sicuro, punto di ritrovo",
+      "B": "Spazio calmo, attesa dei soccorritori",
+      "C": "Via di esodo verso spazio clamo"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "201",
+    "question_text": "Lungo le vie di esodo deve essere installato un impianto di illuminazione di sicurezza",
+    "answers": {
+      "A": "Si, sempre qualora l’illuminazione possa risultare anche occasionalmente insufficiente a consentire l’esodo degli occupanti.",
+      "B": "No, mai",
+      "C": "No, solo nei luoghi con elevata densità di affollamento"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "202",
+    "question_text": "Negli ambiti ove l’attività sia svolta con assente o ridotta illuminazione ordinaria (es. sale cinematografiche, sale teatrali, …) eventuali gradini lungo le vie d’esodo devono essere provvisti di illuminazione",
+    "answers": {
+      "A": "Si, sempre con idonea illuminazione “segnapasso” dei gradini",
+      "B": "No, mai",
+      "C": "No, solo nei luoghi con affollamento superiore a 1000 persone"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "203",
+    "question_text": "Il sistema d’esodo in un’attività lavorativa, al fine di limitare la probabilità che agli occupanti sia impedita l’evacuazione dall’incendio, il numero minimo di vie d’esodo e uscite indipendenti da ciascun locale deve essere specificamente progettato",
+    "answers": {
+      "A": "Si, in funzione del rischio di incendio e dell’affollamento",
+      "B": "Si, in funzione del rischio di incendio",
+      "C": "No, è sufficiente che ci siano almeno due uscite da ogni compartimento per garantire un corretto ed efficace esodo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "204",
+    "question_text": "Secondo il D.M. 3 agosto 2015 (Codice di Prevenzione Incendi), le vie di esodo previste in un luogo di lavoro devono essere di lunghezza limitata, in funzione del rischio di incendio dell’attività?",
+    "answers": {
+      "A": "Si, a seconda del profilo di rischio dell’attività, le lunghezze possono avere valori massimi fra 20 e 70 metri",
+      "B": "No, solo i corridoi ciechi devono rispettare dei limiti di lunghezza massima in funzione del rischio di incendio",
+      "C": "No, le lunghezze delle vie di esodo, compresi i corridoi ciechi, possono essere di qualunque valore a prescindere dal rischio dell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "205",
+    "question_text": "Secondo il D.M. 3 agosto 2015 (Codice di Prevenzione Incendi), gli eventuali corridoi ciechi presenti in un luogo di lavoro devono essere di lunghezza limitata, in funzione del rischio di incendio dell’attività?",
+    "answers": {
+      "A": "Si, a seconda del profilo di rischio dell’attività, le lunghezze possono avere valori massimi fra 10 e 45 metri",
+      "B": "No, le lunghezze devono essere limitate solo in presenza di elevati affollamenti",
+      "C": "No, le lunghezze delle vie di esodo, compresi i corridoi ciechi, possono essere di qualunque valore a prescindere dal rischio dell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "206",
+    "question_text": "In un luogo con affollamento dell’ambito servito maggiore di 1000 occupanti, la larghezza della via di esodo orizzontale deve essere maggiore o uguale a 1200 mm (1,2 m)",
+    "answers": {
+      "A": "Si, a prescindere dal numero di vie di esodo disponibili",
+      "B": "No, la larghezza è definita dal progettista sulla base dell’affollamento e del numero di uscite",
+      "C": "Si, solo se in presenza di percorso di esodo unidirezionale (corridoio cieco)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "207",
+    "question_text": "In un sistema di esodo sono consentite larghezze minime delle vie di esodo orizzontali maggiori o uguali a 800 mm (80 cm)",
+    "answers": {
+      "A": "Si, a condizione che l’affollamento dell’ambito servito non sia elevato, massimo 50 occupanti",
+      "B": "No, mai, le vie di esodo devono essere sempre almeno uguali o maggiori di 1,20 m, a prescindere dall’affollamento",
+      "C": "Si, solo se in presenza di percorso di esodo alternativi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "208",
+    "question_text": "In un luogo con affollamento dell’ambito servito maggiore di 1000 occupanti, la larghezza della via di esodo verticali deve essere maggiore o uguale a 1200 mm (1,20 m)",
+    "answers": {
+      "A": "Si, a prescindere dal numero di vie di esodo disponibili",
+      "B": "No, la larghezza è definita dal progettista sulla base dell’affollamento e del numero di uscite",
+      "C": "Si, solo se in presenza di percorso di esodo unidirezionale (corridoio cieco)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "209",
+    "question_text": "In un sistema di esodo sono consentite larghezze minime delle vie di esodo verticali maggiori o uguali a 900 mm (90 cm)",
+    "answers": {
+      "A": "Si, a condizione che l’affollamento dell’ambito servito non sia molto elevato, massimo 300 occupanti",
+      "B": "No, mai, le vie di esodo devono essere sempre almeno uguali o maggiori di 1,20 m, a prescindere dall’affollamento",
+      "C": "Si, solo se in presenza di percorso di esodo alternativi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "210",
+    "question_text": "Le vie di esodo devono avere un’altezza minima di 2 metri",
+    "answers": {
+      "A": "Si, ad eccezione di brevi tratti segnalati di vie di esodo utilizzabili esclusivamente da personale specificamente formato ovvero utilizzate occasionalmente da un numero limitato di occupanti",
+      "B": "No, l’altezza la stabilisce il progettista sulla base della valutazione del rischio",
+      "C": "Si, solo se in presenza di elevati affollamenti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "211",
+    "question_text": "Nella progettazione del sistema di esodo, in caso di piani nei quali vi può essere presenza non occasionale di occupanti che non abbiano sufficienti abilità per raggiungere autonomamente un luogo sicuro tramite vie di esodo verticali devono essere adottate specifiche modalità di gestione dell’esodo:",
+    "answers": {
+      "A": "Si, deve essere adottata almeno una delle seguenti modalità: spazi calmi, esodo orizzontale progressivo o esodo orizzontale verso luogo sicuro",
+      "B": "No, il progettista può decidere di organizzare l’esodo mediante squadre appositamente dedicate alle persone che non abbiano sufficienti abilità per raggiungere autonomamente un luogo sicuro tramite vie di esodo verticali",
+      "C": "No, solo se prescritte dai vigili del fuoco"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "212",
+    "question_text": "La misura antincendio “Rilevazione ed allarme” ha come obiettivo la sorveglianza degli ambiti di un’attività, rilevare precocemente un incendio e diffondere l’allarme al fine di",
+    "answers": {
+      "A": "attivare le misure protettive (es. impianti automatici estinzione, ripristino della compartimentazione, evacuazione di fumi e calore, …);",
+      "B": "attivare le misure gestionali (es. piano e procedure di emergenza e di esodo, …) progettate e programmate in relazione all’incendio rivelato ed all’ambito ove tale principio di incendio si è sviluppato rispetto all’intera attività sorvegliata",
+      "C": "Attivare sia le misure protettive sia le misure gestionali indicate negli altri due punti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "213",
+    "question_text": "Gli impianti di rivelazione incendio e segnalazione allarme incendio (IRAI) sono",
+    "answers": {
+      "A": "Impianti in grado di rivelare un incendio quanto prima possibile e di segnalare l’allarme al fine di attivare le misure antincendio tecniche (impianti automatici di controllo o estinzione dell’incendio, compartimentazione, evacuazione dei fumi e del calore, …) e procedurali (piano e procedure di emergenza e di esodo, …)",
+      "B": "Impianti in grado di rivelare un incendio quanto prima possibile e di segnalare l’allarme al fine di attivare le misure antincendio tecniche (impianti automatici di controllo o estinzione dell’incendio, compartimentazione, evacuazione dei fumi e del calore, …)",
+      "C": "Impianti in grado di rivelare un incendio quanto prima possibile e di segnalare l’allarme al fine di attivare le misure procedurali (piano e procedure di emergenza e di esodo, …)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "214",
+    "question_text": "La rivelazione e la diffusione dell’allarme incendio possono essere demandate solo alla sorveglianza da parte degli occupanti",
+    "answers": {
+      "A": "Si, ove valutazione del rischio non evidenzi particolari e significativi rischi di incendio, a condizione che siano codificate idonee procedure finalizzate al rapido e sicuro allertamento degli occupanti in caso di incendio, da inserire nel piano di emergenza",
+      "B": "No, mai",
+      "C": "Si, solo se l’affollamento non supera i 10 occupanti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "215",
+    "question_text": "Secondo il D.M. 3 agosto 2015 (Codice di Prevenzione Incendi), i punti di segnalazione manuale a servizio di un Impianto di Rilevazione e Allarme Incendio (IRAI)",
+    "answers": {
+      "A": "devono essere raggiungibili mediante percorsi compresi tra i 15 e i 30 m, individuati in relazione al rischio incendio",
+      "B": "devono essere posti in corrispondenza dell’uscita di esodo principale",
+      "C": "devono essere posti nella zona dove lavora il coordinatore degli addetti antincendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "216",
+    "question_text": "I punti di segnalazione manuale a servizio di un Impianto di Rilevazione e Allarme Incendio (IRAI)",
+    "answers": {
+      "A": "devono essere installati in posizione ben visibile e segnalata ed essere facilmente accessibili",
+      "B": "devono essere posti in corrispondenza dell’uscita di esodo principale",
+      "C": "devono essere posti nella zona dove lavora il coordinatore degli addetti antincendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "217",
+    "question_text": "I punti di segnalazione manuale a servizio di un Impianto di Rilevazione e Allarme Incendio (IRAI), per consentire a tutti gli occupanti, anche a quelli che impiegano ausili di movimento, di inviare l’allarme d’incendio",
+    "answers": {
+      "A": "dovrebbero essere collocati ad una quota pari a circa 110 cm dal piano di calpestio.",
+      "B": "dovrebbero sempre essere collocati negli eventuali spazi calmi, se previsti.",
+      "C": "dovrebbero essere collocati ad una quota non superiore di 50 cm dal piano di calpestio."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "218",
+    "question_text": "La progettazione della misura antincendio “Controllo Fumo e Calore” ha come scopo",
+    "answers": {
+      "A": "l’individuazione dei presidi antincendio da installare nell’attività per consentire solo l’evacuazione o lo smaltimento dei prodotti della combustione in caso di incendio",
+      "B": "l’individuazione dei presidi antincendio da installare nell’attività per consentire il controllo, l’evacuazione o lo smaltimento dei prodotti della combustione in caso di incendio",
+      "C": "l’individuazione dei presidi antincendio da installare nell’attività per consentire solo il controllo dei prodotti della combustione in caso di incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "219",
+    "question_text": "Il “Controllo Fumo e Calore” si attua attraverso la realizzazione di:",
+    "answers": {
+      "A": "aperture di smaltimento di fumo e calore d’emergenza, sistemi di ventilazione orizzontale forzata del fumo e del calore (SVOF) e sistemi per l’evacuazione di fumo e calore (SEFC)",
+      "B": "Solo attraverso smaltimento di fumo e calore d’emergenza, sistemi di ventilazione orizzontale forzata del fumo e del calore (SVOF)",
+      "C": "Solo attraverso sistemi per l’evacuazione di fumo e calore (SEFC)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "220",
+    "question_text": "Lo smaltimento di fumo e calore di emergenza verso l’esterno di un edificio può essere realizzato per mezzo di aperture già ordinariamente disponibili per la funzionalità dell’attività (es. finestre, lucernari, porte, …)",
+    "answers": {
+      "A": "Si",
+      "B": "No, solo attraverso sistemi di ventilazione orizzontale forzata del fumo e del calore (SVOF)",
+      "C": "No, solo attraverso specifici sistemi per l’evacuazione di fumo e calore (SEFC)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "221",
+    "question_text": "Le aperture di smaltimento realizzate per lo smaltimento dei fumi e calore di emergenza devono essere gestite e in particolare protette dall’ostruzione accidentale durante l’esercizio dell’attività",
+    "answers": {
+      "A": "Si, sempre in quanto sono parte integrante di una misura antincendio progettata per mitigare il rischio incendio dell’attività",
+      "B": "No, perché in caso di emergenza l’ostruzione può essere sempre eliminata",
+      "C": "No, perché la realizzazione delle aperture di smaltimento dei fumi e calore di emergenza sono una misura consigliata ma non necessaria ai fini della sicurezza antincendio di un’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "222",
+    "question_text": "Lo smaltimento di fumo e calore d’emergenza ha la sola funzione di facilitare l’opera di estinzione dei soccorritori",
+    "answers": {
+      "A": "Si,",
+      "B": "No, anche di garantire che le vie di esodo siano libere dai prodotti della combustione durante l’evacuazione",
+      "C": "No, hanno lo scopo di impedire la realizzazione delle condizioni di flash over (incendio generalizzato)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "223",
+    "question_text": "Le aperture di smaltimento individuate nella progettazione dello smaltimento di fumo e calore d’emergenza possono essere solo di tipo “permanentemente aperte”",
+    "answers": {
+      "A": "No, fatte salve particolari condizioni di elevati carichi di incendio, possono essere anche di altra tipologia: aperture dotate di sistema automatico di apertura (attivazione da impianto di rivelazione e allarme incendio), con infissi comandati da posizione protetta e segnalata, con infissi comandanti da posizione non protetta, con chiusura bassofondente",
+      "B": "Si, in alternativa si deve realizzare un impianto automatico di estrazione fumi e calore",
+      "C": "No, in alternativa possono essere istallate solo aperture dotate di sistema automatico di apertura (attivazione da impianto di rivelazione e allarme incendio)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "224",
+    "question_text": "Le aperture di smaltimento individuate nella progettazione dello smaltimento di fumo e calore d’emergenza devono essere uniformemente distribuite nel compartimento servito e preferibilmente poste nella porzione superiore dei locali",
+    "answers": {
+      "A": "Si, al fine di facilitare lo smaltimento dei fumi e gas caldi",
+      "B": "No, è sufficiente che ci siano aperture di superficie adeguata, a prescindere dalla posizione",
+      "C": "No, è preferibile che le aperture siano nella porzione inferiore dei locali"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "225",
+    "question_text": "I Sistemi di ventilazione forzata orizzontale del fumo e del calore (SVOF), svolgono la funzione di smaltimento di fumo e calore d’emergenza",
+    "answers": {
+      "A": "Si, come le aperture di smaltimento, possono facilitare l’opera di estinzione dei soccorritori, fornendo condizioni favorevoli per le squadre di soccorso da un punto di accesso sino alla posizione dell’incendio",
+      "B": "No, hanno lo scopo di garantire, per un determinato intervallo di tempo, un’adeguata altezza libera dai fumi in caso di incendio nel compartimento di innesco",
+      "C": "No, hanno lo scopo di impedire, per un determinato intervallo di tempo, la formazione delle condizioni di “flash over” (incendio generalizzato) nel compartimento di innesco"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "226",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore (SEFC)",
+    "answers": {
+      "A": "creano e mantengono uno strato d’aria sostanzialmente indisturbato nella porzione inferiore dell’ambiente protetto mediante l’evacuazione di fumo e calore prodotti dall’incendio",
+      "B": "hanno lo scopo di facilitare l’opera di estinzione dei soccorritori, fornendo condizioni favorevoli per le squadre di soccorso da un punto di accesso sino alla posizione dell’incendio",
+      "C": "hanno lo scopo agevolare lo smaltimento di fumo e calore dall’attività dopo l’incendio, ripristinando rapidamente le condizioni di sicurezza."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "227",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore (SEFC), fra i diversi obiettivi, hanno anche quello di mantenere le vie di esodo libere da fumo e calore",
+    "answers": {
+      "A": "Si, poiché creano e mantengono uno strato d’aria sostanzialmente indisturbato nella porzione inferiore dell’ambiente protetto mediante l’evacuazione di fumo e calore prodotti dall’incendio",
+      "B": "No, hanno solo lo scopo di facilitare l’opera di estinzione dei soccorritori, fornendo condizioni favorevoli per le squadre di soccorso da un punto di accesso sino alla posizione dell’incendio",
+      "C": "No, hanno solo lo scopo agevolare lo smaltimento di fumo e calore dall’attività dopo l’incendio, ripristinando rapidamente le condizioni di sicurezza."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "228",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore (SEFC), fra i diversi obiettivi, hanno anche quello di ritardare o prevenire il flashover e quindi la generalizzazione dell’incendio",
+    "answers": {
+      "A": "Si, poiché creano e mantengono uno strato d’aria sostanzialmente indisturbato nella porzione inferiore dell’ambiente protetto mediante l’evacuazione di fumo e calore prodotti dall’incendio",
+      "B": "No, hanno solo lo scopo di facilitare l’opera di estinzione dei soccorritori, fornendo condizioni favorevoli per le squadre di soccorso da un punto di accesso sino alla posizione dell’incendio",
+      "C": "No, hanno solo lo scopo agevolare lo smaltimento di fumo e calore dall’attività dopo l’incendio, ripristinando rapidamente le condizioni di sicurezza."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "229",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore (SEFC), fra i diversi obiettivi, hanno anche quello di limitare i danni agli impianti di servizio o di processo ed al contenuto dell’ambito protetto",
+    "answers": {
+      "A": "Si, poiché creano e mantengono uno strato d’aria sostanzialmente indisturbato nella porzione inferiore dell’ambiente protetto mediante l’evacuazione di fumo e calore prodotti dall’incendio",
+      "B": "No, hanno solo lo scopo di facilitare l’opera di estinzione dei soccorritori, fornendo condizioni favorevoli per le squadre di soccorso da un punto di accesso sino alla posizione dell’incendio",
+      "C": "No, hanno solo lo scopo agevolare lo smaltimento di fumo e calore dall’attività dopo l’incendio, ripristinando rapidamente le condizioni di sicurezza."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "230",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore (SEFC), fra i diversi obiettivi, hanno anche quello di ridurre gli effetti termici sulle strutture dell’ambiente protetto",
+    "answers": {
+      "A": "Si, poiché creano e mantengono uno strato d’aria sostanzialmente indisturbato nella porzione inferiore dell’ambiente protetto mediante l’evacuazione di fumo e calore prodotti dall’incendio",
+      "B": "No, hanno solo lo scopo di facilitare l’opera di estinzione dei soccorritori, fornendo condizioni favorevoli per le squadre di soccorso da un punto di accesso sino alla posizione dell’incendio",
+      "C": "No, hanno solo lo scopo agevolare lo smaltimento di fumo e calore dall’attività dopo l’incendio, ripristinando rapidamente le condizioni di sicurezza."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "231",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore (SEFC), possono essere di tipo naturale (SENFC) o forzato (SEFFC).",
+    "answers": {
+      "A": "Si,",
+      "B": "No, solo di tipo naturale (SEFNC)",
+      "C": "No, solo di tipo forzato (SEFFC)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "232",
+    "question_text": "I Sistemi di evacuazione del fumo e del calore di tipo naturale (SENFC)",
+    "answers": {
+      "A": "prevedono la realizzazione di evacuatori ad apertura automatica in grado di mantenere uno strato libero da fumo fino ad una altezza stabilita in fase di progettazione e comunque superiore all’altezza di una persona",
+      "B": "prevedono l’attivazione di estrattori meccanici in grado di mantenere uno strato libero da fumo fino ad una altezza stabilita in fase di progettazione e comunque superiore all’altezza di una persona",
+      "C": "prevedono l’apertura automatica delle aperutre ordinariamente disponibili per la funzionalità dell’attività (es. finestre, lucernari, porte, …)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "233",
+    "question_text": "La misura “Controllo dell’incendio”",
+    "answers": {
+      "A": "ha come scopo l’individuazione dei presidi antincendio da installare nell’attività per fronteggiare gli eventuali incendi",
+      "B": "creano e mantengono uno strato d’aria sostanzialmente indisturbato nella porzione inferiore dell’ambiente protetto mediante l’evacuazione di fumo e calore prodotti dall’incendio",
+      "C": "attivare le misure protettive e gestionali presenti presso l’attività lavorativa"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "234",
+    "question_text": "Le sostanze estinguenti che intervengono sul processo di combustione, nel loro impiego possono mettere in atto le seguenti azioni di spegnimento",
+    "answers": {
+      "A": "Solo effetti di soffocamento e raffreddamento",
+      "B": "Solo effetti di diluizione e inibizione chimica",
+      "C": "Tutti e quattro gli effetti elencati negli altri punti"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "235",
+    "question_text": "I presidi antincendio installati nei luoghi di lavoro per il controllo dell’incendio sono",
+    "answers": {
+      "A": "gli estintori d’incendio e gli impianti di protezione attiva contro l’incendio (es: rete idranti, impianti sprinkler …)",
+      "B": "Solo gli estintori",
+      "C": "Solo gli impianti di protezione attiva contro l’incendio (es: rete idranti, impianti sprinkler …)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "236",
+    "question_text": "I presidi antincendio installati nei luoghi di lavoro per il controllo dell’incendio hanno come scopo",
+    "answers": {
+      "A": "Tutti gli obiettivi indicati negli altri due punti",
+      "B": "la protezione nei confronti di un principio di incendio",
+      "C": "la protezione manuale o automatica, finalizzata all’inibizione o al controllo dell’incendio, e la protezione mediante completa estinzione di un incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "237",
+    "question_text": "Il presidio antincendio “sprinkler” svolge prioritariamente un’azione di controllo dell’incendio, cioè",
+    "answers": {
+      "A": "riesce a mantenere l’incendio stesso in uno stato di \"non sviluppo\" o comunque di limitate dimensioni, tale da poter essere facilmente attaccato ed estinto dalle squadre di emergenza successivamente intervenute",
+      "B": "riesce sempre a spegnere in maniera completa e definitiva l’incendio",
+      "C": "Riesce ad abbattere la concentrazione dell’ossigeno a valori che non consentono lo sviluppo del fuoco"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "238",
+    "question_text": "Gli estintori",
+    "answers": {
+      "A": "Sono un presidio antincendio base e il loro impiego è riferibile solo ad un principio d’incendio",
+      "B": "Sono un presidio antincendio e il loro impiego è riferibile all’estinzione completa di incendi anche generalizzati",
+      "C": "Sono un presidio antincendio e il loro impiego è riferibile all’inibizione di un incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "239",
+    "question_text": "Gli estintori devono essere sempre presenti nei luoghi di lavoro",
+    "answers": {
+      "A": "Si, sono un presidio di base complementare alle altre misure di protezione attiva e di sicurezza in caso d’incendio",
+      "B": "No, se nell’attività è presente la rete idranti non è necessario installare anche gli estintori",
+      "C": "No, se nell’attività è presente un sistema sprinkler non è necessario installare anche gli estintori"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "240",
+    "question_text": "La prestazione di un estintore, cioè la “grandezza dell’incendio” che è in grado di estinguere",
+    "answers": {
+      "A": "È determinata sperimentalmente e in funzione della classe dell’incendio ed è indicata con un codice composto da lettere e numeri (es 13 A – 89 B)",
+      "B": "Dipende dall’abilità dell’utilizzatore",
+      "C": "È stabilita dal datore di lavoro sulla base della propria esperienza"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "241",
+    "question_text": "Gli estintori sono mezzi di estinzione da usare per pronto intervento sui principi d’incendio",
+    "answers": {
+      "A": "Si, e si distinguono in relazione al peso complessivo in “estintori portatili” ed “estintori carrellati”",
+      "B": "No, sono mezzi di protezione da utilizzate per l’estinzione completa di un incendio generalizzato",
+      "C": "Si, ma solo quelli che hanno una massa minore o uguale a 20 kg, cosiddetti estintori portatili"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "242",
+    "question_text": "Gli estintori portatili sono mezzi di estinzione da usare per pronto intervento sui principi d’incendio",
+    "answers": {
+      "A": "Si, sono quelli che hanno una massa fino a 150 kg",
+      "B": "No, sono mezzi di protezione da utilizzate per l’estinzione completa di un incendio generalizzato",
+      "C": "Si, solo quelli che hanno una massa minore o uguale a 20 kg,"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "243",
+    "question_text": "Gli estintori carrellati sono mezzi di estinzione da usare per pronto intervento sui principi d’incendio",
+    "answers": {
+      "A": "Si, sono quelli che hanno una massa fino a 150 kg",
+      "B": "No, sono mezzi di protezione da utilizzate per l’estinzione completa di un incendio generalizzato",
+      "C": "Si, solo quelli che hanno una massa minore o uguale a 20 kg,"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "244",
+    "question_text": "La carica degli estintori portatili utilizzabili in ambienti accessibili al pubblico",
+    "answers": {
+      "A": "Non può essere superiore a 6 kg o 6 litri",
+      "B": "Può essere di qualunque perso, anche superiore a 6 kg",
+      "C": "Può essere di qualunque perso, anche superiore a 20 kg"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "245",
+    "question_text": "Un estintore è caratterizzato dall’agente estinguente che contiene",
+    "answers": {
+      "A": "Si, e si dividono in: a polvere, ad anidride carbonica, ad acqua e agenti estinguenti a base d’acqua (schiuma) ed a “clean agent”)",
+      "B": "No, gli estintori nei luoghi di lavoro possono essere solo a polvere",
+      "C": "No, gli estintori nei luoghi di lavoro possono essere solo ad anidride carbonica"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "246",
+    "question_text": "Gli estintori portatili sono idonei all’utilizzo su impianti e apparecchiature elettriche",
+    "answers": {
+      "A": "Si, su impianti e apparecchiature sino a 1000 V ed alla distanza di 1 metro se l’agente estinguente è privo di conducibilità elettrica (es: polvere, anidride carbonica)",
+      "B": "Si, su impianti e apparecchiature sino a 1000 V ed alla distanza di 1 metro a prescindere dalla sostanza estinguente",
+      "C": "No, mai"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "247",
+    "question_text": "Gli estintori portatili a base d’acqua sono idonei all’utilizzo su impianti e apparecchiature elettriche",
+    "answers": {
+      "A": "Si, su impianti e apparecchiature sino a un massimo di 1000 V operando alla distanza di almeno 1 metro, ma solo se questa caratteristica è riportata sull'etichetta dell'estintore a seguito del superamento della prova dielettrica prevista dalla normativa",
+      "B": "Si, su impianti e apparecchiature sino a un massimo di 1000 V operando alla distanza di almeno 1 metro",
+      "C": "No, mai"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "248",
+    "question_text": "La tipologia degli estintori installati nei luoghi di lavoro",
+    "answers": {
+      "A": "deve essere selezionata sulla base della valutazione del rischio e, in particolare in riferimento alle classi di fuoco (es. estintori per classe A, estintori polivalenti per classi AB, estintori per la classe F, …).",
+      "B": "deve essere selezionata dai Vigili del Fuoco",
+      "C": "È selezionata dal Datore di Lavoro sulla base della propria esperienza"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "249",
+    "question_text": "Nei luoghi chiusi, fatte salve incompatibilità, nei confronti di principi di incendio di classe A o classe B",
+    "answers": {
+      "A": "è opportuno l’utilizzo di estintori a base d’acqua (estintori idrici).",
+      "B": "è opportuno l’utilizzo di estintori a polvere",
+      "C": "è opportuno l’utilizzo di estintori ad anidride carbonica"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "250",
+    "question_text": "Gli estintori devono essere sempre disponibili per l’uso immediato",
+    "answers": {
+      "A": "Si, pertanto devono essere collocati in posizione facilmente visibile e raggiungibile, lungo i percorsi d’esodo in prossimità delle uscite dei locali, di piano o finali, ed in prossimità delle aree a rischio specifico",
+      "B": "No, poiché sono utilizzati dagli addetti antincendio devono essere posti in prossimità dei locali dove sono presenti gli addetti",
+      "C": "No, è sufficiente che siano collocati in un qualunque locale del luogo di lavoro"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "251",
+    "question_text": "Gli estintori di classe A devono essere installati in modo da non superare le massime distanza di raggiungimento indicate nelle norme di prevenzione incendi",
+    "answers": {
+      "A": "Si, le massime distanze di installazione variano fra i 20 e 40 metri in funzione del rischio di incendio al quale sono esposte le persone (Rvita)",
+      "B": "No, poiché sono utilizzati dagli addetti antincendio devono essere posti in prossimità dei locali dove sono presenti gli addetti",
+      "C": "No, è sufficiente che siano collocati in un qualunque locale del luogo di lavoro"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "252",
+    "question_text": "Gli estintori di classe B devono essere posizionati a distanza non superiore a 15 m rispetto alle sorgenti di rischio (es: deposito di liquidi infiammabili)",
+    "answers": {
+      "A": "Si,",
+      "B": "No, poiché sono utilizzati dagli addetti antincendio devono essere posti in prossimità dei locali dove sono presenti gli addetti",
+      "C": "No, è sufficiente che siano collocati in un qualunque locale del luogo di lavoro"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "253",
+    "question_text": "Per consentire a tutti gli occupanti di impiegare gli estintori per rispondere immediatamente ad un principio di incendio le impugnature dei presidi manuali dovrebbero essere collocate",
+    "answers": {
+      "A": "ad una quota pari a circa 110 cm dal piano di calpestio",
+      "B": "ad una quota pari a circa 50 cm dal piano di calpestio",
+      "C": "ad una quota non superiore a 200 cm dal piano di calpestio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "254",
+    "question_text": "Gli estintori devono essere sempre disponibili per l’uso immediato e la loro posizione deve essere sempre segnalata con opportuni segnali di sicurezza",
+    "answers": {
+      "A": "Si, in particolare la segnaletica dovrà indicare la tipologia di estintore (portatile o carrellato)",
+      "B": "No, poiché sono utilizzati dagli addetti antincendio non è necessario segnalarli",
+      "C": "No, è sufficiente che siano indicati nella planimetria affissa nei locali del luogo di lavoro"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "255",
+    "question_text": "Con il seguente segnale di sicurezza indichiamo",
+    "answers": {
+      "A": "Il punto di installazione di un estintore portatile",
+      "B": "Il punto di installazione di un estintore carrellato",
+      "C": "Il locale del luogo di lavoro nel quale sono collocati tutti gli estintori per affrontare un principio di incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "256",
+    "question_text": "Con il seguente segnale di sicurezza indichiamo",
+    "answers": {
+      "A": "Il punto di installazione di un estintore portatile",
+      "B": "Il punto di installazione di un estintore carrellato",
+      "C": "Il locale del luogo di lavoro nel quale sono collocati tutti gli estintori per affrontare un principio di incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "257",
+    "question_text": "La rete idrica antincendi o rete idranti è un impianto di protezione attiva finalizzato al “controllo dell’incendio”",
+    "answers": {
+      "A": "sì, è un impianto fisso ad azionamento automatico",
+      "B": "sì, è un impianto fisso ad azionamento manuale",
+      "C": "no, è un impianto fisso finalizzato alla rilevazione dell’incendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "258",
+    "question_text": "Le reti di idranti (RI) si distinguono in RI ordinarie e RI all’aperto",
+    "answers": {
+      "A": "No, esistono solo le RI ordinarie, destinate alla protezione di attività ubicate all’interno di opere da costruzione",
+      "B": "Si, ordinarie, destinate alla protezione di attività ubicate all’interno di opere da costruzione, e all’aperto, destinate alla protezione di attività ubicate all’aperto",
+      "C": "No, esistono solo le RI all’aperto, destinate alla protezione di attività ubicate all’aperto"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "259",
+    "question_text": "Le reti di idranti (RI) sono composte dai seguenti componenti principali",
+    "answers": {
+      "A": "alimentazione idrica e rete di tubazioni fisse",
+      "B": "alimentazione idrica; rete di tubazioni fisse, preferibilmente chiuse ad anello, ad uso esclusivo; attacchi di mandata per autopompa; valvole; apparecchi erogatori",
+      "C": "alimentazione idrica, attacchi di mandata per autopompa e valvole"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "260",
+    "question_text": "Gli apparecchi erogatori utilizzati nelle reti idranti ordinarie, destinate alla protezione di attività ubicate all’interno di opere da costruzione, si dividono in:",
+    "answers": {
+      "A": "idranti a muro di DN 50 ( = 50 mm) o naspi DN 30 ( = 30 mm)",
+      "B": "idranti a muro di DN 45 ( = 45 mm) o naspi di DN 25 ( = 25 mm)",
+      "C": "Nelle reti idranti ordinarie si utilizzano esclusivamente idranti a muro DN 45( = 45 mm)"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "261",
+    "question_text": "La tubazione flessibile degli “idranti a muro DN 45 ( = 45 mm)” è in genere lunga",
+    "answers": {
+      "A": "50 metri",
+      "B": "20 metri",
+      "C": "10 metri"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "262",
+    "question_text": "La tubazione semirigida dei “naspi DN 25 ( = 25 mm)” ha una lunghezza massima di",
+    "answers": {
+      "A": "50 metri",
+      "B": "30 metri",
+      "C": "10 metri"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "263",
+    "question_text": "I sistemi automatici di inibizione, controllo o estinzione dell’incendio adottati nella misura “controllo dell’incendio” possono erogare diversa tipologia di agenti estinguenti (acqua, gas, polvere …)",
+    "answers": {
+      "A": "No, i sistemi utilizzati per il “controllo dell’incendio” possono erogare solo acqua (impianti sprinkler o diluvio)",
+      "B": "Si, in relazione alla classe dell’incendio e al rischio di incendio presente nell’attività",
+      "C": "No, i sistemi utilizzati per il “controllo dell’incendio” possono erogare solo agenti estinguenti di tipo gassoso"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "264",
+    "question_text": "Un impianto automatico a pioggia sprinkler",
+    "answers": {
+      "A": "Serve ad estinguere definitivamente l’incendio, anche se si è diffuso all’intero locale servito",
+      "B": "serve ad assicurare una pronta risposta all’incendio rivelandone la presenza e controllandolo in modo che l'estinzione possa essere completata con altri mezzi, oppure estinguendolo nello stadio iniziale",
+      "C": "serve ad assicurare una pronta risposta all’incendio rivelandone la presenza"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "265",
+    "question_text": "Gli ugelli regolatori distribuiti sull’area protetta dagli impianti a pioggia sprinkler",
+    "answers": {
+      "A": "Sono tutti aperti, all’attivazione dell’allarme viene erogata acqua contemporaneamente in tutto il locale protetto",
+      "B": "Sono chiusi con elementi che ad una data temperatura (termosensibili) si “rompono” consentendo all’acqua di uscire",
+      "C": "Sono chiusi con elementi che si “rompono” alla temperatura di progetto, che è sempre di 200 °C"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "266",
+    "question_text": "Un impianto automatico a diluvio",
+    "answers": {
+      "A": "serve ad assicurare una pronta risposta all’incendio rivelandone la presenza e controllandolo in modo che l'estinzione possa essere completata con altri mezzi, oppure estinguendolo nello stadio iniziale",
+      "B": "è un sistema fisso di protezione antincendio che inonda totalmente l'area con acqua sotto pressione, attraverso un sistema di tubazioni e di erogatori sprinkler privi del tappo e dell'elemento termosensibile",
+      "C": "serve ad assicurare una pronta risposta all’incendio rivelandone la presenza"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "267",
+    "question_text": "Negli impianti automatici a diluvio le tubazioni sono vuote e l'acqua è mantenuta a monte di un'apposita valvola a diluvio la cui apertura è comandata da un sistema di rivelazione incendi scaricando l'acqua contemporaneamente da tutti gli erogatori",
+    "answers": {
+      "A": "No, le tubazioni sono piene è l’acqua è scaricata solo nell’area in cui gli elementi termosensibili si aprono e consentono all’acqua si uscire",
+      "B": "Si",
+      "C": "Gli impianti a diluvio non esisitono"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "268",
+    "question_text": "La progettazione della misura antincendio “Operatività Antincendio” ha lo scopo di:",
+    "answers": {
+      "A": "agevolare l’efficace conduzione di interventi di soccorso dei Vigili del fuoco in tutte le attività",
+      "B": "agevolare l’efficace azione delle “addetti alla gestione dell’emergenza” aziendali in tutte le attività",
+      "C": "Agevolare l’efficace azione dei soccorsi sanitari in tutte le attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "269",
+    "question_text": "Ai fini della mitigazione del rischio incendio, è sempre necessario, in relazione al rischio valutato, progettare soluzioni tecniche che agevolino l’efficace conduzione di interventi di soccorso dei Vigili del fuoco",
+    "answers": {
+      "A": "No, l’agevolazione dell’attività di soccorso dei Vigili del Fuoco non rientra fra i requisiti da garantire al fine di minimizzare il rischio incendio e raggiungere gli obiettivi di sicurezza primaria della prevenzione incendi",
+      "B": "Si, l’agevolazione dell’attività di soccorso dei Vigili del Fuoco rientra fra i requisiti da garantire al fine di minimizzare il rischio incendio e raggiungere gli obiettivi di sicurezza primaria della prevenzione incendi",
+      "C": "No, le misure finalizzate all’agevolazione dell’attività di soccorso dei Vigili del Fuoco non si progettano con l’applicazione del “Codice” ma concordandole con il locale Comando VVF"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "270",
+    "question_text": "Tra le misure di “Operatività Antincendio” rientra l’accessibilità per mezzi di soccorso antincendio,",
+    "answers": {
+      "A": "Si, al fine di agevolare gli interventi dei VVF, generalmente deve essere garantita la possibilità di avvicinare i mezzi di soccorso a distanza 50 m dagli accessi dell’attività",
+      "B": "No, l’importante che i mezzi possano arrivare tramite la pubblica il più vicino possibile al luogo dell’intervento, a prescindere dalla distanza degli accessi all’attività",
+      "C": "No, l’accessibilità per i mezzi di soccorso all’attività non influisce sulla mitigazione del rischio di incendio dell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "271",
+    "question_text": "Tra le misure di “Operatività Antincendio” rientra la pronta disponibilità di agenti estinguenti",
+    "answers": {
+      "A": "Si, ed è attuabile nei seguenti modi: rete idranti con protezione interna o, in alternativa, per attività a più piani fuori terra, tramite colonna a secco e rete idranti con protezione esterna o presenza di almeno un idrante, derivato dalla rete interna oppure collegato alla rete pubblica, raggiungibile con un percorso massimo di 500 m dai confini dell’attività",
+      "B": "No, i Vigili del Fuoco che intervengono hanno sui loro mezzi gli agenti estinguenti sufficienti a fronteggiare tempestivamente ed efficacemente qualunque tipo di incendio",
+      "C": "No, la pronta disponibilità di agenti estinguenti non influisce sulla mitigazione del rischio di incendio dell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "272",
+    "question_text": "Tra le misure di “Operatività Antincendio” rientra la possibilità di controllare o arrestare gli impianti tecnologici e di servizio dell’attività, compresi gli impianti di sicurezza",
+    "answers": {
+      "A": "Si, e si attua, ad esempio, mediante l’ubicazione dei sistemi di controllo e comando dei servizi di sicurezza destinati a funzionare in caso di incendio in posizione segnalata e facilmente raggiungibile durante l’incendio",
+      "B": "No, i Vigili del Fuoco che intervengono hanno i dispositivi di protezione individuale grazie ai quali possono raggiungere ogni area dell’attività e controllare o arrestare gli impianti dell’attività",
+      "C": "No, la possibilità di controllare o arrestare gli impianti tecnologici e di servizio dell’attività, compresi gli impianti di sicurezza non influisce sulla mitigazione del rischio di incendio dell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "273",
+    "question_text": "Tra le misure di “Operatività Antincendio” rientra l’accessibilità protetta per i vigili del fuoco a tutti i piani dell’attività",
+    "answers": {
+      "A": "Si, e si attua, ad esempio, tramite accostabilità a tutti i piani dell’autoscala o di mezzo equivalente dei vigili del fuoco",
+      "B": "No, i Vigili del Fuoco che intervengono hanno i dispositivi di protezione individuale grazie ai quali possono raggiungere ogni area dell’attività e operare contro l’incendio",
+      "C": "No, l’accessibilità protetta per i vigili del fuoco a tutti i piani dell’attività non influisce sulla mitigazione del rischio di incendio dell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "274",
+    "question_text": "L’ascensore antincendio è",
+    "answers": {
+      "A": "un ascensore installato principalmente per uso degli occupanti, munito però di ulteriori protezioni, comandi e segnalazioni che lo rendono in grado di essere impiegato, sotto il controllo delle squadre di soccorso, anche in caso di incendio",
+      "B": "un ascensore utilizzabile in caso di incendio, installato esclusivamente per il trasporto delle attrezzature di servizio antincendio ed eventualmente, per l’evacuazione di emergenza degli occupanti",
+      "C": "un ascensore protetto da impianti automatici di spegnimento"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "275",
+    "question_text": "L’ascensore di soccorso è",
+    "answers": {
+      "A": "un ascensore installato principalmente per uso degli occupanti, munito però di ulteriori protezioni, comandi e segnalazioni che lo rendono in grado di essere impiegato, sotto il controllo delle squadre di soccorso, anche in caso di incendio",
+      "B": "un ascensore utilizzabile in caso di incendio, installato esclusivamente per il trasporto delle attrezzature di servizio antincendio ed eventualmente, per l’evacuazione di emergenza degli occupanti",
+      "C": "un ascensore protetto da impianti automatici di spegnimento"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "276",
+    "question_text": "La Gestione della Sicurezza Antincendio è la misura di sicurezza antincendio",
+    "answers": {
+      "A": "finalizzata alla gestione di un’attività in condizioni di sicurezza, sia in fase di esercizio che in fase di emergenza, attraverso l’adozione di una organizzazione che prevede ruoli, compiti, responsabilità e procedure",
+      "B": "finalizzata solo alla gestione di un’attività in condizioni di sicurezza in fase di esercizio, attraverso l’adozione di una organizzazione che prevede ruoli, compiti, responsabilità e procedure",
+      "C": "non è una misura di sicurezza antincendio ma una strategia"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "277",
+    "question_text": "la finalità della misura Gestione della Sicurezza Antincendio (GSA)",
+    "answers": {
+      "A": "È di garantire, nel tempo, un adeguato livello di sicurezza in caso di incendio",
+      "B": "E’ di garantire nel tempo un adeguato livello di manutenzione delle attrezzature e impianti antincendio",
+      "C": "E’ di garantire nel tempo una adeguato livello di affidabilità degli impianti di protezione attiva a disponibilità superiore"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "278",
+    "question_text": "La gestione della sicurezza antincendio (GSA) si divide nei due aspetti: gestione della sicurezza antincendio in esercizio e gestione della sicurezza antincendio in emergenza",
+    "answers": {
+      "A": "Si",
+      "B": "No, solo gestione della sicurezza antincendio in esercizio",
+      "C": "No, solo gestione della sicurezza antincendio in emergenza"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "279",
+    "question_text": "La gestione della sicurezza antincendio (GSA) in esercizio deve comprendere",
+    "answers": {
+      "A": "Tutte le azioni previste negli altre due punti",
+      "B": "L’adozione e verifica periodica delle misure antincendio preventive, l’apposizione della segnaletica di sicurezza (divieti, avvertimenti, evacuazione,…), la verifica dell’osservanza dei divieti, delle limitazioni e delle condizioni di esercizio ed il controllo e la manutenzione di impianti e attrezzature antincendio e la compilazione registro dei controlli",
+      "C": "La preparazione alla gestione dell’emergenza, tramite piano di emergenza, formazione e addestramento degli addetti alla gestione dell’emergenza, esercitazioni antincendio e prove d’evacuazione periodiche e la gestione delle condizioni di maggior rischio (lavori di manutenzione, rischi di interferenza, disattivazione di impianti o sistemi di sicurezza, impiego"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "280",
+    "question_text": "La gestione della sicurezza antincendio (GSA) in emergenza riguarda",
+    "answers": {
+      "A": "l’attivazione e l’attuazione del piano di emergenza.",
+      "B": "L’adozione e verifica periodica delle misure antincendio preventive, l’apposizione della segnaletica di sicurezza (divieti, avvertimenti, evacuazione,), la verifica dell’osservanza dei divieti, delle limitazioni e delle condizioni di esercizio ed il controllo e la manutenzione di impianti e attrezzature antincendio e la compilazione registro dei controlli",
+      "C": "La preparazione alla gestione dell’emergenza, tramite piano di emergenza, formazione e addestramento degli addetti alla gestione dell’emergenza, esercitazioni antincendio e prove d’evacuazione periodiche e la gestione delle condizioni di maggior rischio (lavori di manutenzione, rischi di interferenza, disattivazione di impianti o sistemi di sicurezza, impiego"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "281",
+    "question_text": "Gli addetti al servizio antincendio",
+    "answers": {
+      "A": "attuano le misure antincendio in esercizio e in emergenza, con le modalità stabilite dal datore di lavoro nei documenti della Gestione della Sicurezza Antincendio (GSA) e nel piano di emergenza",
+      "B": "Attuano solo le misure antincendio in emergenza, con le modalità stabilite dal datore di lavoro nel piano di emergenza",
+      "C": "Attuano solo le misure antincendio in esercizio, con le modalità stabilite dal datore di lavoro nei documenti della Gestione della Sicurezza Antincendio (GSA)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "282",
+    "question_text": "Gli addetti al servizio antincendio, in condizione ordinarie (gestione sicurezza antincendio – GSA - in esercizio)",
+    "answers": {
+      "A": "attuano le misure antincendio in esercizio, in particolare: attuano le misure antincendio preventive; garantiscono la fruibilità delle vie di esodo; svolgono le attività di sorveglianza dei presidi antincendio",
+      "B": "Attuano le misure antincendio in emergenza, in particolare: mettono in atto le azioni previste dal piano di emergenza; attuano le misure per l’evacuazione degli occupanti; eseguono le comunicazioni previste in emergenza; supportano le squadre di soccorso; provvedono allo spegnimento di un principio di incendio",
+      "C": "Non svolgono particolari mansioni finalizzati alla Gestione della Sicurezza Antincendio (GSA)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "283",
+    "question_text": "Gli addetti al servizio antincendio, in condizione di emergenza (gestione sicurezza antincendio – GSA - in emergenza)",
+    "answers": {
+      "A": "attuano le misure antincendio in esercizio, in particolare: attuano le misure antincendio preventive; garantiscono la fruibilità delle vie di esodo; svolgono le attività di sorveglianza dei presidi antincendio",
+      "B": "Attuano le misure antincendio in emergenza, in particolare: mettono in atto le azioni previste dal piano di emergenza; attuano le misure per l’evacuazione degli occupanti; eseguono le comunicazioni previste in emergenza; supportano le squadre di soccorso; provvedono allo spegnimento di un principio di incendio",
+      "C": "Non svolgono particolari mansioni finalizzati alla Gestione della Sicurezza Antincendio (GSA)"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "284",
+    "question_text": "IL controllo e la manutenzione di impianti e attrezzature antincendio è parte integrante e fondamentale della gestione della sicurezza antincendio (GSA) organizzata dal datore di lavoro",
+    "answers": {
+      "A": "No, il mantenimento nel tempo del funzionamento e dell’efficacia degli impianti e attrezzature antincendio è garantito da una buona progettazione e una corretta installazione",
+      "B": "Si, è fondamentale per garantire nel tempo il funzionamento e l’efficacia degli impianti e attrezzature antincendio",
+      "C": "No, il controllo e la manutenzione di impianti e attrezzature antincendio non rientrano fra le attività di gestione della sicurezza antincendio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "285",
+    "question_text": "Gli impianti elettrici, impianti rilevanti ai fini della sicurezza antincendio, devono essere oggetto di manutenzione eseguita secondo le disposizioni vigenti, le norme volontarie applicate e i manuali d’uso e manutenzione forniti dal costruttore/installatore",
+    "answers": {
+      "A": "Si, la manutenzione di tali impianti, unitamente alla realizzazione a regola d’arte, garantisce il corretto funzionamento degli stessi e la riduzione del rischio ad un livello accettabile, corrispondente al corretto funzionamento",
+      "B": "No, non sono impianti rilevanti ai fini della sicurezza antincendio e pertanto non è necessaria la loro manutenzione ai fini della sicurezza antincendio",
+      "C": "No, il mantenimento nel tempo del funzionamento e dell’efficacia degli impianti è garantito dalla progettazione e realizzazione a regola d’arte"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "286",
+    "question_text": "Gli impianti di trasporto e utilizzo di sostanze liquide e gassose infiammabili, impianti rilevanti ai fini della sicurezza antincendio, devono essere oggetto di manutenzione eseguita secondo le disposizioni vigenti, le norme volontarie applicate e i manuali d’uso e manutenzione forniti dal costruttore/installatore",
+    "answers": {
+      "A": "Si, la manutenzione di tali impianti, unitamente alla realizzazione a regola d’arte, garantisce il corretto funzionamento degli stessi e la riduzione del rischio ad un livello accettabile, corrispondente al corretto funzionamento",
+      "B": "No, non sono impianti rilevanti ai fini della sicurezza antincendio e pertanto non è necessaria la loro manutenzione ai fini della sicurezza antincendio",
+      "C": "No, il mantenimento nel tempo del funzionamento e dell’efficacia degli impianti è garantito dalla progettazione e realizzazione a regola d’arte"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "287",
+    "question_text": "Gli impianti di processo che comportano un rischio di incendio, impianti rilevanti ai fini della sicurezza antincendio, devono essere oggetto di manutenzione eseguita secondo le disposizioni vigenti, le norme volontarie applicate e i manuali d’uso e manutenzione forniti dal costruttore/installatore",
+    "answers": {
+      "A": "Si, la manutenzione di tali impianti, unitamente alla realizzazione a regola d’arte, garantisce il corretto funzionamento degli stessi e la riduzione del rischio ad un livello accettabile, corrispondente al corretto funzionamento",
+      "B": "No, non sono impianti rilevanti ai fini della sicurezza antincendio e pertanto non è necessaria la loro manutenzione ai fini della sicurezza antincendio",
+      "C": "No, il mantenimento nel tempo del funzionamento e dell’efficacia degli impianti è garantito dalla progettazione e realizzazione a regola d’arte"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "288",
+    "question_text": "I presidi antincendio devono essere oggetto di manutenzione eseguita secondo le disposizioni vigenti, le norme volontarie applicate e i manuali d’uso e manutenzione forniti dal costruttore/installatore",
+    "answers": {
+      "A": "Si, la manutenzione di tali presidi, unitamente alla realizzazione a regola d’arte, garantisce il corretto funzionamento degli stessi e la riduzione del rischio ad un livello accettabile, corrispondente al corretto funzionamento",
+      "B": "Per i presidi antincendio non è necessaria effettuare la manutenzione ai fini della sicurezza antincendio",
+      "C": "No, il mantenimento nel tempo del funzionamento e dell’efficacia degli impianti è garantito dalla progettazione e realizzazione a regola d’arte"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "289",
+    "question_text": "Il Piano di Emergenza che il Datore di Lavoro redige ai sensi del Dlgs 81/2008 è",
+    "answers": {
+      "A": "L’organizzazione della risposta all’emergenza sviluppata e implementata sulla base della valutazione del rischio incendio nonché in risposta ad altri eventuali eventi emergenziali credibili (es terremoto, …)",
+      "B": "L’organizzazione della risposta all’emergenza sviluppata e implementata sulla base dell’esperienza del Datore di Lavoro",
+      "C": "L’organizzazione della risposta all’emergenza mediante la redazione delle procedure per l’evacuazione del luogo di lavoro"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "290",
+    "question_text": "Il Piano di Emergenza, redatto per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro, dettaglia i compiti ed incarichi affidati agli addetti antincendio",
+    "answers": {
+      "A": "Si, specificando le modalità di allertamento per avvisare dell’emergenza in atto e delle chiamate di emergenza e soccorso (in particolare ai VVF), nonché le modalità di primo intervento negli ambiti coinvolti nell’emergenza e le modalità di avvio e coordinamento dell’evacuazione",
+      "B": "Si, specificando che il principale compito affidato agli addetti antincendio è chiamare i soccorsi, in particolare ai VVF",
+      "C": "No, il piano di emergenza delinea in generale le attività da mettere in campo in caso di incendio poiché gli addetti antincendio sono formati e sanno cosa fare"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "291",
+    "question_text": "Il Piano di Emergenza, redatto dal Datore di Lavoro per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro, deve contenere",
+    "answers": {
+      "A": "le azioni che i lavoratori devono mettere in atto in caso di incendio; le procedure per l’evacuazione del luogo di lavoro che devono essere attuate dai lavoratori e dalle altre persone presenti; le disposizioni per chiedere l’intervento dei vigili del fuoco e per fornire le necessarie informazioni al loro arrivo; le specifiche misure per assistere le persone con esigenze",
+      "B": "unicamente le procedure per l’evacuazione del luogo di lavoro che devono essere attuate dai lavoratori e dalle altre persone presenti",
+      "C": "unicamente le disposizioni per chiedere l’intervento dei vigili del fuoco e per fornire le necessarie informazioni al loro arrivo"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "292",
+    "question_text": "Il Piano di Emergenza, redatto dal Datore di Lavoro per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro, deve identificare un adeguato numeri di addetti al servizio antincendio incaricati di sovrintendere e attuare le procedure previste",
+    "answers": {
+      "A": "Si, il numero complessivo di personale designato alla gestione delle emergenze deve essere congruo, in relazione alle turnazioni e alle assenze ordinariamente prevedibili",
+      "B": "No, è sufficiente che tra i lavoratori almeno due unità siano formate e addestrate per svolgere l’incarico di addetti antincendio",
+      "C": "No, solo per le attività con un numero di occupanti maggiore di 1000"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "293",
+    "question_text": "Il Piano di Emergenza, redatto dal Datore di Lavoro per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro, dettaglia i compiti ed incarichi affidati agli addetti antincendio",
+    "answers": {
+      "A": "Si, in generale: le modalità di allertamento per avvisare dell’emergenza in atto e delle chiamate di emergenza e soccorso, in particolare ai VVF; le modalità di primo intervento negli ambiti coinvolti nell’emergenza; le modalità di avvio e coordinamento dell’evacuazione",
+      "B": "Si, in particolare il principale compito affidato agli addetti antincendio è chiamare i soccorsi, in particolare ai VVF",
+      "C": "No, il piano di emergenza delinea in generale le attività da mettere in campo in caso di incendio poiché gli addetti antincendio sono formati e sanno cosa fare"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "294",
+    "question_text": "Il Piano di Emergenza, redatto dal Datore di Lavoro per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro",
+    "answers": {
+      "A": "deve essere basato su chiare istruzioni scritte relative alle modalità di risposta all’incendio e includere anche una o più planimetrie descrittive dei luoghi e riportanti l’ubicazione dei presidi antincendio",
+      "B": "deve essere basato solo su chiare istruzioni scritte relative alle modalità di risposta all’incendio",
+      "C": "È composto solo da planimetrie descrittive dei luoghi e riportanti l’ubicazione dei presidi antincendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "295",
+    "question_text": "Il Piano di Emergenza, redatto dal Datore di Lavoro per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro deve essere portato a conoscenza di tutti i lavoratori, anche se non addetti antincendio",
+    "answers": {
+      "A": "Si, in particolare nel piano di emergenza devono essere indicati anche i provvedimenti necessari per assicurare che tutto il personale sia informato sulle procedure da attuare",
+      "B": "No, deve essere portato a conoscenza solo agli addetti antincendio che devono attuare gli incarichi e i compiti assegnati",
+      "C": "No, deve essere portato a conoscenza dei VVF che devono intervenire in caso di incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "296",
+    "question_text": "Il Piano di Emergenza, redatto dal Datore di Lavoro per fronteggiare gli eventuali incendi che possono interessare il luogo di lavoro, deve indicare le specifiche procedure per la chiamata dei vigili del fuoco",
+    "answers": {
+      "A": "Si, in modo da fornire correttamente informazioni utili per il soccorso: indirizzo del luogo di lavoro; tipologia emergenza e gravità; eventuale presenza di infortunati e di materiali e/o sostanze pericolosi presenti; informazioni su accesso e vie preferenziali per raggiungere il sito",
+      "B": "No, è sufficiente indicare il numero di soccorso da chiamare nelle planimetrie ubicate nel luogo di lavoro",
+      "C": "No, gli addetti antincendio incaricati sono formati e addestrati e non necessitano di altre istruzioni"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "297",
+    "question_text": "Per più luoghi di lavoro ubicati nello stesso edificio, ma facenti capo a titolari diversi, i piani di emergenza devono essere coordinati",
+    "answers": {
+      "A": "Si, in modo che i piani di emergenza delle singole attività siano coerenti fra loro",
+      "B": "No, è sufficiente che ogni datore di lavoro rediga il proprio piano di emergenza indipendente dagli altri piani",
+      "C": "No, poichè nello stesso edificio non possono mai coesistere più luoghi di lavoro facenti capo a titolari diversi"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "298",
+    "question_text": "I lavoratori e gli addetti antincendio che individuano prontamente un’emergenza incendio in atto devono",
+    "answers": {
+      "A": "dare l’allarme secondo le indicazioni del piano di emergenza evitando di trasmettere stato di agitazione agli altri occupanti",
+      "B": "dare l’allarme in qualunque modo per avvisare tutti",
+      "C": "dare l’allarme al Datore di Lavoro che deciderà cosa fare"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "299",
+    "question_text": "I lavoratori, in caso di emergenza incendio",
+    "answers": {
+      "A": "Devono seguire le indicazioni del piano di emergenza redatte dal Datore di Lavoro",
+      "B": "Intervenire nel luogo interessato cercando di spegnere in ogni modo l’incendio",
+      "C": "Devono allontanarsi dal luogo di lavoro, il più velocemente possibile e con qualunque modalità"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "300",
+    "question_text": "Il datore di lavoro, oltre alla predisposizione del sistema d’esodo, nel piano di emergenza deve predisporre le procedure per consentire l’evacuazione dell’attività",
+    "answers": {
+      "A": "Si,",
+      "B": "No, e sufficiente che il datore di lavoro identifichi le vie di esodo con idonea segnaletica di sicurezza",
+      "C": "No, è sufficiente che il datore di lavoro indichi le vie di esodo nelle planimetrie apposte nell’attività"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "301",
+    "question_text": "Nell’attuazione delle procedure di evacuazione gli addetti antincendio",
+    "answers": {
+      "A": "svolgono un ruolo fondamentale assicurando e sovraintendendo il corretto svolgimento delle procedure di evacuazione",
+      "B": "Non sono chiamati a svolgere alcun ruolo poiché le procedure di evacuazione sono già a conoscenza di tutti i lavoratori",
+      "C": "Non sono chiamati a svolgere alcun ruolo poiché il loro compito è solo chiamare i soccorsi esterni e tentare di spegnere l’incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "302",
+    "question_text": "Nell’attuazione delle procedure di evacuazione, le azioni e le attività che devono svolgere gli addetti antincendio sono",
+    "answers": {
+      "A": "Accertarsi che le uscite di sicurezza siano fruibili nonché tutte le altre azioni indicate negli altri due punti",
+      "B": "sorvegliare la corretta evacuazione delle persone, accertarsi che nessun occupante abbia problemi a raggiungere l'uscita, assistere le persone con specifiche necessità (disabili, …) fino al raggiungimento del punto di raccolta",
+      "C": "riunire gli occupanti presso il punto di raccolta; verificare, tramite appello dei presenti, che tutti gli occupanti abbiano raggiunto il luogo sicuro; verificare che tutte le persone presso il luogo di raccolta rimangano nelle aree prestabilite fino al termine dell'emergenza"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "303",
+    "question_text": "La gestione dell’emergenza deve essere oggetto di preparazione e prove periodiche",
+    "answers": {
+      "A": "Si, la gestione dell’emergenza deve essere preparata durante l’esercizio ordinario dell’attività e oggetto di specifiche prove periodiche",
+      "B": "No, non è necessario fare le prove periodiche è sufficiente che la pianificazione della gestione delle emergenze sia portata a conoscenza dei lavoratori",
+      "C": "No, in caso di emergenza gli addetti antincendio incaricati forniranno le istruzione e le procedure necessarie per gestire l’emergenza"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "304",
+    "question_text": "Il Datore di Lavoro, nel predisporre il piano di emergenza, deve prevedere una adeguata assistenza alle persone con esigenze speciali,",
+    "answers": {
+      "A": "Si, indicando misure di supporto alle persone con ridotte capacità sensoriali o motorie, tra le quali adeguate modalità di diffusione dell'allarme, attraverso dispositivi sensoriali (luci, scritte luminose, dispositivi a vibrazione) e messaggi da altoparlanti (ad esempio con sistema EVAC).",
+      "B": "No, non è necessario è sufficiente incaricare gli addetti antincendio che provvederanno in base alla loro formazione ed esperienza a gestire le persone con esigenze speciali",
+      "C": "No, è sufficiente comunicare durante la chiamata di soccorso ai Vigili del Fuoco l’eventuale presenza di persone con esigenze speciali"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "305",
+    "question_text": "La maschera a filtro si può usare in ambiente con presenza di ossigeno non inferiore",
+    "answers": {
+      "A": "al 6%",
+      "B": "al 12%",
+      "C": "al 17%"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "306",
+    "question_text": "Gli autorespiratori a ciclo aperto dispongono di bombole contenenti:",
+    "answers": {
+      "A": "Ossigeno puro",
+      "B": "Aria compressa",
+      "C": "Aria ed ossigeno"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "307",
+    "question_text": "Per diminuire il pericolo d'incendio in un locale adibito allo stoccaggio di liquidi infiammabili si può",
+    "answers": {
+      "A": "aumentare la temperatura del locale",
+      "B": "dotare il locale di aperture di ventilazione naturale",
+      "C": "aumentare la pressione dell'aria nel locale"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "308",
+    "question_text": "Una bassa temperatura di infiammabilità indica che una sostanza",
+    "answers": {
+      "A": "Emette fumi",
+      "B": "Reagisce con altre sostanze",
+      "C": "È più facilmente infiammabile in presenza di innesco"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "309",
+    "question_text": "Immagazzinando combustibili che sviluppano vapori più pesanti dell'aria il pericolo è maggiore:",
+    "answers": {
+      "A": "in locali sotterranei",
+      "B": "in locali al piano terra",
+      "C": "in locali sopraelevati"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "310",
+    "question_text": "In un ambiente con presenza di gas o vapori più pesanti dell'aria le aperture di ventilazione devono essere disposte",
+    "answers": {
+      "A": "sul tetto",
+      "B": "a filo pavimento",
+      "C": "a filo soffitto"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "311",
+    "question_text": "Nel caso di un dardo di fuoco originato da una fuga di gas da una tubazione o da una flangia si procede immediatamente",
+    "answers": {
+      "A": "all'intercettazione della fuga di gas",
+      "B": "allo spegnimento con acqua",
+      "C": "allo spegnimento con schiuma"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "312",
+    "question_text": "La probabilità che possa verificarsi un incendio aumenta",
+    "answers": {
+      "A": "con la quantità di materiali combustibili",
+      "B": "con la presenza di sorgenti di innesco",
+      "C": "con la quantità di liquidi infiammabili"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "313",
+    "question_text": "Il flash over è",
+    "answers": {
+      "A": "l'istante di innesco dell'incendio",
+      "B": "l'istante di estinzione dell'incendio",
+      "C": "l'istante di propagazione generalizzata dell'incendio"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "314",
+    "question_text": "Durante un incendio si possono avere difficoltà respiratorie a causa",
+    "answers": {
+      "A": "della riduzione del tasso di azoto nell'aria",
+      "B": "della riduzione del tasso di ossigeno nell'aria",
+      "C": "della presenza di idrogeno nell'aria."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "315",
+    "question_text": "In un compartimento di classe 120 di resistenza a fuoco una porta deve avere resistenza a fuoco pari a",
+    "answers": {
+      "A": "la metà di quella della struttura attraversata",
+      "B": "il doppio di quella della struttura attraversata",
+      "C": "uguale a quella della struttura attraversata"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "316",
+    "question_text": "Le vie di esodo sono una misura di",
+    "answers": {
+      "A": "Protezione attiva",
+      "B": "Prevenzione",
+      "C": "Protezione passiva"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "317",
+    "question_text": "La lunghezza d'esodo deve essere valutata",
+    "answers": {
+      "A": "sulla base della valutazione del rischio e del profilo di rischio vita",
+      "B": "sulla base del carico di incendio",
+      "C": "in base alla temperatura di accensione dei combustibili presenti"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "318",
+    "question_text": "Durante l'uso di un estintore è preferibile indirizzare l'agente estinguente:",
+    "answers": {
+      "A": "sempre sullo stesso punto alla base delle fiamme",
+      "B": "muovendo l'erogazione a ventaglio in senso orizzontale, avendo cura di indirizzare il getto sempre alla base delle fiamme",
+      "C": "muovendo l'erogazione dall'alto verso il basso"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "319",
+    "question_text": "Un impianto automatico di estinzione assolve alla funzione di",
+    "answers": {
+      "A": "spegnimento dell'incendio",
+      "B": "inertizzazione preventiva dell'ambiente",
+      "C": "segnalazione acustica dell'incendio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "320",
+    "question_text": "Per capacità termica di una sostanza si intende",
+    "answers": {
+      "A": "la quantità di calore che occorre fornire al materiale per aumentarne la sua temperatura di un grado centigrado",
+      "B": "la capacità del materiale di condurre calore",
+      "C": "la capacità del materiale di resistere al calore"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "321",
+    "question_text": "Dire che una sostanza ha un'alta capacità termica significa",
+    "answers": {
+      "A": "che assorbe molta energia nei passaggi di stato",
+      "B": "che assorbe poca energia nei passaggi di stato",
+      "C": "che riesce ad assorbire tanto calore innalzando di poco la propria temperatura"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "322",
+    "question_text": "Il calore specifico è",
+    "answers": {
+      "A": "l'energia necessaria per permettere il passaggio di stato dell'acqua dallo stato liquido a vapore",
+      "B": "la quantità di calore necessaria per innalzare di 1°C, la temperatura dell’unità di massa (1kg)",
+      "C": "la quantità di calore necessaria a portare la temperatura di un grammo d'acqua distillata da 14,5 °C a 15,5 °C, alla pressione atmosferica normale"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "323",
+    "question_text": "Quale tra le seguenti sostanze ha un valore di calore specifico (J/kgx°C) più elevato?",
+    "answers": {
+      "A": "Acqua",
+      "B": "Aria",
+      "C": "Alluminio"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "324",
+    "question_text": "Quale tra le seguenti sostanze ha un valore di calore specifico (J/kgx°C) più basso?",
+    "answers": {
+      "A": "Benzina",
+      "B": "Piombo",
+      "C": "Petrolio"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "325",
+    "question_text": "I metalli, in genere, hanno calori specifici piuttosto bassi. Questo significa che",
+    "answers": {
+      "A": "sono buoni isolanti termici",
+      "B": "sono dei buoni conduttori di corrente elettrica",
+      "C": "con poca energia è possibile ottenere un considerevole aumento della temperatura"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "326",
+    "question_text": "A quale metodo di conservazione dei gas ci si riferisce quando si parla di \"grado di riempimento\"?",
+    "answers": {
+      "A": "gas liquefatti",
+      "B": "gas disciolti",
+      "C": "gas refrigerati"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "327",
+    "question_text": "L'acetilene è un tipo di gas che, in genere, viene conservato",
+    "answers": {
+      "A": "liquefatto",
+      "B": "compresso",
+      "C": "disciolto"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "328",
+    "question_text": "Il GPL (miscela di gas principalmente butano e propano), in genere, viene conservato",
+    "answers": {
+      "A": "liquefatto",
+      "B": "compresso",
+      "C": "disciolto"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "329",
+    "question_text": "La CO2 (anidride carbonica), in genere, viene conservata",
+    "answers": {
+      "A": "compressa",
+      "B": "regrigerata",
+      "C": "disciolta"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "330",
+    "question_text": "Il Watt è",
+    "answers": {
+      "A": "è l'unità di misura della forza nel Sistema Internazionale. Per definizione 1 watt è il rapporto tra joule e secondo",
+      "B": "è l'unità di misura della potenza nel Sistema Internazionale. Per definizione 1 watt è il rapporto tra joule e secondo",
+      "C": "è l'unità di misura della potenza nel Sistema Internazionale. Per definizione 1 watt è il rapporto tra velocità e tempo"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "331",
+    "question_text": "la potenza termica è",
+    "answers": {
+      "A": "la quantità di calore che una sorgente d'ignizione è in grado di assorbire",
+      "B": "la quantità di calore che un combustibile è in grado di trasferire",
+      "C": "la quantità di calore per unità di tempo che una sorgente d'ignizione è in grado di trasferire"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "332",
+    "question_text": "Per conduzione termica si intende",
+    "answers": {
+      "A": "la trasmissione di calore all'interno di un fluido tramite il trasporto di materia",
+      "B": "il trasferimento di calore tra due corpi (dal più caldo al più freddo) che non sono a contatto tra loro",
+      "C": "la trasmissione di calore che avviene in un mezzo solido, liquido o aeriforme dalle zone a temperatura maggiore verso quelle con temperatura minore, all'interno di un corpo solo o tra due corpi tra loro a contatto"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "333",
+    "question_text": "Nella convezione termica, la propagazione del calore, è associata al trasporto di materia?",
+    "answers": {
+      "A": "si",
+      "B": "no",
+      "C": "solo nei gas"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "334",
+    "question_text": "L'irraggiamento o radiazione termica è",
+    "answers": {
+      "A": "il trasferimento di calore tra due corpi (dal più caldo al più freddo) che sono a contatto tra loro",
+      "B": "la capacità di un corpo di assorbire radiazioni elettromagnetiche",
+      "C": "la radiazione elettromagnetica emessa dalla superficie di un corpo che si trova ad una certa temperatura"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "335",
+    "question_text": "Tutti gli oggetti emettono radiazioni elettromagnetiche?",
+    "answers": {
+      "A": "no",
+      "B": "si",
+      "C": "dipende"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "336",
+    "question_text": "Quante sono le zone che distinguono le aree a rischio esplosione (ATEX) per gas, vapori e nebbie?",
+    "answers": {
+      "A": "3 (zona 0, zona 1, zona 2)",
+      "B": "2 (zona 1, zona 2)",
+      "C": "3 (zona 20, zona 21, zona 22)"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "337",
+    "question_text": "Quante sono le zone che distinguono le aree a rischio esplosione (ATEX) per le polveri?",
+    "answers": {
+      "A": "3 (zona 0, zona 1, zona 2)",
+      "B": "2 (zona 10, zona 20)",
+      "C": "3 (zona 20, zona 21, zona 22)"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "338",
+    "question_text": "L'impiano sprinkler a \"umido\" significa che",
+    "answers": {
+      "A": "le tubazioni dell'impianto sono costantemente riempite con acqua in pressione",
+      "B": "le tubazioni vengono irrorate di acqua appena la valvola di allarme entra in funzione",
+      "C": "le tubazioni vengono riscaldate per evitare che l'acqua al suo interno geli nella stagione invernale"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "339",
+    "question_text": "L'impiano sprinkler a \"secco\", in genere, viene preferito a quello \"a umido\"",
+    "answers": {
+      "A": "Quando sussiste il rischio di danneggiare le tubazioni a causa dell'elevata pressione dell'acqua",
+      "B": "Quando c'è il rischio che l'acqua all'interno della tubazione solidifichi a causa di eventuali temperature troppo rigide",
+      "C": "Se nel sistema di spegnimento non viene prevista una vasca di accumulo"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "question_id": "340",
+    "question_text": "Cosa sono i sistemi ad acqua nebulizzata \"water mist\"?",
+    "answers": {
+      "A": "sono particolari sistemi di spegnimento ad acqua refrigerata",
+      "B": "sono particolari sistemi di spegnimento caratterizzati dall'utilizzo di elevate quantità di acqua",
+      "C": "sono particolari sistemi ad acqua ad alto potere di spegnimento, operanti a pressioni comprese tra gli 80 e 140 bar, in grado di produrre una nebbia composta da particelle finissime"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "341",
+    "question_text": "Nel caso di un archivio cartaceo, quale tra i seguenti metodi di spegnimento è quello più indicato?",
+    "answers": {
+      "A": "impianto automatico di controllo o estinzione con estinguente di tipo gassoso",
+      "B": "impianto automatico di controllo o estinzione di tipo \"water mist\"",
+      "C": "impianto automatico di controllo o estinzione con estinguente di tipo a polvere"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "342",
+    "question_text": "I sistemi di spegnimento a deplezione sono",
+    "answers": {
+      "A": "sistemi di spegnimento basati sulla riduzione continuativa della concentrazione dell’ossigeno presente negli ambienti da proteggere, impedendo il sostentamento della combustione per insufficienza di comburente",
+      "B": "sistemi di spegnimento basati sull'aumento progressivo della concentrazione di estinguente di tipo gassoso all'interno dell'ambiente da proteggere",
+      "C": "sistemi di spegnimento non ancora utilizzati in Italia"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "343",
+    "question_text": "Gli apparecchi di protezione delle vie respiratorie sono classificati come DPI di",
+    "answers": {
+      "A": "I categoria",
+      "B": "II categoria",
+      "C": "III categoria"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "question_id": "344",
+    "question_text": "I tubi di mandata delle reti idranti possono avere diametro",
+    "answers": {
+      "A": "da 45 e 70 mm",
+      "B": "solo da 45 mm",
+      "C": "solo da 70 mm"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "question_id": "345",
+    "question_text": "In base alla tipologia di inquinante i respiratori a filtro si dividono in",
+    "answers": {
+      "A": "antipolvere, antigas, antiaerosol, combinati",
+      "B": "antipolvere, antigas, combinati",
+      "C": "antipolvere e antigas"
+    },
+    "correct_answer": "B"
+  }
+]

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Antincendio - Livello 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Quiz Antincendio - Livello 3</h1>
+    <p class="subtitle">Allenamento continuo a risposta singola (A/B/C)</p>
+  </header>
+
+  <main class="container">
+    <section class="panel controls">
+      <h2>Controlli</h2>
+      <div class="row">
+        <label for="seedInput">Seed casuale</label>
+        <input id="seedInput" type="text" placeholder="Es: 2026-liv3">
+        <button id="applySeedBtn" type="button">Applica seed</button>
+      </div>
+      <div class="row export-row">
+        <button id="exportBtn" type="button">Esporta stato</button>
+        <button id="importBtn" type="button">Importa stato</button>
+        <button id="fullResetBtn" type="button" class="danger">Reset completo</button>
+      </div>
+      <label for="stateBox">Stato (JSON) per export/import</label>
+      <textarea id="stateBox" rows="6" placeholder="Qui compare lo stato esportato"></textarea>
+      <p id="statusMsg" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel stats">
+      <h2>Statistiche</h2>
+      <div id="statsBox" class="stats-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Domande</h2>
+      <div id="questionsRoot" class="questions"></div>
+    </section>
+  </main>
+
+  <template id="questionTemplate">
+    <article class="question-card">
+      <header class="q-head">
+        <span class="q-id"></span>
+      </header>
+      <p class="q-text"></p>
+      <form class="answers"></form>
+      <p class="feedback" aria-live="polite"></p>
+      <div class="actions"></div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
