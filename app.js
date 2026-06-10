@@ -20,6 +20,40 @@ let questions = [];
 let byId = new Map();
 let state = null;
 
+function getQuestionImageDataUrl(question) {
+  if (!question || !Array.isArray(question.question_images) || question.question_images.length === 0) {
+    return null;
+  }
+
+  for (const img of question.question_images) {
+    if (!img || typeof img !== "object") {
+      continue;
+    }
+    if (typeof img.data_base64 !== "string" || !img.data_base64.trim()) {
+      continue;
+    }
+    const mime = typeof img.mime_type === "string" && img.mime_type.trim() ? img.mime_type.trim() : "image/png";
+    return `data:${mime};base64,${img.data_base64}`;
+  }
+
+  return null;
+}
+
+function attachQuestionImage(card, qTextEl, question) {
+  const imageSrc = getQuestionImageDataUrl(question);
+  if (!imageSrc) {
+    return;
+  }
+
+  card.classList.add("has-question-image");
+  const img = document.createElement("img");
+  img.className = "question-image";
+  img.src = imageSrc;
+  img.alt = `Immagine associata alla domanda ${question.question_id}`;
+  img.loading = "lazy";
+  qTextEl.insertAdjacentElement("afterend", img);
+}
+
 function hashStringToUint32(value) {
   let h = 2166136261;
   for (let i = 0; i < value.length; i += 1) {
@@ -197,6 +231,7 @@ function makeAnsweredCard(question, answerInfo) {
 
   qidEl.textContent = `Domanda ${question.question_id}`;
   qTextEl.textContent = question.question_text;
+  attachQuestionImage(card, qTextEl, question);
 
   for (const key of ["A", "B", "C"]) {
     const isPicked = answerInfo.selected === key;
@@ -257,6 +292,7 @@ function makeAnsweredCard(question, answerInfo) {
 
 function makeActiveCard(question) {
   const fragment = dom.questionTemplate.content.cloneNode(true);
+  const card = fragment.querySelector(".question-card");
   const qidEl = fragment.querySelector(".q-id");
   const qTextEl = fragment.querySelector(".q-text");
   const answersEl = fragment.querySelector(".answers");
@@ -264,6 +300,7 @@ function makeActiveCard(question) {
 
   qidEl.textContent = `Domanda ${question.question_id}`;
   qTextEl.textContent = question.question_text;
+  attachQuestionImage(card, qTextEl, question);
 
   for (const key of ["A", "B", "C"]) {
     const id = `q-${question.question_id}-${key}`;
