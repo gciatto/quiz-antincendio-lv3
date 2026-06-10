@@ -1,6 +1,7 @@
 "use strict";
 
 const QUIZ_JSON_PATH = "rn_quiz_livello3.json";
+const QUIZ_FALLBACK_BASE_URL = "https://raw.githubusercontent.com/gciatto/quiz-antincendio-lv3/refs/heads/master/";
 const STORAGE_KEY = "quiz_antincendio_l3_state_v1";
 
 const dom = {
@@ -450,10 +451,23 @@ function onFullReset() {
 
 async function init() {
   try {
-    const response = await fetch(QUIZ_JSON_PATH, { cache: "no-store" });
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status}`);
+    let response;
+    let usedFallback = false;
+
+    try {
+      response = await fetch(QUIZ_JSON_PATH, { cache: "no-store" });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+    } catch (_localErr) {
+      const fallbackUrl = `${QUIZ_FALLBACK_BASE_URL}${QUIZ_JSON_PATH}`;
+      response = await fetch(fallbackUrl, { cache: "no-store" });
+      if (!response.ok) {
+        throw new Error(`Fetch locale e fallback falliti (fallback HTTP ${response.status})`);
+      }
+      usedFallback = true;
     }
+
     questions = await response.json();
     for (const q of questions) {
       q.question_id = String(q.question_id);
@@ -468,7 +482,11 @@ async function init() {
     dom.importBtn.addEventListener("click", importState);
     dom.fullResetBtn.addEventListener("click", onFullReset);
 
-    setStatus("Quiz pronto. Il progresso viene salvato automaticamente in locale.");
+    if (usedFallback) {
+      setStatus("Quiz caricato da fallback remoto. Il progresso viene salvato automaticamente in locale.");
+    } else {
+      setStatus("Quiz pronto. Il progresso viene salvato automaticamente in locale.");
+    }
   } catch (err) {
     setStatus(`Errore caricamento quiz: ${String(err)}`, true);
   }
