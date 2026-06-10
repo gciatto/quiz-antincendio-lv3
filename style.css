@@ -188,6 +188,30 @@ button.danger:hover {
   margin-top: 0.1rem;
 }
 
+.answer-item-disabled {
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.answer-item-disabled input {
+  cursor: not-allowed;
+}
+
+.answer-correct {
+  border-color: #6ebf8f;
+  background: #eaf9f0;
+}
+
+.answer-picked-wrong {
+  border-color: #d16969;
+  background: #ffe7e7;
+}
+
+.answer-other {
+  border-color: #d9a5a5;
+  background: #fff1f1;
+}
+
 .feedback {
   margin: 0.65rem 0 0;
   font-weight: 600;

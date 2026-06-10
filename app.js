@@ -199,19 +199,32 @@ function makeAnsweredCard(question, answerInfo) {
   qTextEl.textContent = question.question_text;
 
   for (const key of ["A", "B", "C"]) {
-    const line = document.createElement("div");
-    line.className = "answer-item";
     const isPicked = answerInfo.selected === key;
     const isCorrect = question.correct_answer === key;
-    let marker = "";
+
+    const wrap = document.createElement("label");
+    wrap.className = "answer-item answer-item-disabled";
     if (isCorrect) {
-      marker = " (corretta)";
+      wrap.classList.add("answer-correct");
+    } else if (isPicked) {
+      wrap.classList.add("answer-picked-wrong");
+    } else {
+      wrap.classList.add("answer-other");
     }
-    if (isPicked && !isCorrect) {
-      marker = " (tua risposta)";
-    }
-    line.innerHTML = `<strong>${key}.</strong> <span>${question.answers[key]}${marker}</span>`;
-    answersEl.appendChild(line);
+
+    const input = document.createElement("input");
+    input.type = "radio";
+    input.name = `answered-${question.question_id}`;
+    input.value = key;
+    input.checked = isPicked;
+    input.disabled = true;
+
+    const text = document.createElement("span");
+    text.innerHTML = `<strong>${key}.</strong> ${question.answers[key]}`;
+
+    wrap.appendChild(input);
+    wrap.appendChild(text);
+    answersEl.appendChild(wrap);
   }
 
   if (answerInfo.isCorrect) {
