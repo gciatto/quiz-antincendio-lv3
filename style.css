@@ -66,6 +66,17 @@ body {
   margin-bottom: 0.75rem;
 }
 
+.controls-group {
+  margin-bottom: 0.85rem;
+}
+
+.controls-group-title {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #6f5330;
+}
+
 label {
   font-weight: 600;
 }
@@ -270,11 +281,19 @@ button.danger:hover {
 
 .actions {
   margin-top: 0.6rem;
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
 }
 
 .reset-one {
   background: #eef5ff;
   border-color: #94bce6;
+}
+
+.secondary-action {
+  background: #fff8e7;
+  border-color: #c9b276;
 }
 
 .done-box {

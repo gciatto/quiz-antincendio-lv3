@@ -7,8 +7,11 @@ const STORAGE_KEY = "quiz_antincendio_l3_state_v1";
 const dom = {
   seedInput: document.getElementById("seedInput"),
   applySeedBtn: document.getElementById("applySeedBtn"),
-  exportBtn: document.getElementById("exportBtn"),
-  importBtn: document.getElementById("importBtn"),
+  exportFileBtn: document.getElementById("exportFileBtn"),
+  importFileBtn: document.getElementById("importFileBtn"),
+  exportTextareaBtn: document.getElementById("exportTextareaBtn"),
+  importTextareaBtn: document.getElementById("importTextareaBtn"),
+  importFileInput: document.getElementById("importFileInput"),
   fullResetBtn: document.getElementById("fullResetBtn"),
   stateBox: document.getElementById("stateBox"),
   statusMsg: document.getElementById("statusMsg"),
@@ -24,6 +27,96 @@ const dom = {
 let questions = [];
 let byId = new Map();
 let state = null;
+
+function padDatePart(value) {
+  return String(value).padStart(2, "0");
+}
+
+function makeExportFileName() {
+  const now = new Date();
+  const date = [
+    now.getFullYear(),
+    padDatePart(now.getMonth() + 1),
+    padDatePart(now.getDate())
+  ].join("");
+  const time = [
+    padDatePart(now.getHours()),
+    padDatePart(now.getMinutes()),
+    padDatePart(now.getSeconds())
+  ].join("");
+  return `quiz-anticendio-${date}-${time}.json`;
+}
+
+function makeExportPayload() {
+  return {
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    storageKey: STORAGE_KEY,
+    state
+  };
+}
+
+function fallbackCopyText(text) {
+  const input = document.createElement("textarea");
+  input.value = text;
+  input.setAttribute("readonly", "");
+  input.style.position = "fixed";
+  input.style.opacity = "0";
+  document.body.appendChild(input);
+  input.select();
+  const copied = document.execCommand("copy");
+  document.body.removeChild(input);
+  return copied;
+}
+
+async function copyTextToClipboard(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return true;
+  }
+  return fallbackCopyText(text);
+}
+
+function formatAnswerLine(question, key) {
+  return `${key}. ${question.answers[key]}`;
+}
+
+function buildAiPrompt(question, selectedAnswer) {
+  const selectedLine = selectedAnswer
+    ? `Scelta utente: ${formatAnswerLine(question, selectedAnswer)}`
+    : "Scelta utente: nessuna risposta selezionata";
+
+  return [
+    "Spiega in modo questa domanda del quiz antincendio.",
+    "Spiega perché la risposta corretta è quella giusta e perche le altre risposte sono sbagliate.",
+    "",
+    `ID domanda: ${question.question_id}`,
+    `Testo: ${question.question_text}`,
+    "Risposte disponibili:",
+    formatAnswerLine(question, "A"),
+    formatAnswerLine(question, "B"),
+    formatAnswerLine(question, "C"),
+    selectedLine,
+    `Risposta corretta: ${formatAnswerLine(question, question.correct_answer)}`
+  ].join("\n");
+}
+
+function makeCopyAiPromptButton(question, selectedAnswer) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "secondary-action";
+  button.textContent = "Copia prompt per AI";
+  button.addEventListener("click", async () => {
+    try {
+      const prompt = buildAiPrompt(question, selectedAnswer);
+      await copyTextToClipboard(prompt);
+      setStatus(`Prompt AI copiato per la domanda ${question.question_id}.`);
+    } catch (_err) {
+      setStatus("Copia del prompt AI fallita.", true);
+    }
+  });
+  return button;
+}
 
 function getQuestionImageDataUrl(question) {
   if (!question || !Array.isArray(question.question_images) || question.question_images.length === 0) {
@@ -289,6 +382,7 @@ function makeAnsweredCard(question, answerInfo) {
     renderAll();
     setStatus(`Domanda ${question.question_id} ripristinata come non risposta.`);
   });
+  actionsEl.appendChild(makeCopyAiPromptButton(question, answerInfo.selected));
   actionsEl.appendChild(resetBtn);
 
   card.dataset.questionId = question.question_id;
@@ -302,6 +396,7 @@ function makeActiveCard(question) {
   const qTextEl = fragment.querySelector(".q-text");
   const answersEl = fragment.querySelector(".answers");
   const feedbackEl = fragment.querySelector(".feedback");
+  const actionsEl = fragment.querySelector(".actions");
 
   qidEl.textContent = `Domanda ${question.question_id}`;
   qTextEl.textContent = question.question_text;
@@ -352,6 +447,8 @@ function makeActiveCard(question) {
       }
     }, 120);
   });
+
+  actionsEl.appendChild(makeCopyAiPromptButton(question, null));
 
   return fragment;
 }
@@ -407,36 +504,72 @@ function renderAll() {
   updateQuestionNavigation();
 }
 
-function exportState() {
-  const payload = {
-    version: 1,
-    exportedAt: new Date().toISOString(),
-    storageKey: STORAGE_KEY,
-    state
-  };
-  const text = JSON.stringify(payload, null, 2);
+function exportStateToTextarea() {
+  const text = JSON.stringify(makeExportPayload(), null, 2);
   dom.stateBox.value = text;
-  navigator.clipboard.writeText(text).then(
-    () => setStatus("Stato esportato nel box e copiato negli appunti."),
-    () => setStatus("Stato esportato nel box. Copia manuale necessaria.")
-  );
+  setStatus("Stato esportato nella textarea.");
 }
 
-function importState() {
-  const text = dom.stateBox.value.trim();
-  if (!text) {
+function exportStateToFile() {
+  const text = JSON.stringify(makeExportPayload(), null, 2);
+  dom.stateBox.value = text;
+  const blob = new Blob([text], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = makeExportFileName();
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(url);
+  setStatus("Stato esportato e scaricato come file JSON.");
+}
+
+function importStateFromText(text) {
+  const normalizedText = text.trim();
+  if (!normalizedText) {
     setStatus("Nessun JSON da importare.", true);
     return;
   }
   try {
-    const parsed = JSON.parse(text);
+    const parsed = JSON.parse(normalizedText);
     const incoming = parsed && parsed.state ? parsed.state : parsed;
     state = sanitizeState(incoming);
     saveState();
     renderAll();
+    dom.stateBox.value = normalizedText;
     setStatus("Stato importato correttamente.");
   } catch (_err) {
     setStatus("Import fallito: JSON non valido.", true);
+  }
+}
+
+function importStateFromTextarea() {
+  const text = dom.stateBox.value;
+  importStateFromText(text);
+}
+
+function importStateFromFile() {
+  dom.importFileInput.click();
+}
+
+async function onImportFileChange(evt) {
+  const target = evt.target;
+  if (!(target instanceof HTMLInputElement) || !target.files || target.files.length === 0) {
+    return;
+  }
+  const [file] = target.files;
+  if (!file) {
+    target.value = "";
+    return;
+  }
+  try {
+    const text = await file.text();
+    importStateFromText(text);
+  } catch (_err) {
+    setStatus("Import fallito: impossibile leggere il file.", true);
+  } finally {
+    target.value = "";
   }
 }
 
@@ -517,8 +650,11 @@ async function init() {
     renderAll();
 
     dom.applySeedBtn.addEventListener("click", onApplySeed);
-    dom.exportBtn.addEventListener("click", exportState);
-    dom.importBtn.addEventListener("click", importState);
+    dom.exportFileBtn.addEventListener("click", exportStateToFile);
+    dom.importFileBtn.addEventListener("click", importStateFromFile);
+    dom.exportTextareaBtn.addEventListener("click", exportStateToTextarea);
+    dom.importTextareaBtn.addEventListener("click", importStateFromTextarea);
+    dom.importFileInput.addEventListener("change", onImportFileChange);
     dom.fullResetBtn.addEventListener("click", onFullReset);
     dom.jumpToBottomBtn.addEventListener("click", () => {
       dom.questionsNavBottom.scrollIntoView({ behavior: "smooth", block: "end" });

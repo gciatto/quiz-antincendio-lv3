@@ -20,13 +20,26 @@
         <input id="seedInput" type="text" placeholder="Es: 2026-liv3">
         <button id="applySeedBtn" type="button">Applica seed</button>
       </div>
+      <div class="controls-group">
+        <p class="controls-group-title">File JSON</p>
+        <div class="row export-row">
+          <button id="exportFileBtn" type="button">Esporta su file</button>
+          <button id="importFileBtn" type="button">Importa da file</button>
+        </div>
+      </div>
+      <div class="controls-group">
+        <p class="controls-group-title">Textarea JSON</p>
+        <div class="row export-row">
+          <button id="exportTextareaBtn" type="button">Esporta su textarea</button>
+          <button id="importTextareaBtn" type="button">Importa da textarea</button>
+        </div>
+      </div>
       <div class="row export-row">
-        <button id="exportBtn" type="button">Esporta stato</button>
-        <button id="importBtn" type="button">Importa stato</button>
         <button id="fullResetBtn" type="button" class="danger">Reset completo</button>
       </div>
-      <label for="stateBox">Stato (JSON) per export/import</label>
-      <textarea id="stateBox" rows="6" placeholder="Qui compare lo stato esportato"></textarea>
+      <input id="importFileInput" type="file" accept="application/json,.json" hidden>
+      <label for="stateBox">Stato (JSON) per backup manuale</label>
+      <textarea id="stateBox" rows="6" placeholder="Qui compare lo stato esportato o da importare manualmente"></textarea>
       <p id="statusMsg" class="status" aria-live="polite"></p>
     </section>
 
