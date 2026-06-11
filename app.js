@@ -87,8 +87,8 @@ function buildAiPrompt(question, selectedAnswer) {
     : "Scelta utente: nessuna risposta selezionata";
 
   return [
-    "Spiega in modo questa domanda del quiz antincendio.",
-    "Spiega perché la risposta corretta è quella giusta e perche le altre risposte sono sbagliate.",
+    "Spiega questa domanda del quiz antincendio, e le sue risposte.",
+    "Spiega perché la risposta corretta è quella giusta e perché le altre risposte sono sbagliate.",
     "",
     `ID domanda: ${question.question_id}`,
     `Testo: ${question.question_text}`,
